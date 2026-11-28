@@ -4301,5 +4301,70 @@
     ],
     "observed_at": "2026-11-27T22:39:43.251888+00:00",
     "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-11-28:Orlando @ Washington",
+    "game_date": "2026-11-28",
+    "matchup": "Orlando @ Washington",
+    "crew": [
+      "Brent Barnaky (#36)",
+      "Sean Corbin (#33)",
+      "Jonathan Sterling (#17)",
+      ""
+    ],
+    "observed_at": "2026-11-28T21:04:44.757986+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-11-28:Brooklyn @ Charlotte",
+    "game_date": "2026-11-28",
+    "matchup": "Brooklyn @ Charlotte",
+    "crew": [
+      "Sean Wright (#4)",
+      "Jason Goldenberg (#35)",
+      "Suyash Mehta (#47)",
+      ""
+    ],
+    "observed_at": "2026-11-28T21:04:44.757986+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-11-28:Indiana @ Chicago",
+    "game_date": "2026-11-28",
+    "matchup": "Indiana @ Chicago",
+    "crew": [
+      "JB DeRosa (#14)",
+      "Brandon Adair (#67)",
+      "Chelisa Painter (#79)",
+      ""
+    ],
+    "observed_at": "2026-11-28T21:04:44.757986+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-11-28:Oklahoma City @ Milwaukee",
+    "game_date": "2026-11-28",
+    "matchup": "Oklahoma City @ Milwaukee",
+    "crew": [
+      "Nick Buchert (#3)",
+      "Marat Kogut (#32)",
+      "Simone Jelks (#81)",
+      ""
+    ],
+    "observed_at": "2026-11-28T21:04:44.757986+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-11-28:Philadelphia @ Houston",
+    "game_date": "2026-11-28",
+    "matchup": "Philadelphia @ Houston",
+    "crew": [
+      "Tony Brothers (#25)",
+      "Ray Acosta (#54)",
+      "Phenizee Ransom (#70)",
+      ""
+    ],
+    "observed_at": "2026-11-28T21:04:44.757986+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
   }
 ]

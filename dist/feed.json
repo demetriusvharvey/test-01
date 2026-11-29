@@ -1,43 +1,78 @@
 {
-  "generated_at": "2026-11-29T03:05:33.393413+00:00",
+  "generated_at": "2026-11-29T21:49:35.032191+00:00",
   "nba_referees": {
     "source": "https://official.nba.com/referee-assignments/",
     "status": "ok",
-    "date_expected": "2026-11-28",
+    "date_expected": "2026-11-29",
     "games": [
       {
-        "matchup": "Orlando @ Washington",
-        "crew_chief": "Brent Barnaky (#36)",
-        "referee": "Sean Corbin (#33)",
-        "umpire": "Jonathan Sterling (#17)",
+        "matchup": "L.A. Lakers @ Memphis",
+        "crew_chief": "Mark Lindsay (#29)",
+        "referee": "Nate Green (#41)",
+        "umpire": "Michael Smith (#38)",
         "alternate": ""
       },
       {
-        "matchup": "Brooklyn @ Charlotte",
-        "crew_chief": "Sean Wright (#4)",
-        "referee": "Jason Goldenberg (#35)",
-        "umpire": "Suyash Mehta (#47)",
+        "matchup": "Boston @ San Antonio",
+        "crew_chief": "Josh Tiven (#58)",
+        "referee": "Ashley Moyer-Gleich (#13)",
+        "umpire": "JD Ralls (#80)",
         "alternate": ""
       },
       {
-        "matchup": "Indiana @ Chicago",
-        "crew_chief": "JB DeRosa (#14)",
-        "referee": "Brandon Adair (#67)",
-        "umpire": "Chelisa Painter (#79)",
+        "matchup": "Phoenix @ Utah",
+        "crew_chief": "James Williams (#60)",
+        "referee": "Natalie Sago (#9)",
+        "umpire": "Matt Kallio (#53)",
         "alternate": ""
       },
       {
-        "matchup": "Oklahoma City @ Milwaukee",
-        "crew_chief": "Nick Buchert (#3)",
+        "matchup": "Miami @ Cleveland",
+        "crew_chief": "Tyler Ford (#39)",
+        "referee": "Eric Dalen (#37)",
+        "umpire": "Robert Hussey (#85)",
+        "alternate": ""
+      },
+      {
+        "matchup": "Orlando @ Detroit",
+        "crew_chief": "Tre Maddox (#23)",
         "referee": "Marat Kogut (#32)",
-        "umpire": "Simone Jelks (#81)",
+        "umpire": "Brandon Schwab (#49)",
         "alternate": ""
       },
       {
-        "matchup": "Philadelphia @ Houston",
-        "crew_chief": "Tony Brothers (#25)",
-        "referee": "Ray Acosta (#54)",
-        "umpire": "Phenizee Ransom (#70)",
+        "matchup": "Atlanta @ New York",
+        "crew_chief": "Zach Zarba (#15)",
+        "referee": "Brent Barnaky (#36)",
+        "umpire": "Brett Nansel (#44)",
+        "alternate": ""
+      },
+      {
+        "matchup": "Denver @ Toronto",
+        "crew_chief": "Scott Foster (#48)",
+        "referee": "Gediminas Petraitis (#50)",
+        "umpire": "Nate Cearley (#84)",
+        "alternate": ""
+      },
+      {
+        "matchup": "New Orleans @ Portland",
+        "crew_chief": "Karl Lane (#77)",
+        "referee": "Bill Kennedy (#55)",
+        "umpire": "JT Orr (#72)",
+        "alternate": ""
+      },
+      {
+        "matchup": "LA Clippers @ Golden State",
+        "crew_chief": "Kevin Scott (#24)",
+        "referee": "John Butler (#30)",
+        "umpire": "Pat O'Connell (#90)",
+        "alternate": ""
+      },
+      {
+        "matchup": "Minnesota @ Sacramento",
+        "crew_chief": "Curtis Blair (#74)",
+        "referee": "Kevin Cutler (#34)",
+        "umpire": "Jenna Schroeder (#20)",
         "alternate": ""
       }
     ]

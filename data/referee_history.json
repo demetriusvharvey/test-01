@@ -4366,5 +4366,135 @@
     ],
     "observed_at": "2026-11-28T21:04:44.757986+00:00",
     "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-11-29:L.A. Lakers @ Memphis",
+    "game_date": "2026-11-29",
+    "matchup": "L.A. Lakers @ Memphis",
+    "crew": [
+      "Mark Lindsay (#29)",
+      "Nate Green (#41)",
+      "Michael Smith (#38)",
+      ""
+    ],
+    "observed_at": "2026-11-29T18:45:57.170401+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-11-29:Boston @ San Antonio",
+    "game_date": "2026-11-29",
+    "matchup": "Boston @ San Antonio",
+    "crew": [
+      "Josh Tiven (#58)",
+      "Ashley Moyer-Gleich (#13)",
+      "JD Ralls (#80)",
+      ""
+    ],
+    "observed_at": "2026-11-29T18:45:57.170401+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-11-29:Phoenix @ Utah",
+    "game_date": "2026-11-29",
+    "matchup": "Phoenix @ Utah",
+    "crew": [
+      "James Williams (#60)",
+      "Natalie Sago (#9)",
+      "Matt Kallio (#53)",
+      ""
+    ],
+    "observed_at": "2026-11-29T18:45:57.170401+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-11-29:Miami @ Cleveland",
+    "game_date": "2026-11-29",
+    "matchup": "Miami @ Cleveland",
+    "crew": [
+      "Tyler Ford (#39)",
+      "Eric Dalen (#37)",
+      "Robert Hussey (#85)",
+      ""
+    ],
+    "observed_at": "2026-11-29T18:45:57.170401+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-11-29:Orlando @ Detroit",
+    "game_date": "2026-11-29",
+    "matchup": "Orlando @ Detroit",
+    "crew": [
+      "Tre Maddox (#23)",
+      "Marat Kogut (#32)",
+      "Brandon Schwab (#49)",
+      ""
+    ],
+    "observed_at": "2026-11-29T18:45:57.170401+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-11-29:Atlanta @ New York",
+    "game_date": "2026-11-29",
+    "matchup": "Atlanta @ New York",
+    "crew": [
+      "Zach Zarba (#15)",
+      "Brent Barnaky (#36)",
+      "Brett Nansel (#44)",
+      ""
+    ],
+    "observed_at": "2026-11-29T18:45:57.170401+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-11-29:Denver @ Toronto",
+    "game_date": "2026-11-29",
+    "matchup": "Denver @ Toronto",
+    "crew": [
+      "Scott Foster (#48)",
+      "Gediminas Petraitis (#50)",
+      "Nate Cearley (#84)",
+      ""
+    ],
+    "observed_at": "2026-11-29T18:45:57.170401+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-11-29:New Orleans @ Portland",
+    "game_date": "2026-11-29",
+    "matchup": "New Orleans @ Portland",
+    "crew": [
+      "Karl Lane (#77)",
+      "Bill Kennedy (#55)",
+      "JT Orr (#72)",
+      ""
+    ],
+    "observed_at": "2026-11-29T18:45:57.170401+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-11-29:LA Clippers @ Golden State",
+    "game_date": "2026-11-29",
+    "matchup": "LA Clippers @ Golden State",
+    "crew": [
+      "Kevin Scott (#24)",
+      "John Butler (#30)",
+      "Pat O'Connell (#90)",
+      ""
+    ],
+    "observed_at": "2026-11-29T18:45:57.170401+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-11-29:Minnesota @ Sacramento",
+    "game_date": "2026-11-29",
+    "matchup": "Minnesota @ Sacramento",
+    "crew": [
+      "Curtis Blair (#74)",
+      "Kevin Cutler (#34)",
+      "Jenna Schroeder (#20)",
+      ""
+    ],
+    "observed_at": "2026-11-29T18:45:57.170401+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
   }
 ]

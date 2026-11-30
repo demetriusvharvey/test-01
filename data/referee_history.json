@@ -4496,5 +4496,96 @@
     ],
     "observed_at": "2026-11-29T18:45:57.170401+00:00",
     "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-11-30:Washington @ Charlotte",
+    "game_date": "2026-11-30",
+    "matchup": "Washington @ Charlotte",
+    "crew": [
+      "John Goble (#10)",
+      "Dedric Taylor (#21)",
+      "Rodney Mott (#71)",
+      ""
+    ],
+    "observed_at": "2026-11-30T22:58:01.873441+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-11-30:Denver @ Detroit",
+    "game_date": "2026-11-30",
+    "matchup": "Denver @ Detroit",
+    "crew": [
+      "Sean Wright (#4)",
+      "Mitchell Ervin (#27)",
+      "Derrick Collins (#11)",
+      ""
+    ],
+    "observed_at": "2026-11-30T22:58:01.873441+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-11-30:Oklahoma City @ Brooklyn",
+    "game_date": "2026-11-30",
+    "matchup": "Oklahoma City @ Brooklyn",
+    "crew": [
+      "Marc Davis (#8)",
+      "Aaron Smith (#51)",
+      "Dannica Baroody (#89)",
+      ""
+    ],
+    "observed_at": "2026-11-30T22:58:01.873441+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-11-30:L.A. Lakers @ Houston",
+    "game_date": "2026-11-30",
+    "matchup": "L.A. Lakers @ Houston",
+    "crew": [
+      "Ben Taylor (#46)",
+      "Ed Malloy (#7)",
+      "Intae Hwang (#73)",
+      ""
+    ],
+    "observed_at": "2026-11-30T22:58:01.873441+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-11-30:Boston @ Dallas",
+    "game_date": "2026-11-30",
+    "matchup": "Boston @ Dallas",
+    "crew": [
+      "Jacyn Goble (#68)",
+      "Andy Nagy (#18)",
+      "Jonathan Sterling (#17)",
+      ""
+    ],
+    "observed_at": "2026-11-30T22:58:01.873441+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-11-30:San Antonio @ Milwaukee",
+    "game_date": "2026-11-30",
+    "matchup": "San Antonio @ Milwaukee",
+    "crew": [
+      "James Capers (#19)",
+      "JB DeRosa (#14)",
+      "Biniam Maru (#94)",
+      ""
+    ],
+    "observed_at": "2026-11-30T22:58:01.873441+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-11-30:New Orleans @ Sacramento",
+    "game_date": "2026-11-30",
+    "matchup": "New Orleans @ Sacramento",
+    "crew": [
+      "James Williams (#60)",
+      "Natalie Sago (#9)",
+      "Phenizee Ransom (#70)",
+      ""
+    ],
+    "observed_at": "2026-11-30T22:58:01.873441+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
   }
 ]

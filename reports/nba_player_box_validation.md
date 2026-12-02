@@ -1,14 +1,14 @@
 # NBA multi-stat player rotation comparison
 
-Run: 2026-11-24T20:52:22.836288+00:00. Hypothesis H023.
-Parsed played-player rows: 146174. Identical matched modeling games: 4947.
+Run: 2026-12-02T08:14:38.220233+00:00. Hypothesis H023.
+Parsed played-player rows: 147125. Identical matched modeling games: 4985.
 Separate older training, prior-season calibration and later-season testing. Archive previously inspected; exploratory only. All metrics use identical games. No public pick is changed.
 
 | Season | Games | Team Brier | Rotation Brier | Multi-stat Brier | Elo Brier | Multi-stat accuracy | Log loss delta vs rotation | Raw p | BH p |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 2024-25 | 1209 | 0.21020 | 0.20951 | 0.21045 | 0.21389 | 0.66501 | 0.00231 | 0.40586 | 0.94511 |
+| 2024-25 | 1209 | 0.21020 | 0.20951 | 0.21045 | 0.21389 | 0.66501 | 0.00231 | 0.40586 | 0.63654 |
 | 2025-26 | 1209 | 0.20638 | 0.20475 | 0.20485 | 0.20848 | 0.68817 | -0.00010 | 0.94511 | 0.94511 |
-| 2026-27 | 241 | 0.21686 | 0.21672 | 0.21753 | 0.21293 | 0.60581 | 0.00042 | 0.91301 | 0.94511 |
+| 2026-27 | 279 | 0.22156 | 0.22123 | 0.22294 | 0.21953 | 0.59857 | 0.00273 | 0.42436 | 0.63654 |
 
 A negative log-loss delta favors the candidate. BH adjustment covers every season reported for H023; prior archived hypotheses are not independent confirmation. Boosting metrics and all failures are retained in the machine-readable evaluation.
 
@@ -16,4 +16,4 @@ The learner estimates coefficients for projected box statistics; it does not est
 
 Steals, blocks and rebounds do not capture all defense. Historical rosters and availability are inferred/unknown. Current source timestamps do not establish historical pregame publication. No ROI or source-use approval is established.
 
-Detailed artifact: observations/nba_player_box/251bb45f25889a67cf792cf23c05b460c64a8cd78ef464fc2c09e0dc67d646a1/evaluation.json. Trained artifacts remain separate and disabled for public picks.
+Detailed artifact: observations/nba_player_box/321af0ab953ce3085659f43034d317c41fb2d175347a220e1a689b3414f50074/evaluation.json. Trained artifacts remain separate and disabled for public picks.

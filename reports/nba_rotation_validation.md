@@ -2,14 +2,14 @@
 
 Free SportsDataverse player box imports. Projections use only earlier appearances; membership is inferred, not a verified pregame roster. Historical injuries, trades before first appearance and confirmed lineups remain unknown. No public pick is changed.
 
-Parsed player rows: 146174. Rotation-covered games: 5088. Matched modeling examples: 4947. Source failures: 0.
-Current roster snapshot: 529 source rows; 30 teams; 510 current IDs matched to historical box scores. Injury crosswalk unverified.
+Parsed player rows: 147125. Rotation-covered games: 5126. Matched modeling examples: 4985. Source failures: 0.
+Current roster snapshot: 531 source rows; 30 teams; 513 current IDs matched to historical box scores. Injury crosswalk unverified.
 
 | Season | Games | Baseline logistic Brier | Rotation logistic Brier | Rotation accuracy |
 |---|---:|---:|---:|---:|
 | 2024-25 | 1209 | 0.2102 | 0.2095 | 0.6782 |
 | 2025-26 | 1209 | 0.2064 | 0.2048 | 0.6840 |
-| 2026-27 | 241 | 0.2169 | 0.2167 | 0.6307 |
+| 2026-27 | 279 | 0.2216 | 0.2212 | 0.6237 |
 
 This is a chronological exploratory comparison on already inspected archives, not independent validation or proof of player impact. Scoring/minute proxies do not measure defense or replacement effects. Source rights remain qualified, not automatically approved by a repository license.
 

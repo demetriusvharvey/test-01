@@ -1,6 +1,6 @@
 # Pattern research report
 
-As of 2026-11-24T20:52:01.644394+00:00: 6658 archived forecast snapshots, 256 separately observed outcomes, 5841 matched rows before rights/time eligibility.
+As of 2026-12-02T08:14:17.509144+00:00: 7434 archived forecast snapshots, 310 separately observed outcomes, 6715 matched rows before rights/time eligibility.
 All results are shadow-only. No pattern is promoted; insufficient data is not a failure or a success. H010 and H013 form one Benjamini–Hochberg family across the definitions and leagues below. Only valid tests enter the correction.
 
 | Hypothesis | League | Definition | Games / days | Mean win-minus-market | 95% day-block interval | Raw p | Adjusted p | Holdout | Status |

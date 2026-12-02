@@ -1,6 +1,6 @@
 # Forward challenger comparison
 
-Run 2026-11-24T20:53:52.517993+00:00. The challenger and baseline must share the same recorded pregame timestamp.
+Run 2026-12-02T08:15:40.227722+00:00. The challenger and baseline must share the same recorded pregame timestamp.
 
 | League | Challenger | Matched settled games | Excluded first forecasts | Log loss difference | Brier difference | Adjusted p | Status |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |

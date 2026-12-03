@@ -1,7 +1,7 @@
 {
   "hypothesis": "H026",
-  "evaluated_at": "2026-11-25T20:34:23.377597+00:00",
-  "input_hash": "caa5b1ec79a5a5a33e76f03e9f9815080c7d65fefeadd246533a9b3ebf7c8275",
+  "evaluated_at": "2026-12-03T13:41:10.784371+00:00",
+  "input_hash": "30d2ba643a5d41639fc1763ed7bdb63baeb9012b2c03ab9d40c435bb31727735",
   "sources": [
     {
       "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_pbp/play_by_play_2023.parquet",
@@ -49,13 +49,13 @@
     },
     {
       "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_pbp/play_by_play_2027.parquet",
-      "sha256": "2c12e8f46514aa08f5c438c4e57c131ab25fe1fca082f192c35261aa73132311",
-      "observed_at": "2026-11-25T20:33:52.229112+00:00",
+      "sha256": "60aff2bb0af94f3814440e5ae7bf225d391345bf73be2fee1458b7f67e1f8155",
+      "observed_at": "2026-12-03T13:40:45.628969+00:00",
       "cached": true,
       "starter_source": {
         "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_player_boxscores/player_box_2027.csv",
-        "sha256": "9964590579a3bda1495f3cc853dc76e575d413fc5c43a484b64f1aa7c8e05e0c",
-        "observed_at": "2026-11-24T13:16:37.678493+00:00"
+        "sha256": "68357787486eac192be21bf8692d6f62a16ff0e9db504fd181d5936e6e3ea6d2",
+        "observed_at": "2026-12-03T12:00:51.066955+00:00"
       }
     }
   ],
@@ -127,22 +127,21 @@
     },
     {
       "season_file": 2027,
-      "games_seen": 261,
-      "accepted_games": 10,
-      "rejected_games": 251,
+      "games_seen": 311,
+      "accepted_games": 16,
+      "rejected_games": 295,
       "rejections": {
-        "missing_box_context": 3,
-        "period_replay_failure": 99,
-        "ambiguous_substitution": 29,
-        "action_off_court": 106,
+        "action_off_court": 128,
+        "period_replay_failure": 123,
+        "ambiguous_substitution": 30,
         "overtime_or_incomplete": 14
       },
-      "stints": 332,
+      "stints": 531,
       "scope": "unique regulation lineups; per-player box-minute validation; overtime excluded"
     }
   ],
   "failures": [],
-  "stints": 12515,
+  "stints": 12714,
   "results": [
     {
       "season": "2024-25",
@@ -163,7 +162,7 @@
       "status": "insufficient_matched_stints",
       "train": 9061,
       "validation": 263,
-      "test": 27
+      "test": 28
     }
   ],
   "promoted": false

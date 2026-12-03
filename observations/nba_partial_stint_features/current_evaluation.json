@@ -1,14 +1,14 @@
 {
   "hypothesis": "H028",
   "partial_coverage": true,
-  "evaluated_at": "2026-11-25T20:35:57.020835+00:00",
-  "matched_games": 4947,
+  "evaluated_at": "2026-12-03T13:42:23.376749+00:00",
+  "matched_games": 5000,
   "season_counts": {
     "2022-23": 1073,
     "2023-24": 1215,
     "2024-25": 1209,
     "2025-26": 1209,
-    "2026-27": 241
+    "2026-27": 294
   },
   "rating_seasons": [
     "2022-23",
@@ -75,13 +75,13 @@
     },
     {
       "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_pbp/play_by_play_2027.parquet",
-      "sha256": "2c12e8f46514aa08f5c438c4e57c131ab25fe1fca082f192c35261aa73132311",
-      "observed_at": "2026-11-25T20:33:52.229112+00:00",
+      "sha256": "60aff2bb0af94f3814440e5ae7bf225d391345bf73be2fee1458b7f67e1f8155",
+      "observed_at": "2026-12-03T13:40:45.628969+00:00",
       "cached": true,
       "starter_source": {
         "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_player_boxscores/player_box_2027.csv",
-        "sha256": "9964590579a3bda1495f3cc853dc76e575d413fc5c43a484b64f1aa7c8e05e0c",
-        "observed_at": "2026-11-24T13:16:37.678493+00:00"
+        "sha256": "68357787486eac192be21bf8692d6f62a16ff0e9db504fd181d5936e6e3ea6d2",
+        "observed_at": "2026-12-03T12:00:51.066955+00:00"
       }
     }
   ],
@@ -169,17 +169,16 @@
     },
     {
       "season_file": 2027,
-      "games_seen": 261,
-      "accepted_games": 10,
-      "rejected_games": 251,
+      "games_seen": 311,
+      "accepted_games": 16,
+      "rejected_games": 295,
       "rejections": {
-        "missing_box_context": 3,
-        "period_replay_failure": 99,
-        "ambiguous_substitution": 29,
-        "action_off_court": 106,
+        "action_off_court": 128,
+        "period_replay_failure": 123,
+        "ambiguous_substitution": 30,
         "overtime_or_incomplete": 14
       },
-      "stints": 332,
+      "stints": 531,
       "scope": "unique regulation lineups; per-player box-minute validation; overtime excluded"
     }
   ],
@@ -421,7 +420,7 @@
         "seed": 20261028
       },
       "raw_p": 0.1705829417058294,
-      "adjusted_p_related_outcome_tests": 0.6823317668233176
+      "adjusted_p_related_outcome_tests": 0.5978068859780689
     },
     {
       "season": "2026-27",
@@ -446,37 +445,37 @@
         "promoted": false,
         "uncertainty": "predictive intervals not established",
         "elo": {
-          "games": 241,
-          "accuracy": 0.6680497925311203,
-          "brier": 0.2129313477585898,
-          "log_loss": 0.612944685474532
+          "games": 294,
+          "accuracy": 0.6462585034013606,
+          "brier": 0.22334232666692475,
+          "log_loss": 0.6362630569691585
         },
         "logistic": {
           "raw": {
-            "games": 241,
-            "accuracy": 0.6058091286307054,
-            "brier": 0.217202377850219,
-            "log_loss": 0.6201238665157314
+            "games": 294,
+            "accuracy": 0.5952380952380952,
+            "brier": 0.22503619616272552,
+            "log_loss": 0.638283617962093
           },
           "calibrated": {
-            "games": 241,
-            "accuracy": 0.6058091286307054,
-            "brier": 0.21752666873659715,
-            "log_loss": 0.6208638471802395
+            "games": 294,
+            "accuracy": 0.5952380952380952,
+            "brier": 0.22543970971379576,
+            "log_loss": 0.6392546051552197
           }
         },
         "boosting": {
           "raw": {
-            "games": 241,
-            "accuracy": 0.6721991701244814,
-            "brier": 0.2135887908551295,
-            "log_loss": 0.6164728584721166
+            "games": 294,
+            "accuracy": 0.6496598639455783,
+            "brier": 0.22025212433896862,
+            "log_loss": 0.6321953368980281
           },
           "calibrated": {
-            "games": 241,
-            "accuracy": 0.6763485477178424,
-            "brier": 0.21188708316673532,
-            "log_loss": 0.6112593736954185
+            "games": 294,
+            "accuracy": 0.6530612244897959,
+            "brier": 0.21830272673317455,
+            "log_loss": 0.6260237300792575
           }
         }
       },
@@ -500,56 +499,56 @@
         "promoted": false,
         "uncertainty": "predictive intervals not established",
         "elo": {
-          "games": 241,
-          "accuracy": 0.6680497925311203,
-          "brier": 0.2129313477585898,
-          "log_loss": 0.612944685474532
+          "games": 294,
+          "accuracy": 0.6462585034013606,
+          "brier": 0.22334232666692475,
+          "log_loss": 0.6362630569691585
         },
         "logistic": {
           "raw": {
-            "games": 241,
-            "accuracy": 0.6224066390041494,
-            "brier": 0.21663334565474707,
-            "log_loss": 0.6187541595892355
+            "games": 294,
+            "accuracy": 0.6156462585034014,
+            "brier": 0.22359153479200183,
+            "log_loss": 0.6348436775323893
           },
           "calibrated": {
-            "games": 241,
-            "accuracy": 0.6224066390041494,
-            "brier": 0.21658268570062547,
-            "log_loss": 0.6186730552592314
+            "games": 294,
+            "accuracy": 0.6156462585034014,
+            "brier": 0.22354941804003547,
+            "log_loss": 0.6347541611630922
           }
         },
         "boosting": {
           "raw": {
-            "games": 241,
-            "accuracy": 0.6887966804979253,
-            "brier": 0.20508579420182335,
-            "log_loss": 0.5980310322565725
+            "games": 294,
+            "accuracy": 0.6632653061224489,
+            "brier": 0.21452527240505184,
+            "log_loss": 0.6187181753473023
           },
           "calibrated": {
-            "games": 241,
-            "accuracy": 0.6929460580912863,
-            "brier": 0.20448941454775169,
-            "log_loss": 0.5953511586841943
+            "games": 294,
+            "accuracy": 0.6666666666666666,
+            "brier": 0.2130992985118872,
+            "log_loss": 0.6140513961588818
           }
         }
       },
       "day_block_test": {
-        "games": 241,
-        "game_days": 31,
-        "mean_difference": -0.002190791921008069,
-        "p_value": 0.5822417758224178,
+        "games": 294,
+        "game_days": 38,
+        "mean_difference": -0.004500443992127479,
+        "p_value": 0.22417758224177584,
         "iterations": 10000,
         "seed": 20261028
       },
-      "raw_p": 0.5822417758224178,
-      "adjusted_p_related_outcome_tests": 0.9315868413158684
+      "raw_p": 0.22417758224177584,
+      "adjusted_p_related_outcome_tests": 0.5978068859780689
     }
   ],
   "promoted": false,
   "coverage_summary": {
-    "mean_home_supported_fraction": 0.7441219455072671,
-    "mean_away_supported_fraction": 0.7432212379668924,
+    "mean_home_supported_fraction": 0.7444295881947928,
+    "mean_away_supported_fraction": 0.7437961396671778,
     "fully_supported_games": 6
   }
 }

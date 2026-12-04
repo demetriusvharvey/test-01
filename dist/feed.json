@@ -1,32 +1,10 @@
 {
-  "generated_at": "2026-12-03T16:40:44.823803+00:00",
+  "generated_at": "2026-12-04T11:05:39.244217+00:00",
   "nba_referees": {
     "source": "https://official.nba.com/referee-assignments/",
-    "status": "ok",
-    "date_expected": "2026-12-03",
-    "games": [
-      {
-        "matchup": "Washington @ Miami",
-        "crew_chief": "Brian Forte (#45)",
-        "referee": "Mark Lindsay (#29)",
-        "umpire": "Sha'Rae Mitchell (#98)",
-        "alternate": ""
-      },
-      {
-        "matchup": "Cleveland @ Chicago",
-        "crew_chief": "Zach Zarba (#15)",
-        "referee": "Brent Barnaky (#36)",
-        "umpire": "Gina Catanzariti (#75)",
-        "alternate": ""
-      },
-      {
-        "matchup": "Utah @ Portland",
-        "crew_chief": "Jacyn Goble (#68)",
-        "referee": "Mousa Dagher (#28)",
-        "umpire": "Phenizee Ransom (#70)",
-        "alternate": ""
-      }
-    ]
+    "status": "no_assignments",
+    "date_expected": "2026-12-04",
+    "games": []
   },
   "fanduel_moneylines": {
     "source": "The Odds API",

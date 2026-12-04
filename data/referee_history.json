@@ -4587,5 +4587,44 @@
     ],
     "observed_at": "2026-11-30T22:58:01.873441+00:00",
     "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-04:Washington @ Miami",
+    "game_date": "2026-12-04",
+    "matchup": "Washington @ Miami",
+    "crew": [
+      "Brian Forte (#45)",
+      "Mark Lindsay (#29)",
+      "Sha'Rae Mitchell (#98)",
+      ""
+    ],
+    "observed_at": "2026-12-04T07:50:02.428981+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-04:Cleveland @ Chicago",
+    "game_date": "2026-12-04",
+    "matchup": "Cleveland @ Chicago",
+    "crew": [
+      "Zach Zarba (#15)",
+      "Brent Barnaky (#36)",
+      "Gina Catanzariti (#75)",
+      ""
+    ],
+    "observed_at": "2026-12-04T07:50:02.428981+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-04:Utah @ Portland",
+    "game_date": "2026-12-04",
+    "matchup": "Utah @ Portland",
+    "crew": [
+      "Jacyn Goble (#68)",
+      "Mousa Dagher (#28)",
+      "Phenizee Ransom (#70)",
+      ""
+    ],
+    "observed_at": "2026-12-04T07:50:02.428981+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
   }
 ]

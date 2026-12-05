@@ -4652,5 +4652,31 @@
     ],
     "observed_at": "2026-12-04T16:28:39.605193+00:00",
     "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-05:Boston @ Detroit",
+    "game_date": "2026-12-05",
+    "matchup": "Boston @ Detroit",
+    "crew": [
+      "Curtis Blair (#74)",
+      "Justin Van Duyne (#64)",
+      "Evan Scott (#22)",
+      ""
+    ],
+    "observed_at": "2026-12-05T21:37:22.626797+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-05:Memphis @ Portland",
+    "game_date": "2026-12-05",
+    "matchup": "Memphis @ Portland",
+    "crew": [
+      "James Capers (#19)",
+      "Ed Malloy (#7)",
+      "Che Flores (#91)",
+      ""
+    ],
+    "observed_at": "2026-12-05T21:37:22.626797+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
   }
 ]

@@ -4678,5 +4678,96 @@
     ],
     "observed_at": "2026-12-05T21:37:22.626797+00:00",
     "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-06:Phoenix @ Houston",
+    "game_date": "2026-12-06",
+    "matchup": "Phoenix @ Houston",
+    "crew": [
+      "Nick Buchert (#3)",
+      "Brian Forte (#45)",
+      "Dannica Baroody (#89)",
+      ""
+    ],
+    "observed_at": "2026-12-06T19:14:10.108539+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-06:Milwaukee @ Utah",
+    "game_date": "2026-12-06",
+    "matchup": "Milwaukee @ Utah",
+    "crew": [
+      "Scott Foster (#48)",
+      "Eric Dalen (#37)",
+      "Intae Hwang (#73)",
+      ""
+    ],
+    "observed_at": "2026-12-06T19:14:10.108539+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-06:Orlando @ Cleveland",
+    "game_date": "2026-12-06",
+    "matchup": "Orlando @ Cleveland",
+    "crew": [
+      "Kevin Cutler (#34)",
+      "Tre Maddox (#23)",
+      "Simone Jelks (#81)",
+      ""
+    ],
+    "observed_at": "2026-12-06T19:14:10.108539+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-06:Washington @ New York",
+    "game_date": "2026-12-06",
+    "matchup": "Washington @ New York",
+    "crew": [
+      "Ray Acosta (#54)",
+      "Ashley Moyer-Gleich (#13)",
+      "Suyash Mehta (#47)",
+      ""
+    ],
+    "observed_at": "2026-12-06T19:14:10.108539+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-06:LA Clippers @ Minnesota",
+    "game_date": "2026-12-06",
+    "matchup": "LA Clippers @ Minnesota",
+    "crew": [
+      "Justin Van Duyne (#64)",
+      "Jason Goldenberg (#35)",
+      "Matt Myers (#43)",
+      ""
+    ],
+    "observed_at": "2026-12-06T19:14:10.108539+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-06:L.A. Lakers @ Oklahoma City",
+    "game_date": "2026-12-06",
+    "matchup": "L.A. Lakers @ Oklahoma City",
+    "crew": [
+      "Tyler Ford (#39)",
+      "Mousa Dagher (#28)",
+      "John Conley (#56)",
+      ""
+    ],
+    "observed_at": "2026-12-06T19:14:10.108539+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-06:Sacramento @ Denver",
+    "game_date": "2026-12-06",
+    "matchup": "Sacramento @ Denver",
+    "crew": [
+      "Courtney Kirkland (#61)",
+      "Eric Lewis (#42)",
+      "Jenna Reneau (#93)",
+      ""
+    ],
+    "observed_at": "2026-12-06T19:14:10.108539+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
   }
 ]

@@ -1,25 +1,10 @@
 {
-  "generated_at": "2026-12-06T03:18:47.418334+00:00",
+  "generated_at": "2026-12-06T21:56:54.128737+00:00",
   "nba_referees": {
     "source": "https://official.nba.com/referee-assignments/",
-    "status": "ok",
-    "date_expected": "2026-12-05",
-    "games": [
-      {
-        "matchup": "Boston @ Detroit",
-        "crew_chief": "Curtis Blair (#74)",
-        "referee": "Justin Van Duyne (#64)",
-        "umpire": "Evan Scott (#22)",
-        "alternate": ""
-      },
-      {
-        "matchup": "Memphis @ Portland",
-        "crew_chief": "James Capers (#19)",
-        "referee": "Ed Malloy (#7)",
-        "umpire": "Che Flores (#91)",
-        "alternate": ""
-      }
-    ]
+    "status": "no_assignments",
+    "date_expected": "2026-12-06",
+    "games": []
   },
   "fanduel_moneylines": {
     "source": "The Odds API",

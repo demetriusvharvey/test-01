@@ -1,36 +1,36 @@
 {
-  "evaluated_at": "2026-12-06T19:14:19.710276+00:00",
+  "evaluated_at": "2026-12-07T01:19:40.992453+00:00",
   "data_coverage": {
     "nba-efficiency-logistic-v1": {
-      "audited_attempts": 160,
+      "audited_attempts": 161,
       "audited_days": 37,
       "decision_days": 37,
       "audited_days_without_decision": 0,
       "unavailable_attempts": 0
     },
     "nba-rotation-logistic-v1": {
-      "audited_attempts": 160,
+      "audited_attempts": 161,
       "audited_days": 37,
       "decision_days": 32,
       "audited_days_without_decision": 5,
       "unavailable_attempts": 31
     },
     "nba-player-box-logistic-v1": {
-      "audited_attempts": 160,
+      "audited_attempts": 161,
       "audited_days": 37,
       "decision_days": 32,
       "audited_days_without_decision": 5,
       "unavailable_attempts": 31
     },
     "nba-convex-ensemble-v1": {
-      "audited_attempts": 160,
+      "audited_attempts": 161,
       "audited_days": 37,
       "decision_days": 32,
       "audited_days_without_decision": 5,
       "unavailable_attempts": 31
     },
     "nba-partial-stint-logistic-v1": {
-      "audited_attempts": 160,
+      "audited_attempts": 161,
       "audited_days": 37,
       "decision_days": 32,
       "audited_days_without_decision": 5,
@@ -103,12 +103,12 @@
       "decisions": 32,
       "scenario_abstentions": 9,
       "winner_record": {
-        "wins": 57,
+        "wins": 58,
         "losses": 20,
-        "pending": 3,
+        "pending": 2,
         "voids": 0,
         "excluded": 11,
-        "accuracy": 0.7402597402597403
+        "accuracy": 0.7435897435897436
       },
       "matched_elo_record": {
         "wins": 60,

@@ -1,38 +1,38 @@
 {
-  "evaluated_at": "2026-12-07T01:19:40.992453+00:00",
+  "evaluated_at": "2026-12-07T09:57:34.878410+00:00",
   "data_coverage": {
     "nba-efficiency-logistic-v1": {
-      "audited_attempts": 161,
-      "audited_days": 37,
-      "decision_days": 37,
+      "audited_attempts": 162,
+      "audited_days": 38,
+      "decision_days": 38,
       "audited_days_without_decision": 0,
       "unavailable_attempts": 0
     },
     "nba-rotation-logistic-v1": {
-      "audited_attempts": 161,
-      "audited_days": 37,
-      "decision_days": 32,
+      "audited_attempts": 162,
+      "audited_days": 38,
+      "decision_days": 33,
       "audited_days_without_decision": 5,
       "unavailable_attempts": 31
     },
     "nba-player-box-logistic-v1": {
-      "audited_attempts": 161,
-      "audited_days": 37,
-      "decision_days": 32,
+      "audited_attempts": 162,
+      "audited_days": 38,
+      "decision_days": 33,
       "audited_days_without_decision": 5,
       "unavailable_attempts": 31
     },
     "nba-convex-ensemble-v1": {
-      "audited_attempts": 161,
-      "audited_days": 37,
-      "decision_days": 32,
+      "audited_attempts": 162,
+      "audited_days": 38,
+      "decision_days": 33,
       "audited_days_without_decision": 5,
       "unavailable_attempts": 31
     },
     "nba-partial-stint-logistic-v1": {
-      "audited_attempts": 161,
-      "audited_days": 37,
-      "decision_days": 32,
+      "audited_attempts": 162,
+      "audited_days": 38,
+      "decision_days": 33,
       "audited_days_without_decision": 5,
       "unavailable_attempts": 31
     }
@@ -40,151 +40,151 @@
   "policy_version": "nba-top3-scenario-v1",
   "models": {
     "nba-convex-ensemble-v1": {
-      "decisions": 32,
+      "decisions": 33,
       "scenario_abstentions": 5,
       "winner_record": {
-        "wins": 62,
-        "losses": 18,
-        "pending": 3,
-        "voids": 0,
-        "excluded": 9,
-        "accuracy": 0.775
-      },
-      "matched_elo_record": {
-        "wins": 60,
+        "wins": 64,
         "losses": 19,
         "pending": 3,
         "voids": 0,
+        "excluded": 9,
+        "accuracy": 0.7710843373493976
+      },
+      "matched_elo_record": {
+        "wins": 62,
+        "losses": 20,
+        "pending": 3,
+        "voids": 0,
         "excluded": 10,
-        "accuracy": 0.759493670886076
+        "accuracy": 0.7560975609756098
       },
       "fully_settled_day_comparison": {
-        "complete_days": 26,
-        "model_wins": 59,
-        "model_settled": 76,
-        "elo_wins": 57,
-        "elo_settled": 76,
-        "accuracy_difference": 0.02631578947368418
+        "complete_days": 27,
+        "model_wins": 61,
+        "model_settled": 79,
+        "elo_wins": 59,
+        "elo_settled": 79,
+        "accuracy_difference": 0.025316455696202556
       },
       "review_status": "insufficient_forward_sample",
       "minimum_settled_review_sample": 300
     },
     "nba-efficiency-logistic-v1": {
-      "decisions": 37,
+      "decisions": 38,
       "scenario_abstentions": 0,
       "winner_record": {
-        "wins": 74,
-        "losses": 21,
+        "wins": 76,
+        "losses": 22,
         "pending": 3,
         "voids": 0,
         "excluded": 10,
-        "accuracy": 0.7789473684210526
+        "accuracy": 0.7755102040816326
       },
       "matched_elo_record": {
-        "wins": 72,
-        "losses": 23,
+        "wins": 74,
+        "losses": 24,
         "pending": 3,
         "voids": 0,
         "excluded": 10,
-        "accuracy": 0.7578947368421053
+        "accuracy": 0.7551020408163265
       },
       "fully_settled_day_comparison": {
-        "complete_days": 31,
-        "model_wins": 72,
-        "model_settled": 92,
-        "elo_wins": 69,
-        "elo_settled": 92,
-        "accuracy_difference": 0.03260869565217395
+        "complete_days": 32,
+        "model_wins": 74,
+        "model_settled": 95,
+        "elo_wins": 71,
+        "elo_settled": 95,
+        "accuracy_difference": 0.03157894736842104
       },
       "review_status": "insufficient_forward_sample",
       "minimum_settled_review_sample": 300
     },
     "nba-partial-stint-logistic-v1": {
-      "decisions": 32,
+      "decisions": 33,
       "scenario_abstentions": 9,
       "winner_record": {
-        "wins": 58,
-        "losses": 20,
-        "pending": 2,
+        "wins": 59,
+        "losses": 21,
+        "pending": 3,
         "voids": 0,
         "excluded": 11,
-        "accuracy": 0.7435897435897436
+        "accuracy": 0.7375
       },
       "matched_elo_record": {
-        "wins": 60,
-        "losses": 19,
+        "wins": 62,
+        "losses": 20,
         "pending": 3,
         "voids": 0,
         "excluded": 10,
-        "accuracy": 0.759493670886076
+        "accuracy": 0.7560975609756098
       },
       "fully_settled_day_comparison": {
-        "complete_days": 25,
-        "model_wins": 52,
-        "model_settled": 72,
-        "elo_wins": 54,
-        "elo_settled": 73,
-        "accuracy_difference": -0.017503805175038023
+        "complete_days": 26,
+        "model_wins": 54,
+        "model_settled": 75,
+        "elo_wins": 56,
+        "elo_settled": 76,
+        "accuracy_difference": -0.01684210526315788
       },
       "review_status": "insufficient_forward_sample",
       "minimum_settled_review_sample": 300
     },
     "nba-player-box-logistic-v1": {
-      "decisions": 32,
+      "decisions": 33,
       "scenario_abstentions": 8,
       "winner_record": {
-        "wins": 61,
-        "losses": 19,
+        "wins": 63,
+        "losses": 20,
         "pending": 3,
         "voids": 0,
         "excluded": 9,
-        "accuracy": 0.7625
+        "accuracy": 0.7590361445783133
       },
       "matched_elo_record": {
-        "wins": 60,
-        "losses": 19,
+        "wins": 62,
+        "losses": 20,
         "pending": 3,
         "voids": 0,
         "excluded": 10,
-        "accuracy": 0.759493670886076
+        "accuracy": 0.7560975609756098
       },
       "fully_settled_day_comparison": {
-        "complete_days": 26,
-        "model_wins": 57,
-        "model_settled": 76,
-        "elo_wins": 57,
-        "elo_settled": 76,
+        "complete_days": 27,
+        "model_wins": 59,
+        "model_settled": 79,
+        "elo_wins": 59,
+        "elo_settled": 79,
         "accuracy_difference": 0.0
       },
       "review_status": "insufficient_forward_sample",
       "minimum_settled_review_sample": 300
     },
     "nba-rotation-logistic-v1": {
-      "decisions": 32,
+      "decisions": 33,
       "scenario_abstentions": 5,
       "winner_record": {
-        "wins": 62,
-        "losses": 18,
-        "pending": 3,
-        "voids": 0,
-        "excluded": 9,
-        "accuracy": 0.775
-      },
-      "matched_elo_record": {
-        "wins": 60,
+        "wins": 64,
         "losses": 19,
         "pending": 3,
         "voids": 0,
+        "excluded": 9,
+        "accuracy": 0.7710843373493976
+      },
+      "matched_elo_record": {
+        "wins": 62,
+        "losses": 20,
+        "pending": 3,
+        "voids": 0,
         "excluded": 10,
-        "accuracy": 0.759493670886076
+        "accuracy": 0.7560975609756098
       },
       "fully_settled_day_comparison": {
-        "complete_days": 26,
-        "model_wins": 59,
-        "model_settled": 76,
-        "elo_wins": 57,
-        "elo_settled": 76,
-        "accuracy_difference": 0.02631578947368418
+        "complete_days": 27,
+        "model_wins": 61,
+        "model_settled": 79,
+        "elo_wins": 59,
+        "elo_settled": 79,
+        "accuracy_difference": 0.025316455696202556
       },
       "review_status": "insufficient_forward_sample",
       "minimum_settled_review_sample": 300

@@ -4769,5 +4769,57 @@
     ],
     "observed_at": "2026-12-06T19:14:10.108539+00:00",
     "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-07:Miami @ Indiana",
+    "game_date": "2026-12-07",
+    "matchup": "Miami @ Indiana",
+    "crew": [
+      "Karl Lane (#77)",
+      "Jacyn Goble (#68)",
+      "Scott Twardoski (#52)",
+      ""
+    ],
+    "observed_at": "2026-12-07T23:47:23.035138+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-07:Charlotte @ Toronto",
+    "game_date": "2026-12-07",
+    "matchup": "Charlotte @ Toronto",
+    "crew": [
+      "Josh Tiven (#58)",
+      "Mark Lindsay (#29)",
+      "Chelisa Painter (#79)",
+      ""
+    ],
+    "observed_at": "2026-12-07T23:47:23.035138+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-07:Brooklyn @ Chicago",
+    "game_date": "2026-12-07",
+    "matchup": "Brooklyn @ Chicago",
+    "crew": [
+      "James Capers (#19)",
+      "Bill Kennedy (#55)",
+      "CJ Washington (#12)",
+      ""
+    ],
+    "observed_at": "2026-12-07T23:47:23.035138+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-07:Golden State @ New Orleans",
+    "game_date": "2026-12-07",
+    "matchup": "Golden State @ New Orleans",
+    "crew": [
+      "Brent Barnaky (#36)",
+      "Aaron Smith (#51)",
+      "Tyler Ricks (#95)",
+      ""
+    ],
+    "observed_at": "2026-12-07T23:47:23.035138+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
   }
 ]

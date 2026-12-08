@@ -4,7 +4,7 @@ Research-only challenger. The NBA model estimates possessions from box scores ra
 
 | League | Archived source games | Matched test games | Simulator Brier | Elo Brier | Simulator log loss | Elo log loss |
 |---|---:|---:|---:|---:|---:|---:|
-| NBA | 5212 | 302 | 0.2423 | 0.2191 | 0.6773 | 0.6269 |
+| NBA | 5249 | 339 | 0.2451 | 0.2243 | 0.6836 | 0.6391 |
 | NFL | 1263 | 326 | 0.2473 | 0.2338 | 0.6886 | 0.6597 |
 
 Matched chronological evaluation uses the same games for Elo and challenger. The seasons and sources have been inspected before; this is exploratory, not a fresh untouched holdout. Simulation count reduces sampling noise, not estimation error. NBA upstream data rights for wagering remain unresolved, so this asset is not connected to published betting opportunities. NFL pregame roster and all-position injury scenarios are missing; NFL challenger also stays research-only. No historical betting ROI is claimed.
@@ -15,7 +15,7 @@ Matched chronological evaluation uses the same games for Elo and challenger. The
 - NBA https://boxscorelab.com/downloads/2023-24-team-game-results.csv — 1230 parsed games, 2460 rows, archived 2026-10-28T04:04:05.850963+00:00, SHA-256 `3f181cbcc8bda22aa878e59e34f638fc10961a9af9b6aaf2d622cccb8028afce`, license `CC-BY-4.0; upstream NBA gambling-use terms unresolved`
 - NBA https://boxscorelab.com/downloads/2024-25-team-game-results.csv — 1225 parsed games, 2460 rows, archived 2026-10-28T04:04:06.000392+00:00, SHA-256 `61d696baa530a865f06169be4cfc0992de731c400317e484f9fa146cd6c2321b`, license `CC-BY-4.0; upstream NBA gambling-use terms unresolved`
 - NBA https://boxscorelab.com/downloads/2025-26-team-game-results.csv — 1225 parsed games, 2460 rows, archived 2026-10-28T04:04:06.133243+00:00, SHA-256 `f2872cc98025595469847db9da3210521d7ea52ab5d43ce39ffd4f1e6ffbacf1`, license `CC-BY-4.0; upstream NBA gambling-use terms unresolved`
-- NBA https://boxscorelab.com/downloads/2026-27-team-game-results.csv — 302 parsed games, 606 rows, archived 2026-12-02T08:14:41.621568+00:00, SHA-256 `6b9b356eee6e5f320032390760d223b35dfd70ea286aaa1e4bc39ee71a2aaf6d`, license `CC-BY-4.0; upstream NBA gambling-use terms unresolved`
+- NBA https://boxscorelab.com/downloads/2026-27-team-game-results.csv — 339 parsed games, 680 rows, archived 2026-12-08T13:47:09.398056+00:00, SHA-256 `240c202016048c274ffd3d328b4301b7ddd1662b818d1c559fb7d3b939102bba`, license `CC-BY-4.0; upstream NBA gambling-use terms unresolved`
 - NFL https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2021.csv.gz — 233 parsed games, 49922 rows, archived 2026-10-28T04:03:50.621124+00:00, SHA-256 `e8743a568f99667a8bdcd29ba12224ee1782ad2b7916bee78ee335c099383739`, license `CC-BY-4.0`
 - NFL https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2022.csv.gz — 232 parsed games, 49434 rows, archived 2026-10-28T04:03:53.220290+00:00, SHA-256 `0c69a71eb39498956c7b1d5c1ca52ce7fe679934a95d1af249facb5ea9829ea4`, license `CC-BY-4.0`
 - NFL https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2023.csv.gz — 229 parsed games, 49665 rows, archived 2026-10-28T04:03:55.819849+00:00, SHA-256 `4649804ee0f0a40b41e51ec75a1ce921949d7fab5459213488656b92f78560e8`, license `CC-BY-4.0`
@@ -31,24 +31,24 @@ Matched chronological evaluation uses the same games for Elo and challenger. The
     "evaluation": {
       "draws_per_game": 5000,
       "elo_matched": {
-        "accuracy": 0.6490066225165563,
-        "brier": 0.21913925109534274,
-        "games": 302,
-        "log_loss": 0.6268954364452624
+        "accuracy": 0.6371681415929203,
+        "brier": 0.2243066482074462,
+        "games": 339,
+        "log_loss": 0.6391158064129011
       },
-      "forecasted_games": 302,
+      "forecasted_games": 339,
       "simulator": {
-        "accuracy": 0.5894039735099338,
-        "brier": 0.24232026887417216,
-        "games": 302,
-        "log_loss": 0.677299285630315
+        "accuracy": 0.5899705014749262,
+        "brier": 0.2450779686135693,
+        "games": 339,
+        "log_loss": 0.6835869843278032
       },
       "test_seasons": [
         "2026-27"
       ],
       "winner": "elo_or_insufficient"
     },
-    "observations": 5212,
+    "observations": 5249,
     "sources": [
       {
         "license": "CC-BY-4.0; upstream NBA gambling-use terms unresolved",
@@ -84,10 +84,10 @@ Matched chronological evaluation uses the same games for Elo and challenger. The
       },
       {
         "license": "CC-BY-4.0; upstream NBA gambling-use terms unresolved",
-        "parsed_games": 302,
-        "retrieved_at": "2026-12-02T08:14:41.621568+00:00",
-        "sha256": "6b9b356eee6e5f320032390760d223b35dfd70ea286aaa1e4bc39ee71a2aaf6d",
-        "source_rows": 606,
+        "parsed_games": 339,
+        "retrieved_at": "2026-12-08T13:47:09.398056+00:00",
+        "sha256": "240c202016048c274ffd3d328b4301b7ddd1662b818d1c559fb7d3b939102bba",
+        "source_rows": 680,
         "url": "https://boxscorelab.com/downloads/2026-27-team-game-results.csv"
       }
     ]

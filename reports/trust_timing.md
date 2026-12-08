@@ -1,6 +1,6 @@
 # Shadow trust and timing research
 
-Run 2026-12-02T08:15:40.864693+00:00: 0 labeled source rows before eligibility checks.
+Run 2026-12-08T22:05:44.339430+00:00: 0 labeled source rows before eligibility checks.
 
 | League | Status | Training games | Inner validation | Promoted |
 | --- | --- | ---: | --- | --- |

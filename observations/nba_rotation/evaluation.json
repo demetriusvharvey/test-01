@@ -327,9 +327,9 @@
     },
     {
       "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_player_boxscores/player_box_2027.csv",
-      "sha256": "c9c7f17eddd92e2bae1baa2a378ba46aeef50c6ffeea681e0f41b74263000a4b",
-      "observed_at": "2026-12-02T08:14:21.837374+00:00",
-      "parsed_player_rows": 6706,
+      "sha256": "3c227a89af0d83e3f113395c3ae3d7c75a164eaee921d1360946036743c2e2f6",
+      "observed_at": "2026-12-08T13:47:09.953975+00:00",
+      "parsed_player_rows": 7493,
       "columns": [
         "game_id",
         "season",
@@ -642,37 +642,37 @@
         "promoted": false,
         "uncertainty": "predictive intervals not established",
         "elo": {
-          "games": 279,
-          "accuracy": 0.6523297491039427,
-          "brier": 0.21953221459437197,
-          "log_loss": 0.6272786411440563
+          "games": 323,
+          "accuracy": 0.6408668730650154,
+          "brier": 0.22514327278697457,
+          "log_loss": 0.6410348390378463
         },
         "logistic": {
           "raw": {
-            "games": 279,
-            "accuracy": 0.6379928315412187,
-            "brier": 0.221259280805159,
-            "log_loss": 0.6314672888628835
+            "games": 323,
+            "accuracy": 0.6377708978328174,
+            "brier": 0.2239425257012879,
+            "log_loss": 0.6385186121524984
           },
           "calibrated": {
-            "games": 279,
-            "accuracy": 0.6379928315412187,
-            "brier": 0.22156017502321554,
-            "log_loss": 0.6322480043825232
+            "games": 323,
+            "accuracy": 0.6377708978328174,
+            "brier": 0.22425794237655172,
+            "log_loss": 0.6393937213828559
           }
         },
         "boosting": {
           "raw": {
-            "games": 279,
-            "accuracy": 0.6487455197132617,
-            "brier": 0.2191464492606879,
-            "log_loss": 0.6251873437783954
+            "games": 323,
+            "accuracy": 0.6439628482972136,
+            "brier": 0.22355459781413003,
+            "log_loss": 0.6370338390837386
           },
           "calibrated": {
-            "games": 279,
-            "accuracy": 0.6487455197132617,
-            "brier": 0.2166944826338285,
-            "log_loss": 0.6191351919937199
+            "games": 323,
+            "accuracy": 0.6377708978328174,
+            "brier": 0.2208500478713419,
+            "log_loss": 0.6295632879845887
           }
         }
       },
@@ -696,37 +696,37 @@
         "promoted": false,
         "uncertainty": "predictive intervals not established",
         "elo": {
-          "games": 279,
-          "accuracy": 0.6523297491039427,
-          "brier": 0.21953221459437197,
-          "log_loss": 0.6272786411440563
+          "games": 323,
+          "accuracy": 0.6408668730650154,
+          "brier": 0.22514327278697457,
+          "log_loss": 0.6410348390378463
         },
         "logistic": {
           "raw": {
-            "games": 279,
-            "accuracy": 0.6200716845878136,
-            "brier": 0.22091617548643908,
-            "log_loss": 0.6297208949625388
+            "games": 323,
+            "accuracy": 0.6191950464396285,
+            "brier": 0.22393089104406097,
+            "log_loss": 0.63763577836252
           },
           "calibrated": {
-            "games": 279,
-            "accuracy": 0.6236559139784946,
-            "brier": 0.2212339752408691,
-            "log_loss": 0.6305184484874292
+            "games": 323,
+            "accuracy": 0.6222910216718266,
+            "brier": 0.22426261439187742,
+            "log_loss": 0.6385200629889246
           }
         },
         "boosting": {
           "raw": {
-            "games": 279,
-            "accuracy": 0.6630824372759857,
-            "brier": 0.21788338409144137,
-            "log_loss": 0.6245403701501544
+            "games": 323,
+            "accuracy": 0.6594427244582043,
+            "brier": 0.22230072905548126,
+            "log_loss": 0.6365332057584245
           },
           "calibrated": {
-            "games": 279,
-            "accuracy": 0.6666666666666666,
-            "brier": 0.21587958650806147,
-            "log_loss": 0.6187040507036103
+            "games": 323,
+            "accuracy": 0.6625386996904025,
+            "brier": 0.2200635110602428,
+            "log_loss": 0.6294077656904925
           }
         }
       }

@@ -1,57 +1,36 @@
 {
-  "generated_at": "2026-12-07T03:35:55.526200+00:00",
+  "generated_at": "2026-12-08T03:38:18.643866+00:00",
   "nba_referees": {
     "source": "https://official.nba.com/referee-assignments/",
     "status": "ok",
-    "date_expected": "2026-12-06",
+    "date_expected": "2026-12-07",
     "games": [
       {
-        "matchup": "Phoenix @ Houston",
-        "crew_chief": "Nick Buchert (#3)",
-        "referee": "Brian Forte (#45)",
-        "umpire": "Dannica Baroody (#89)",
+        "matchup": "Miami @ Indiana",
+        "crew_chief": "Karl Lane (#77)",
+        "referee": "Jacyn Goble (#68)",
+        "umpire": "Scott Twardoski (#52)",
         "alternate": ""
       },
       {
-        "matchup": "Milwaukee @ Utah",
-        "crew_chief": "Scott Foster (#48)",
-        "referee": "Eric Dalen (#37)",
-        "umpire": "Intae Hwang (#73)",
+        "matchup": "Charlotte @ Toronto",
+        "crew_chief": "Josh Tiven (#58)",
+        "referee": "Mark Lindsay (#29)",
+        "umpire": "Chelisa Painter (#79)",
         "alternate": ""
       },
       {
-        "matchup": "Orlando @ Cleveland",
-        "crew_chief": "Kevin Cutler (#34)",
-        "referee": "Tre Maddox (#23)",
-        "umpire": "Simone Jelks (#81)",
+        "matchup": "Brooklyn @ Chicago",
+        "crew_chief": "James Capers (#19)",
+        "referee": "Bill Kennedy (#55)",
+        "umpire": "CJ Washington (#12)",
         "alternate": ""
       },
       {
-        "matchup": "Washington @ New York",
-        "crew_chief": "Ray Acosta (#54)",
-        "referee": "Ashley Moyer-Gleich (#13)",
-        "umpire": "Suyash Mehta (#47)",
-        "alternate": ""
-      },
-      {
-        "matchup": "LA Clippers @ Minnesota",
-        "crew_chief": "Justin Van Duyne (#64)",
-        "referee": "Jason Goldenberg (#35)",
-        "umpire": "Matt Myers (#43)",
-        "alternate": ""
-      },
-      {
-        "matchup": "L.A. Lakers @ Oklahoma City",
-        "crew_chief": "Tyler Ford (#39)",
-        "referee": "Mousa Dagher (#28)",
-        "umpire": "John Conley (#56)",
-        "alternate": ""
-      },
-      {
-        "matchup": "Sacramento @ Denver",
-        "crew_chief": "Courtney Kirkland (#61)",
-        "referee": "Eric Lewis (#42)",
-        "umpire": "Jenna Reneau (#93)",
+        "matchup": "Golden State @ New Orleans",
+        "crew_chief": "Brent Barnaky (#36)",
+        "referee": "Aaron Smith (#51)",
+        "umpire": "Tyler Ricks (#95)",
         "alternate": ""
       }
     ]

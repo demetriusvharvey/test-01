@@ -1,36 +1,22 @@
 {
-  "generated_at": "2026-12-08T03:38:18.643866+00:00",
+  "generated_at": "2026-12-09T00:49:44.402747+00:00",
   "nba_referees": {
     "source": "https://official.nba.com/referee-assignments/",
     "status": "ok",
-    "date_expected": "2026-12-07",
+    "date_expected": "2026-12-08",
     "games": [
       {
-        "matchup": "Miami @ Indiana",
-        "crew_chief": "Karl Lane (#77)",
-        "referee": "Jacyn Goble (#68)",
-        "umpire": "Scott Twardoski (#52)",
+        "matchup": "Boston @ Atlanta",
+        "crew_chief": "Ben Taylor (#46)",
+        "referee": "Mitchell Ervin (#27)",
+        "umpire": "Marat Kogut (#32)",
         "alternate": ""
       },
       {
-        "matchup": "Charlotte @ Toronto",
-        "crew_chief": "Josh Tiven (#58)",
-        "referee": "Mark Lindsay (#29)",
-        "umpire": "Chelisa Painter (#79)",
-        "alternate": ""
-      },
-      {
-        "matchup": "Brooklyn @ Chicago",
-        "crew_chief": "James Capers (#19)",
-        "referee": "Bill Kennedy (#55)",
-        "umpire": "CJ Washington (#12)",
-        "alternate": ""
-      },
-      {
-        "matchup": "Golden State @ New Orleans",
-        "crew_chief": "Brent Barnaky (#36)",
-        "referee": "Aaron Smith (#51)",
-        "umpire": "Tyler Ricks (#95)",
+        "matchup": "San Antonio @ Memphis",
+        "crew_chief": "Tony Brothers (#25)",
+        "referee": "JB DeRosa (#14)",
+        "umpire": "Natalie Sago (#9)",
         "alternate": ""
       }
     ]

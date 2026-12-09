@@ -12,6 +12,7 @@ from .market import moneyline_calculation
 from .ledger_v2 import snapshot_hash,feature_snapshot
 from .league_forecast import examples,infer
 from .model import project_home
+from .compressed_sqlite import archive_database
 
 
 def metrics(rows):
@@ -118,7 +119,7 @@ def archive_forecasts(root,forecasts,finals,now):
     """Append refreshed observations and immutable confirmed results separately."""
     folder=Path(root)/'observations/production_forecasts';folder.mkdir(parents=True,exist_ok=True)
     file=folder/'ledger.sqlite'
-    with sqlite3.connect(file) as db:
+    with archive_database(file) as db:
         for table in ('forecasts','outcomes','outcome_confirmations'):
             db.execute(f'CREATE TABLE IF NOT EXISTS {table} (key TEXT PRIMARY KEY,payload TEXT NOT NULL)')
             for operation in ('UPDATE','DELETE'):

@@ -1,12 +1,12 @@
 {
-  "evaluated_at": "2026-12-08T13:47:10.596205+00:00",
+  "evaluated_at": "2026-12-09T13:23:21.272008+00:00",
   "invalid_forecasts": 0,
   "models": {
     "nba-efficiency-logistic-v1": {
       "benchmark_missing": 45,
-      "pending": 61,
+      "pending": 73,
       "void": 0,
-      "excluded": 31,
+      "excluded": 33,
       "scenario_agreement": 187,
       "scenario_disagreement": 2,
       "model": {
@@ -36,40 +36,40 @@
     "nba-convex-ensemble-v1": {
       "wins": 152,
       "losses": 81,
-      "pending": 56,
+      "pending": 68,
       "abstained": 8,
       "void": 0,
-      "excluded": 31,
+      "excluded": 33,
       "settled_predictions": 233,
       "accuracy": 0.6523605150214592
     },
     "nba-partial-stint-logistic-v1": {
       "wins": 156,
       "losses": 76,
-      "pending": 56,
+      "pending": 68,
       "abstained": 9,
       "void": 0,
-      "excluded": 31,
+      "excluded": 33,
       "settled_predictions": 232,
       "accuracy": 0.6724137931034483
     },
     "nba-player-box-logistic-v1": {
       "wins": 154,
       "losses": 78,
-      "pending": 56,
+      "pending": 68,
       "abstained": 9,
       "void": 0,
-      "excluded": 31,
+      "excluded": 33,
       "settled_predictions": 232,
       "accuracy": 0.6637931034482759
     },
     "nba-rotation-logistic-v1": {
       "wins": 150,
       "losses": 86,
-      "pending": 56,
+      "pending": 68,
       "abstained": 5,
       "void": 0,
-      "excluded": 31,
+      "excluded": 33,
       "settled_predictions": 236,
       "accuracy": 0.635593220338983
     }

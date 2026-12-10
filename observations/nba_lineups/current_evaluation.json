@@ -1,7 +1,7 @@
 {
   "hypothesis": "H025",
-  "evaluated_at": "2026-12-03T13:40:48.586764+00:00",
-  "input_hash": "ed9bdd75f88bade2d1be5bd20d5de49691fead95e3e4f327ec48026dc2f834be",
+  "evaluated_at": "2026-12-10T01:39:01.277622+00:00",
+  "input_hash": "809dff8ffef0a334d2c00a2a237122569ad12d78910bf20e00cfa6fdb60d7f5e",
   "sources": [
     {
       "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_pbp/play_by_play_2023.parquet",
@@ -49,13 +49,13 @@
     },
     {
       "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_pbp/play_by_play_2027.parquet",
-      "sha256": "60aff2bb0af94f3814440e5ae7bf225d391345bf73be2fee1458b7f67e1f8155",
-      "observed_at": "2026-12-03T13:40:45.628969+00:00",
+      "sha256": "e27bdea3c8d5209bf2772c5065b7c2d22c5034569914cec823df04c9640ef17c",
+      "observed_at": "2026-12-10T01:38:57.509516+00:00",
       "cached": false,
       "starter_source": {
         "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_player_boxscores/player_box_2027.csv",
-        "sha256": "68357787486eac192be21bf8692d6f62a16ff0e9db504fd181d5936e6e3ea6d2",
-        "observed_at": "2026-12-03T12:00:51.066955+00:00"
+        "sha256": "02b228faa57fc2b09c63780a5f460e47643eb198b1f379ef7d80af734e43fb59",
+        "observed_at": "2026-12-09T13:23:20.904441+00:00"
       }
     }
   ],
@@ -129,21 +129,21 @@
     },
     {
       "season_file": 2027,
-      "games_seen": 311,
-      "accepted_games": 184,
-      "rejected_games": 127,
+      "games_seen": 342,
+      "accepted_games": 203,
+      "rejected_games": 139,
       "rejections": {
-        "clock_order": 119,
+        "clock_order": 131,
         "score_order": 1,
         "zero_duration_scoring": 6,
         "substitution_membership": 1
       },
-      "stints": 1318,
+      "stints": 1458,
       "scope": "verified first quarter only; later period starters unknown"
     }
   ],
   "failures": [],
-  "stints": 21447,
+  "stints": 21587,
   "results": [
     {
       "season": "2024-25",
@@ -206,27 +206,27 @@
       "status": "evaluated",
       "training_stints": 14305,
       "validation_stints": 734,
-      "test_stints": 80,
-      "test_games": 45,
-      "test_minutes": 190.18666666666667,
+      "test_stints": 81,
+      "test_games": 46,
+      "test_minutes": 191.58666666666667,
       "players": 454,
       "nuisance_players": 242,
       "alpha": {
         "player": 10000,
         "team": 1000
       },
-      "player_mse": 5844.327599471692,
-      "team_mse": 5786.698048198331,
-      "league_mse": 5846.355304357675,
+      "player_mse": 5884.883632399086,
+      "team_mse": 5827.389608846475,
+      "league_mse": 5886.474348363733,
       "paired_day_test": {
-        "games": 80,
-        "game_days": 28,
-        "mean_difference": 137.00465322720413,
-        "p_value": 0.36966303369663034,
+        "games": 81,
+        "game_days": 29,
+        "mean_difference": 135.98874476172102,
+        "p_value": 0.37366263373662634,
         "iterations": 10000,
         "seed": 20261028
       },
-      "raw_p": 0.36966303369663034,
+      "raw_p": 0.37366263373662634,
       "adjusted_p": 0.5720427957204279
     }
   ],

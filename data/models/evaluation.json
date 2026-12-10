@@ -1,11 +1,11 @@
 {
-  "created_at": "2026-12-03T13:54:55.554864+00:00",
+  "created_at": "2026-12-10T01:48:23.043799+00:00",
   "source_hashes": {
     "nba_team_game_boxscores:40b9a2c4f50d040396c53a45e86d174dcfcb0af3d8105a1c53f33432cf088a86": "40b9a2c4f50d040396c53a45e86d174dcfcb0af3d8105a1c53f33432cf088a86",
     "nba_team_game_boxscores:3f181cbcc8bda22aa878e59e34f638fc10961a9af9b6aaf2d622cccb8028afce": "3f181cbcc8bda22aa878e59e34f638fc10961a9af9b6aaf2d622cccb8028afce",
     "nba_team_game_boxscores:61d696baa530a865f06169be4cfc0992de731c400317e484f9fa146cd6c2321b": "61d696baa530a865f06169be4cfc0992de731c400317e484f9fa146cd6c2321b",
     "nba_team_game_boxscores:f2872cc98025595469847db9da3210521d7ea52ab5d43ce39ffd4f1e6ffbacf1": "f2872cc98025595469847db9da3210521d7ea52ab5d43ce39ffd4f1e6ffbacf1",
-    "nba_team_game_boxscores:359fabef93bdf911ce94a2dd97b68a9dd95e7bee93c294fafad9b67159bc22eb": "359fabef93bdf911ce94a2dd97b68a9dd95e7bee93c294fafad9b67159bc22eb",
+    "nba_team_game_boxscores:240c202016048c274ffd3d328b4301b7ddd1662b818d1c559fb7d3b939102bba": "240c202016048c274ffd3d328b4301b7ddd1662b818d1c559fb7d3b939102bba",
     "nfl_schedules:5357a754c00d97c448ba366226b024afb96afbae980a88f0c1a188c456b8033d": "5357a754c00d97c448ba366226b024afb96afbae980a88f0c1a188c456b8033d",
     "nfl_pbp:e8743a568f99667a8bdcd29ba12224ee1782ad2b7916bee78ee335c099383739": "e8743a568f99667a8bdcd29ba12224ee1782ad2b7916bee78ee335c099383739",
     "nfl_pbp:0c69a71eb39498956c7b1d5c1ca52ce7fe679934a95d1af249facb5ea9829ea4": "0c69a71eb39498956c7b1d5c1ca52ce7fe679934a95d1af249facb5ea9829ea4",
@@ -14,7 +14,7 @@
     "nfl_pbp:2f135887790a013fd004e609e37096bb4816d5cc80b9f19122e1bad478961978": "2f135887790a013fd004e609e37096bb4816d5cc80b9f19122e1bad478961978",
     "nfl_pbp:30f31f1faf184be5a3014395c6830ed81ac5f60a03790e3e4a849dc020a70396": "30f31f1faf184be5a3014395c6830ed81ac5f60a03790e3e4a849dc020a70396"
   },
-  "source_observed_at": "2026-12-03T12:00:50.665012+00:00",
+  "source_observed_at": "2026-12-08T13:47:09.398056+00:00",
   "protocol": "rolling season holdouts; earlier season split by date for tune/calibration; inspected archive is exploratory",
   "historical_odds_qualified": false,
   "leagues": {
@@ -28318,7 +28318,7 @@
           "calibration_method": "platt",
           "calibration_fit_games": 297,
           "calibration_check_games": 219,
-          "test_end": "2026-12-01",
+          "test_end": "2026-12-07",
           "candidate": "score-0.01",
           "logistic_weight": 0.8,
           "tuning_candidates": {
@@ -28750,63 +28750,63 @@
             }
           },
           "ensemble": {
-            "wins": 200,
-            "losses": 110,
-            "sample_size": 310,
-            "accuracy": 0.6451612903225806,
-            "brier": 0.22641958700575665,
-            "log_loss": 0.6476672559556663,
-            "probability_sample": 310,
+            "wins": 218,
+            "losses": 121,
+            "sample_size": 339,
+            "accuracy": 0.6430678466076696,
+            "brier": 0.22671993540682914,
+            "log_loss": 0.648579066065662,
+            "probability_sample": 339,
             "calibration": [
               {
                 "range": [
                   0,
                   0.5
                 ],
-                "sample_size": 132,
-                "mean_probability": 0.25812158632145665,
-                "observed_rate": 0.3484848484848485,
-                "winner_accuracy": 0.6515151515151515
+                "sample_size": 143,
+                "mean_probability": 0.26325627685077585,
+                "observed_rate": 0.34965034965034963,
+                "winner_accuracy": 0.6503496503496503
               },
               {
                 "range": [
                   0.5,
                   0.6
                 ],
-                "sample_size": 49,
-                "mean_probability": 0.5520051299689377,
-                "observed_rate": 0.5918367346938775,
-                "winner_accuracy": 0.5918367346938775
+                "sample_size": 52,
+                "mean_probability": 0.5506288731457818,
+                "observed_rate": 0.5769230769230769,
+                "winner_accuracy": 0.5769230769230769
               },
               {
                 "range": [
                   0.6,
                   0.7
                 ],
-                "sample_size": 38,
-                "mean_probability": 0.6493904634586576,
-                "observed_rate": 0.5526315789473685,
-                "winner_accuracy": 0.5526315789473685
+                "sample_size": 41,
+                "mean_probability": 0.6497714732831068,
+                "observed_rate": 0.5365853658536586,
+                "winner_accuracy": 0.5365853658536586
               },
               {
                 "range": [
                   0.7,
                   0.8
                 ],
-                "sample_size": 41,
-                "mean_probability": 0.7577461075577748,
-                "observed_rate": 0.5609756097560976,
-                "winner_accuracy": 0.5609756097560976
+                "sample_size": 44,
+                "mean_probability": 0.7581528712342503,
+                "observed_rate": 0.5909090909090909,
+                "winner_accuracy": 0.5909090909090909
               },
               {
                 "range": [
                   0.8,
                   0.9
                 ],
-                "sample_size": 29,
-                "mean_probability": 0.852193666629908,
-                "observed_rate": 0.7586206896551724,
-                "winner_accuracy": 0.7586206896551724
+                "sample_size": 38,
+                "mean_probability": 0.8533317552618395,
+                "observed_rate": 0.7368421052631579,
+                "winner_accuracy": 0.7368421052631579
               },
               {
                 "range": [
@@ -28821,63 +28821,63 @@
             ]
           },
           "uncalibrated_ensemble": {
-            "wins": 199,
-            "losses": 111,
-            "sample_size": 310,
-            "accuracy": 0.6419354838709678,
-            "brier": 0.2204973376531015,
-            "log_loss": 0.6297480667659565,
-            "probability_sample": 310,
+            "wins": 218,
+            "losses": 121,
+            "sample_size": 339,
+            "accuracy": 0.6430678466076696,
+            "brier": 0.22114153351836116,
+            "log_loss": 0.6314193043115012,
+            "probability_sample": 339,
             "calibration": [
               {
                 "range": [
                   0,
                   0.5
                 ],
-                "sample_size": 119,
-                "mean_probability": 0.3298093599309971,
-                "observed_rate": 0.33613445378151263,
-                "winner_accuracy": 0.6638655462184874
+                "sample_size": 127,
+                "mean_probability": 0.3319635172745166,
+                "observed_rate": 0.33070866141732286,
+                "winner_accuracy": 0.6692913385826772
               },
               {
                 "range": [
                   0.5,
                   0.6
                 ],
-                "sample_size": 50,
-                "mean_probability": 0.5572244203865365,
-                "observed_rate": 0.52,
-                "winner_accuracy": 0.52
+                "sample_size": 56,
+                "mean_probability": 0.5559083815780286,
+                "observed_rate": 0.5178571428571429,
+                "winner_accuracy": 0.5178571428571429
               },
               {
                 "range": [
                   0.6,
                   0.7
                 ],
-                "sample_size": 58,
-                "mean_probability": 0.6469497603504932,
-                "observed_rate": 0.5689655172413793,
-                "winner_accuracy": 0.5689655172413793
+                "sample_size": 61,
+                "mean_probability": 0.6472301813772942,
+                "observed_rate": 0.5573770491803278,
+                "winner_accuracy": 0.5573770491803278
               },
               {
                 "range": [
                   0.7,
                   0.8
                 ],
-                "sample_size": 46,
-                "mean_probability": 0.7492228610749885,
-                "observed_rate": 0.6086956521739131,
-                "winner_accuracy": 0.6086956521739131
+                "sample_size": 50,
+                "mean_probability": 0.7487646102354353,
+                "observed_rate": 0.62,
+                "winner_accuracy": 0.62
               },
               {
                 "range": [
                   0.8,
                   0.9
                 ],
-                "sample_size": 35,
-                "mean_probability": 0.8534556117585215,
-                "observed_rate": 0.8857142857142857,
-                "winner_accuracy": 0.8857142857142857
+                "sample_size": 43,
+                "mean_probability": 0.8463052773320938,
+                "observed_rate": 0.8604651162790697,
+                "winner_accuracy": 0.8604651162790697
               },
               {
                 "range": [
@@ -28892,63 +28892,63 @@
             ]
           },
           "elo": {
-            "wins": 199,
-            "losses": 111,
-            "sample_size": 310,
-            "accuracy": 0.6419354838709678,
-            "brier": 0.2224158371700509,
-            "log_loss": 0.6341573434620968,
-            "probability_sample": 310,
+            "wins": 216,
+            "losses": 123,
+            "sample_size": 339,
+            "accuracy": 0.6371681415929203,
+            "brier": 0.2242110400968516,
+            "log_loss": 0.6388840434617751,
+            "probability_sample": 339,
             "calibration": [
               {
                 "range": [
                   0,
                   0.5
                 ],
-                "sample_size": 113,
-                "mean_probability": 0.3398301012194258,
-                "observed_rate": 0.3274336283185841,
-                "winner_accuracy": 0.672566371681416
+                "sample_size": 121,
+                "mean_probability": 0.34175396538892505,
+                "observed_rate": 0.3305785123966942,
+                "winner_accuracy": 0.6694214876033058
               },
               {
                 "range": [
                   0.5,
                   0.6
                 ],
-                "sample_size": 45,
-                "mean_probability": 0.5575864865570754,
-                "observed_rate": 0.5555555555555556,
-                "winner_accuracy": 0.5555555555555556
+                "sample_size": 51,
+                "mean_probability": 0.5569391538454483,
+                "observed_rate": 0.5294117647058824,
+                "winner_accuracy": 0.5294117647058824
               },
               {
                 "range": [
                   0.6,
                   0.7
                 ],
-                "sample_size": 64,
-                "mean_probability": 0.6497354459326267,
-                "observed_rate": 0.515625,
-                "winner_accuracy": 0.515625
+                "sample_size": 66,
+                "mean_probability": 0.649706027483468,
+                "observed_rate": 0.5151515151515151,
+                "winner_accuracy": 0.5151515151515151
               },
               {
                 "range": [
                   0.7,
                   0.8
                 ],
-                "sample_size": 52,
-                "mean_probability": 0.7498815775595573,
-                "observed_rate": 0.6346153846153846,
-                "winner_accuracy": 0.6346153846153846
+                "sample_size": 58,
+                "mean_probability": 0.7515504563909438,
+                "observed_rate": 0.6551724137931034,
+                "winner_accuracy": 0.6551724137931034
               },
               {
                 "range": [
                   0.8,
                   0.9
                 ],
-                "sample_size": 33,
-                "mean_probability": 0.8462650733102174,
-                "observed_rate": 0.9090909090909091,
-                "winner_accuracy": 0.9090909090909091
+                "sample_size": 40,
+                "mean_probability": 0.8450751747813792,
+                "observed_rate": 0.85,
+                "winner_accuracy": 0.85
               },
               {
                 "range": [
@@ -28963,10 +28963,10 @@
             ]
           },
           "paired_log_loss_test": {
-            "games": 310,
-            "game_days": 41,
-            "mean_difference": 0.013509912493569509,
-            "p_value": 0.40515948405159485,
+            "games": 339,
+            "game_days": 47,
+            "mean_difference": 0.009695022603886834,
+            "p_value": 0.5175482451754825,
             "iterations": 10000,
             "seed": 20261028
           },
@@ -32378,6 +32378,325 @@
               "probability": 0.7701841083002249,
               "elo": 0.7861917113595704,
               "feature_cutoff": "2026-11-29",
+              "mode": "historical_backtest",
+              "odds_observed_at": null,
+              "prediction_timestamp": null
+            },
+            {
+              "id": "nba:2026-12-02:BKN:OKC",
+              "date": "2026-12-02",
+              "home_win": 0,
+              "probability": 0.8731534938580506,
+              "elo": 0.8644695799222489,
+              "feature_cutoff": "2026-11-30",
+              "mode": "historical_backtest",
+              "odds_observed_at": null,
+              "prediction_timestamp": null
+            },
+            {
+              "id": "nba:2026-12-02:CHA:BOS",
+              "date": "2026-12-02",
+              "home_win": 1,
+              "probability": 0.8583372352767213,
+              "elo": 0.7836977854145806,
+              "feature_cutoff": "2026-11-30",
+              "mode": "historical_backtest",
+              "odds_observed_at": null,
+              "prediction_timestamp": null
+            },
+            {
+              "id": "nba:2026-12-02:DEN:PHI",
+              "date": "2026-12-02",
+              "home_win": 1,
+              "probability": 0.45016438399169223,
+              "elo": 0.594556193585982,
+              "feature_cutoff": "2026-12-01",
+              "mode": "historical_backtest",
+              "odds_observed_at": null,
+              "prediction_timestamp": null
+            },
+            {
+              "id": "nba:2026-12-02:IND:ATL",
+              "date": "2026-12-02",
+              "home_win": 0,
+              "probability": 0.8148786877734134,
+              "elo": 0.8213840358936081,
+              "feature_cutoff": "2026-12-01",
+              "mode": "historical_backtest",
+              "odds_observed_at": null,
+              "prediction_timestamp": null
+            },
+            {
+              "id": "nba:2026-12-02:LAL:NOP",
+              "date": "2026-12-02",
+              "home_win": 0,
+              "probability": 0.15617698104335614,
+              "elo": 0.25226064825370165,
+              "feature_cutoff": "2026-11-30",
+              "mode": "historical_backtest",
+              "odds_observed_at": null,
+              "prediction_timestamp": null
+            },
+            {
+              "id": "nba:2026-12-02:MEM:DET",
+              "date": "2026-12-02",
+              "home_win": 1,
+              "probability": 0.7475794377344661,
+              "elo": 0.7582103692280969,
+              "feature_cutoff": "2026-12-01",
+              "mode": "historical_backtest",
+              "odds_observed_at": null,
+              "prediction_timestamp": null
+            },
+            {
+              "id": "nba:2026-12-02:MIN:LAC",
+              "date": "2026-12-02",
+              "home_win": 0,
+              "probability": 0.1967746429398676,
+              "elo": 0.361731058297086,
+              "feature_cutoff": "2026-12-01",
+              "mode": "historical_backtest",
+              "odds_observed_at": null,
+              "prediction_timestamp": null
+            },
+            {
+              "id": "nba:2026-12-02:NYK:MIL",
+              "date": "2026-12-02",
+              "home_win": 1,
+              "probability": 0.23564299064527638,
+              "elo": 0.30911517896599255,
+              "feature_cutoff": "2026-12-01",
+              "mode": "historical_backtest",
+              "odds_observed_at": null,
+              "prediction_timestamp": null
+            },
+            {
+              "id": "nba:2026-12-02:ORL:DAL",
+              "date": "2026-12-02",
+              "home_win": 0,
+              "probability": 0.5188912743569559,
+              "elo": 0.5226060581320751,
+              "feature_cutoff": "2026-11-30",
+              "mode": "historical_backtest",
+              "odds_observed_at": null,
+              "prediction_timestamp": null
+            },
+            {
+              "id": "nba:2026-12-02:SAC:PHX",
+              "date": "2026-12-02",
+              "home_win": 1,
+              "probability": 0.7599245942186149,
+              "elo": 0.789148609558955,
+              "feature_cutoff": "2026-12-01",
+              "mode": "historical_backtest",
+              "odds_observed_at": null,
+              "prediction_timestamp": null
+            },
+            {
+              "id": "nba:2026-12-02:TOR:SAS",
+              "date": "2026-12-02",
+              "home_win": 1,
+              "probability": 0.8727416799037652,
+              "elo": 0.803911577061967,
+              "feature_cutoff": "2026-12-01",
+              "mode": "historical_backtest",
+              "odds_observed_at": null,
+              "prediction_timestamp": null
+            },
+            {
+              "id": "nba:2026-12-03:CLE:CHI",
+              "date": "2026-12-03",
+              "home_win": 0,
+              "probability": 0.36922109201624137,
+              "elo": 0.4549420995557395,
+              "feature_cutoff": "2026-12-01",
+              "mode": "historical_backtest",
+              "odds_observed_at": null,
+              "prediction_timestamp": null
+            },
+            {
+              "id": "nba:2026-12-03:UTA:POR",
+              "date": "2026-12-03",
+              "home_win": 1,
+              "probability": 0.8669973854094934,
+              "elo": 0.8507227106619952,
+              "feature_cutoff": "2026-12-01",
+              "mode": "historical_backtest",
+              "odds_observed_at": null,
+              "prediction_timestamp": null
+            },
+            {
+              "id": "nba:2026-12-03:WAS:MIA",
+              "date": "2026-12-03",
+              "home_win": 1,
+              "probability": 0.8468321868115538,
+              "elo": 0.8428340316585835,
+              "feature_cutoff": "2026-12-01",
+              "mode": "historical_backtest",
+              "odds_observed_at": null,
+              "prediction_timestamp": null
+            },
+            {
+              "id": "nba:2026-12-04:PHI:ATL",
+              "date": "2026-12-04",
+              "home_win": 1,
+              "probability": 0.51414534787216,
+              "elo": 0.5341001590144183,
+              "feature_cutoff": "2026-12-02",
+              "mode": "historical_backtest",
+              "odds_observed_at": null,
+              "prediction_timestamp": null
+            },
+            {
+              "id": "nba:2026-12-04:SAS:DAL",
+              "date": "2026-12-04",
+              "home_win": 0,
+              "probability": 0.19322974304061102,
+              "elo": 0.30325177574112516,
+              "feature_cutoff": "2026-12-02",
+              "mode": "historical_backtest",
+              "odds_observed_at": null,
+              "prediction_timestamp": null
+            },
+            {
+              "id": "nba:2026-12-05:BOS:DET",
+              "date": "2026-12-05",
+              "home_win": 0,
+              "probability": 0.4961128758483896,
+              "elo": 0.5884826715899242,
+              "feature_cutoff": "2026-12-02",
+              "mode": "historical_backtest",
+              "odds_observed_at": null,
+              "prediction_timestamp": null
+            },
+            {
+              "id": "nba:2026-12-05:MEM:POR",
+              "date": "2026-12-05",
+              "home_win": 0,
+              "probability": 0.6378414264184041,
+              "elo": 0.726948151075038,
+              "feature_cutoff": "2026-12-03",
+              "mode": "historical_backtest",
+              "odds_observed_at": null,
+              "prediction_timestamp": null
+            },
+            {
+              "id": "nba:2026-12-06:LAC:MIN",
+              "date": "2026-12-06",
+              "home_win": 1,
+              "probability": 0.8468748004729523,
+              "elo": 0.7831912491038694,
+              "feature_cutoff": "2026-12-02",
+              "mode": "historical_backtest",
+              "odds_observed_at": null,
+              "prediction_timestamp": null
+            },
+            {
+              "id": "nba:2026-12-06:LAL:OKC",
+              "date": "2026-12-06",
+              "home_win": 0,
+              "probability": 0.4085593013709494,
+              "elo": 0.5004868154316584,
+              "feature_cutoff": "2026-12-02",
+              "mode": "historical_backtest",
+              "odds_observed_at": null,
+              "prediction_timestamp": null
+            },
+            {
+              "id": "nba:2026-12-06:MIL:UTA",
+              "date": "2026-12-06",
+              "home_win": 1,
+              "probability": 0.4809779720299494,
+              "elo": 0.49530293894070637,
+              "feature_cutoff": "2026-12-03",
+              "mode": "historical_backtest",
+              "odds_observed_at": null,
+              "prediction_timestamp": null
+            },
+            {
+              "id": "nba:2026-12-06:ORL:CLE",
+              "date": "2026-12-06",
+              "home_win": 0,
+              "probability": 0.551413412873586,
+              "elo": 0.5722730532954114,
+              "feature_cutoff": "2026-12-03",
+              "mode": "historical_backtest",
+              "odds_observed_at": null,
+              "prediction_timestamp": null
+            },
+            {
+              "id": "nba:2026-12-06:PHX:HOU",
+              "date": "2026-12-06",
+              "home_win": 1,
+              "probability": 0.7836318924851661,
+              "elo": 0.75488827319722,
+              "feature_cutoff": "2026-12-02",
+              "mode": "historical_backtest",
+              "odds_observed_at": null,
+              "prediction_timestamp": null
+            },
+            {
+              "id": "nba:2026-12-06:SAC:DEN",
+              "date": "2026-12-06",
+              "home_win": 1,
+              "probability": 0.8764223040922058,
+              "elo": 0.861651516370077,
+              "feature_cutoff": "2026-12-02",
+              "mode": "historical_backtest",
+              "odds_observed_at": null,
+              "prediction_timestamp": null
+            },
+            {
+              "id": "nba:2026-12-06:WAS:NYK",
+              "date": "2026-12-06",
+              "home_win": 0,
+              "probability": 0.8567525940844134,
+              "elo": 0.8312861204495102,
+              "feature_cutoff": "2026-12-03",
+              "mode": "historical_backtest",
+              "odds_observed_at": null,
+              "prediction_timestamp": null
+            },
+            {
+              "id": "nba:2026-12-07:BKN:CHI",
+              "date": "2026-12-07",
+              "home_win": 0,
+              "probability": 0.6611903149873911,
+              "elo": 0.6730761378418056,
+              "feature_cutoff": "2026-12-03",
+              "mode": "historical_backtest",
+              "odds_observed_at": null,
+              "prediction_timestamp": null
+            },
+            {
+              "id": "nba:2026-12-07:CHA:TOR",
+              "date": "2026-12-07",
+              "home_win": 1,
+              "probability": 0.6647610517725951,
+              "elo": 0.6244531363789768,
+              "feature_cutoff": "2026-12-02",
+              "mode": "historical_backtest",
+              "odds_observed_at": null,
+              "prediction_timestamp": null
+            },
+            {
+              "id": "nba:2026-12-07:GSW:NOP",
+              "date": "2026-12-07",
+              "home_win": 0,
+              "probability": 0.3254963615113678,
+              "elo": 0.449576130778772,
+              "feature_cutoff": "2026-12-02",
+              "mode": "historical_backtest",
+              "odds_observed_at": null,
+              "prediction_timestamp": null
+            },
+            {
+              "id": "nba:2026-12-07:MIA:IND",
+              "date": "2026-12-07",
+              "home_win": 1,
+              "probability": 0.26124185079096673,
+              "elo": 0.32524854373168904,
+              "feature_cutoff": "2026-12-03",
               "mode": "historical_backtest",
               "odds_observed_at": null,
               "prediction_timestamp": null

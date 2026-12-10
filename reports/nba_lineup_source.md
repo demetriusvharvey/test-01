@@ -7,7 +7,7 @@ This is source inspection, not a confirmed lineup reconstruction, trained player
 ```json
 {
   "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_pbp/play_by_play_2027.csv",
-  "checked_at": "2026-12-03T13:40:28.752220+00:00",
+  "checked_at": "2026-12-10T01:38:33.158760+00:00",
   "failures": [],
   "status": "inspected",
   "columns": [

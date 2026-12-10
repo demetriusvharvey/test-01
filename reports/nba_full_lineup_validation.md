@@ -1,6 +1,6 @@
 # NBA uniquely reconstructed regulation-game lineup associations
 
-Run 2026-12-03T13:41:10.784371+00:00. H026. Source failures: 0.
+Run 2026-12-10T01:39:33.152019+00:00. H026. Source failures: 0.
 Source IDs, unique period constraints and explicit substitutions reconstruct stints. Ambiguous games are rejected. Scope: uniquely reconstructed regulation-game. Full-game mode also validates each player against box minutes and excludes overtime. This is postgame training data, not historical pregame availability. No public pick changes.
 
 | Source season | Games seen | Accepted | Rejected | Stints |
@@ -9,7 +9,7 @@ Source IDs, unique period constraints and explicit substitutions reconstruct sti
 | 2024 | 1320 | 107 | 1213 | 3017 |
 | 2025 | 1324 | 91 | 1233 | 2654 |
 | 2026 | 1325 | 85 | 1240 | 2670 |
-| 2027 | 311 | 16 | 295 | 531 |
+| 2027 | 342 | 16 | 326 | 531 |
 
 | Test season | Status | Matched games | Stints | Player MSE | Team MSE | League MSE | BH p |
 |---|---|---:|---:|---:|---:|---:|---:|

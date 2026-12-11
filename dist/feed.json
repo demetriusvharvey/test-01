@@ -1,10 +1,102 @@
 {
-  "generated_at": "2026-12-10T05:05:00.267270+00:00",
+  "generated_at": "2026-12-11T07:10:38.565710+00:00",
   "nba_referees": {
     "source": "https://official.nba.com/referee-assignments/",
-    "status": "no_assignments",
-    "date_expected": "2026-12-10",
-    "games": []
+    "status": "ok",
+    "date_expected": "2026-12-11",
+    "games": [
+      {
+        "matchup": "New York @ Charlotte",
+        "crew_chief": "Jacyn Goble (#68)",
+        "referee": "Nate Green (#41)",
+        "umpire": "Phenizee Ransom (#70)",
+        "alternate": ""
+      },
+      {
+        "matchup": "Chicago @ Orlando",
+        "crew_chief": "Marc Davis (#8)",
+        "referee": "Karl Lane (#77)",
+        "umpire": "Brent Haskill (#92)",
+        "alternate": ""
+      },
+      {
+        "matchup": "Indiana @ Washington",
+        "crew_chief": "Sean Wright (#4)",
+        "referee": "Aaron Smith (#51)",
+        "umpire": "JD Ralls (#80)",
+        "alternate": ""
+      },
+      {
+        "matchup": "New Orleans @ Brooklyn",
+        "crew_chief": "Josh Tiven (#58)",
+        "referee": "Brandon Schwab (#49)",
+        "umpire": "Pat O'Connell (#90)",
+        "alternate": ""
+      },
+      {
+        "matchup": "Cleveland @ Miami",
+        "crew_chief": "Ed Malloy (#7)",
+        "referee": "Jonathan Sterling (#17)",
+        "umpire": "Matt Kallio (#53)",
+        "alternate": ""
+      },
+      {
+        "matchup": "Toronto @ Milwaukee",
+        "crew_chief": "Nick Buchert (#3)",
+        "referee": "Ashley Moyer-Gleich (#13)",
+        "umpire": "Jenna Schroeder (#20)",
+        "alternate": ""
+      },
+      {
+        "matchup": "Oklahoma City @ Phoenix",
+        "crew_chief": "Brent Barnaky (#36)",
+        "referee": "Jason Goldenberg (#35)",
+        "umpire": "Robert Hussey (#85)",
+        "alternate": ""
+      },
+      {
+        "matchup": "Denver @ Golden State",
+        "crew_chief": "Mark Lindsay (#29)",
+        "referee": "Ray Acosta (#54)",
+        "umpire": "Biniam Maru (#94)",
+        "alternate": ""
+      },
+      {
+        "matchup": "Utah @ L.A. Lakers",
+        "crew_chief": "Bill Kennedy (#55)",
+        "referee": "Eric Lewis (#42)",
+        "umpire": "JT Orr (#72)",
+        "alternate": ""
+      },
+      {
+        "matchup": "Minnesota @ Sacramento",
+        "crew_chief": "Brian Forte (#45)",
+        "referee": "Che Flores (#91)",
+        "umpire": "Derrick Collins (#11)",
+        "alternate": ""
+      },
+      {
+        "matchup": "Houston @ LA Clippers",
+        "crew_chief": "Tre Maddox (#23)",
+        "referee": "CJ Washington (#12)",
+        "umpire": "Brett Nansel (#44)",
+        "alternate": ""
+      },
+      {
+        "matchup": "Detroit @ Philadelphia",
+        "crew_chief": "John Goble (#10)",
+        "referee": "Dedric Taylor (#21)",
+        "umpire": "Rodney Mott (#71)",
+        "alternate": ""
+      },
+      {
+        "matchup": "Portland @ Dallas",
+        "crew_chief": "James Williams (#60)",
+        "referee": "Andy Nagy (#18)",
+        "umpire": "Nate Cearley (#84)",
+        "alternate": ""
+      }
+    ]
   },
   "fanduel_moneylines": {
     "source": "The Odds API",

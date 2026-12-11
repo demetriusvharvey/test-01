@@ -4821,5 +4821,174 @@
     ],
     "observed_at": "2026-12-07T23:47:23.035138+00:00",
     "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-10:New York @ Charlotte",
+    "game_date": "2026-12-10",
+    "matchup": "New York @ Charlotte",
+    "crew": [
+      "Jacyn Goble (#68)",
+      "Nate Green (#41)",
+      "Phenizee Ransom (#70)",
+      ""
+    ],
+    "observed_at": "2026-12-11T01:58:04.093428+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-10:Chicago @ Orlando",
+    "game_date": "2026-12-10",
+    "matchup": "Chicago @ Orlando",
+    "crew": [
+      "Marc Davis (#8)",
+      "Karl Lane (#77)",
+      "Brent Haskill (#92)",
+      ""
+    ],
+    "observed_at": "2026-12-11T01:58:04.093428+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-10:Indiana @ Washington",
+    "game_date": "2026-12-10",
+    "matchup": "Indiana @ Washington",
+    "crew": [
+      "Sean Wright (#4)",
+      "Aaron Smith (#51)",
+      "JD Ralls (#80)",
+      ""
+    ],
+    "observed_at": "2026-12-11T01:58:04.093428+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-10:New Orleans @ Brooklyn",
+    "game_date": "2026-12-10",
+    "matchup": "New Orleans @ Brooklyn",
+    "crew": [
+      "Josh Tiven (#58)",
+      "Brandon Schwab (#49)",
+      "Pat O'Connell (#90)",
+      ""
+    ],
+    "observed_at": "2026-12-11T01:58:04.093428+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-10:Cleveland @ Miami",
+    "game_date": "2026-12-10",
+    "matchup": "Cleveland @ Miami",
+    "crew": [
+      "Ed Malloy (#7)",
+      "Jonathan Sterling (#17)",
+      "Matt Kallio (#53)",
+      ""
+    ],
+    "observed_at": "2026-12-11T01:58:04.093428+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-10:Toronto @ Milwaukee",
+    "game_date": "2026-12-10",
+    "matchup": "Toronto @ Milwaukee",
+    "crew": [
+      "Nick Buchert (#3)",
+      "Ashley Moyer-Gleich (#13)",
+      "Jenna Schroeder (#20)",
+      ""
+    ],
+    "observed_at": "2026-12-11T01:58:04.093428+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-10:Oklahoma City @ Phoenix",
+    "game_date": "2026-12-10",
+    "matchup": "Oklahoma City @ Phoenix",
+    "crew": [
+      "Brent Barnaky (#36)",
+      "Jason Goldenberg (#35)",
+      "Robert Hussey (#85)",
+      ""
+    ],
+    "observed_at": "2026-12-11T01:58:04.093428+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-10:Denver @ Golden State",
+    "game_date": "2026-12-10",
+    "matchup": "Denver @ Golden State",
+    "crew": [
+      "Mark Lindsay (#29)",
+      "Ray Acosta (#54)",
+      "Biniam Maru (#94)",
+      ""
+    ],
+    "observed_at": "2026-12-11T01:58:04.093428+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-10:Utah @ L.A. Lakers",
+    "game_date": "2026-12-10",
+    "matchup": "Utah @ L.A. Lakers",
+    "crew": [
+      "Bill Kennedy (#55)",
+      "Eric Lewis (#42)",
+      "JT Orr (#72)",
+      ""
+    ],
+    "observed_at": "2026-12-11T01:58:04.093428+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-10:Minnesota @ Sacramento",
+    "game_date": "2026-12-10",
+    "matchup": "Minnesota @ Sacramento",
+    "crew": [
+      "Brian Forte (#45)",
+      "Che Flores (#91)",
+      "Derrick Collins (#11)",
+      ""
+    ],
+    "observed_at": "2026-12-11T01:58:04.093428+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-10:Houston @ LA Clippers",
+    "game_date": "2026-12-10",
+    "matchup": "Houston @ LA Clippers",
+    "crew": [
+      "Tre Maddox (#23)",
+      "CJ Washington (#12)",
+      "Brett Nansel (#44)",
+      ""
+    ],
+    "observed_at": "2026-12-11T01:58:04.093428+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-10:Detroit @ Philadelphia",
+    "game_date": "2026-12-10",
+    "matchup": "Detroit @ Philadelphia",
+    "crew": [
+      "John Goble (#10)",
+      "Dedric Taylor (#21)",
+      "Rodney Mott (#71)",
+      ""
+    ],
+    "observed_at": "2026-12-11T01:58:04.093428+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-10:Portland @ Dallas",
+    "game_date": "2026-12-10",
+    "matchup": "Portland @ Dallas",
+    "crew": [
+      "James Williams (#60)",
+      "Andy Nagy (#18)",
+      "Nate Cearley (#84)",
+      ""
+    ],
+    "observed_at": "2026-12-11T01:58:04.093428+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
   }
 ]

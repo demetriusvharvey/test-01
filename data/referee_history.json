@@ -5094,5 +5094,83 @@
     ],
     "observed_at": "2026-12-13T01:32:19.087636+00:00",
     "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-13:Boston @ Brooklyn",
+    "game_date": "2026-12-13",
+    "matchup": "Boston @ Brooklyn",
+    "crew": [
+      "Sean Wright (#4)",
+      "Jacyn Goble (#68)",
+      "Tyler Ricks (#95)",
+      ""
+    ],
+    "observed_at": "2026-12-13T14:59:35.376627+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-13:Toronto @ Oklahoma City",
+    "game_date": "2026-12-13",
+    "matchup": "Toronto @ Oklahoma City",
+    "crew": [
+      "Karl Lane (#77)",
+      "Mark Lindsay (#29)",
+      "Dannica Baroody (#89)",
+      ""
+    ],
+    "observed_at": "2026-12-13T14:59:35.376627+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-13:Detroit @ Indiana",
+    "game_date": "2026-12-13",
+    "matchup": "Detroit @ Indiana",
+    "crew": [
+      "Marc Davis (#8)",
+      "Marat Kogut (#32)",
+      "Biniam Maru (#94)",
+      ""
+    ],
+    "observed_at": "2026-12-13T14:59:35.376627+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-13:Houston @ Chicago",
+    "game_date": "2026-12-13",
+    "matchup": "Houston @ Chicago",
+    "crew": [
+      "Justin Van Duyne (#64)",
+      "Nate Green (#41)",
+      "Dedric Taylor (#21)",
+      ""
+    ],
+    "observed_at": "2026-12-13T14:59:35.376627+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-13:LA Clippers @ San Antonio",
+    "game_date": "2026-12-13",
+    "matchup": "LA Clippers @ San Antonio",
+    "crew": [
+      "John Goble (#10)",
+      "Eric Lewis (#42)",
+      "Che Flores (#91)",
+      ""
+    ],
+    "observed_at": "2026-12-13T14:59:35.376627+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-13:New Orleans @ Sacramento",
+    "game_date": "2026-12-13",
+    "matchup": "New Orleans @ Sacramento",
+    "crew": [
+      "Zach Zarba (#15)",
+      "Bill Kennedy (#55)",
+      "JT Orr (#72)",
+      ""
+    ],
+    "observed_at": "2026-12-13T14:59:35.376627+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
   }
 ]

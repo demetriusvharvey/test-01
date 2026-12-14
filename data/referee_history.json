@@ -5250,5 +5250,148 @@
     ],
     "observed_at": "2026-12-14T05:37:38.710001+00:00",
     "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-14:Toronto @ Charlotte",
+    "game_date": "2026-12-14",
+    "matchup": "Toronto @ Charlotte",
+    "crew": [
+      "Tony Brothers (#25)",
+      "Andy Nagy (#18)",
+      "John Conley (#56)",
+      ""
+    ],
+    "observed_at": "2026-12-14T23:23:41.637554+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-14:Brooklyn @ Detroit",
+    "game_date": "2026-12-14",
+    "matchup": "Brooklyn @ Detroit",
+    "crew": [
+      "Justin Van Duyne (#64)",
+      "Robert Hussey (#85)",
+      "Jenna Reneau (#93)",
+      ""
+    ],
+    "observed_at": "2026-12-14T23:23:41.637554+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-14:Philadelphia @ Orlando",
+    "game_date": "2026-12-14",
+    "matchup": "Philadelphia @ Orlando",
+    "crew": [
+      "Kevin Scott (#24)",
+      "JB DeRosa (#14)",
+      "Pat O'Connell (#90)",
+      ""
+    ],
+    "observed_at": "2026-12-14T23:23:41.637554+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-14:Washington @ Boston",
+    "game_date": "2026-12-14",
+    "matchup": "Washington @ Boston",
+    "crew": [
+      "Courtney Kirkland (#61)",
+      "Ed Malloy (#7)",
+      "Matt Kallio (#53)",
+      ""
+    ],
+    "observed_at": "2026-12-14T23:23:41.637554+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-14:Miami @ Chicago",
+    "game_date": "2026-12-14",
+    "matchup": "Miami @ Chicago",
+    "crew": [
+      "Brian Forte (#45)",
+      "Jason Goldenberg (#35)",
+      "Evan Scott (#22)",
+      ""
+    ],
+    "observed_at": "2026-12-14T23:23:41.637554+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-14:Milwaukee @ Dallas",
+    "game_date": "2026-12-14",
+    "matchup": "Milwaukee @ Dallas",
+    "crew": [
+      "Gediminas Petraitis (#50)",
+      "Tre Maddox (#23)",
+      "Che Flores (#91)",
+      ""
+    ],
+    "observed_at": "2026-12-14T23:23:41.637554+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-14:Golden State @ Memphis",
+    "game_date": "2026-12-14",
+    "matchup": "Golden State @ Memphis",
+    "crew": [
+      "Josh Tiven (#58)",
+      "Natalie Sago (#9)",
+      "CJ Washington (#12)",
+      ""
+    ],
+    "observed_at": "2026-12-14T23:23:41.637554+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-14:New York @ Houston",
+    "game_date": "2026-12-14",
+    "matchup": "New York @ Houston",
+    "crew": [
+      "Scott Foster (#48)",
+      "Aaron Smith (#51)",
+      "Mousa Dagher (#28)",
+      ""
+    ],
+    "observed_at": "2026-12-14T23:23:41.637554+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-14:Atlanta @ Phoenix",
+    "game_date": "2026-12-14",
+    "matchup": "Atlanta @ Phoenix",
+    "crew": [
+      "Ben Taylor (#46)",
+      "Sean Corbin (#33)",
+      "Rodney Mott (#71)",
+      ""
+    ],
+    "observed_at": "2026-12-14T23:23:41.637554+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-14:Minnesota @ Utah",
+    "game_date": "2026-12-14",
+    "matchup": "Minnesota @ Utah",
+    "crew": [
+      "Mitchell Ervin (#27)",
+      "Sha'Rae Mitchell (#98)",
+      "Scott Twardoski (#52)",
+      ""
+    ],
+    "observed_at": "2026-12-14T23:23:41.637554+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-14:New Orleans @ L.A. Lakers",
+    "game_date": "2026-12-14",
+    "matchup": "New Orleans @ L.A. Lakers",
+    "crew": [
+      "Ray Acosta (#54)",
+      "John Butler (#30)",
+      "Brett Nansel (#44)",
+      ""
+    ],
+    "observed_at": "2026-12-14T23:23:41.637554+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
   }
 ]

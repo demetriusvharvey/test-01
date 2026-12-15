@@ -5393,5 +5393,31 @@
     ],
     "observed_at": "2026-12-14T23:23:41.637554+00:00",
     "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-15:San Antonio @ Cleveland",
+    "game_date": "2026-12-15",
+    "matchup": "San Antonio @ Cleveland",
+    "crew": [
+      "Sean Wright (#4)",
+      "Jacyn Goble (#68)",
+      "Tyler Ricks (#95)",
+      ""
+    ],
+    "observed_at": "2026-12-15T16:54:09.243077+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-15:Denver @ Portland",
+    "game_date": "2026-12-15",
+    "matchup": "Denver @ Portland",
+    "crew": [
+      "Zach Zarba (#15)",
+      "Karl Lane (#77)",
+      "JT Orr (#72)",
+      ""
+    ],
+    "observed_at": "2026-12-15T16:54:09.243077+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
   }
 ]

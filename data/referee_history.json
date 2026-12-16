@@ -5445,5 +5445,174 @@
     ],
     "observed_at": "2026-12-16T07:50:19.256039+00:00",
     "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-16:Washington @ Boston",
+    "game_date": "2026-12-16",
+    "matchup": "Washington @ Boston",
+    "crew": [
+      "Nick Buchert (#3)",
+      "Kevin Cutler (#34)",
+      "Simone Jelks (#81)",
+      ""
+    ],
+    "observed_at": "2026-12-16T18:28:06.747682+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-16:LA Clippers @ Charlotte",
+    "game_date": "2026-12-16",
+    "matchup": "LA Clippers @ Charlotte",
+    "crew": [
+      "Courtney Kirkland (#61)",
+      "Ashley Moyer-Gleich (#13)",
+      "Matt Kallio (#53)",
+      ""
+    ],
+    "observed_at": "2026-12-16T18:28:06.747682+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-16:Phoenix @ Detroit",
+    "game_date": "2026-12-16",
+    "matchup": "Phoenix @ Detroit",
+    "crew": [
+      "Ed Malloy (#7)",
+      "Jacyn Goble (#68)",
+      "Intae Hwang (#73)",
+      ""
+    ],
+    "observed_at": "2026-12-16T18:28:06.747682+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-16:Golden State @ Indiana",
+    "game_date": "2026-12-16",
+    "matchup": "Golden State @ Indiana",
+    "crew": [
+      "James Capers (#19)",
+      "Justin Van Duyne (#64)",
+      "Jonathan Sterling (#17)",
+      ""
+    ],
+    "observed_at": "2026-12-16T18:28:06.747682+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-16:Cleveland @ Orlando",
+    "game_date": "2026-12-16",
+    "matchup": "Cleveland @ Orlando",
+    "crew": [
+      "Scott Foster (#48)",
+      "Natalie Sago (#9)",
+      "Nate Cearley (#84)",
+      ""
+    ],
+    "observed_at": "2026-12-16T18:28:06.747682+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-16:Dallas @ Brooklyn",
+    "game_date": "2026-12-16",
+    "matchup": "Dallas @ Brooklyn",
+    "crew": [
+      "Tony Brothers (#25)",
+      "Dedric Taylor (#21)",
+      "John Conley (#56)",
+      ""
+    ],
+    "observed_at": "2026-12-16T18:28:06.747682+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-16:San Antonio @ Toronto",
+    "game_date": "2026-12-16",
+    "matchup": "San Antonio @ Toronto",
+    "crew": [
+      "Kevin Scott (#24)",
+      "Marat Kogut (#32)",
+      "Suyash Mehta (#47)",
+      ""
+    ],
+    "observed_at": "2026-12-16T18:28:06.747682+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-16:Utah @ Chicago",
+    "game_date": "2026-12-16",
+    "matchup": "Utah @ Chicago",
+    "crew": [
+      "Josh Tiven (#58)",
+      "Gediminas Petraitis (#50)",
+      "Klajdi Mulla (#97)",
+      ""
+    ],
+    "observed_at": "2026-12-16T18:28:06.747682+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-16:Miami @ Memphis",
+    "game_date": "2026-12-16",
+    "matchup": "Miami @ Memphis",
+    "crew": [
+      "Mark Lindsay (#29)",
+      "Eric Dalen (#37)",
+      "Pat O'Connell (#90)",
+      ""
+    ],
+    "observed_at": "2026-12-16T18:28:06.747682+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-16:New York @ New Orleans",
+    "game_date": "2026-12-16",
+    "matchup": "New York @ New Orleans",
+    "crew": [
+      "John Goble (#10)",
+      "Che Flores (#91)",
+      "Matt Myers (#43)",
+      ""
+    ],
+    "observed_at": "2026-12-16T18:28:06.747682+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-16:Sacramento @ Oklahoma City",
+    "game_date": "2026-12-16",
+    "matchup": "Sacramento @ Oklahoma City",
+    "crew": [
+      "Tre Maddox (#23)",
+      "Sean Corbin (#33)",
+      "Scott Twardoski (#52)",
+      ""
+    ],
+    "observed_at": "2026-12-16T18:28:06.747682+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-16:Milwaukee @ Houston",
+    "game_date": "2026-12-16",
+    "matchup": "Milwaukee @ Houston",
+    "crew": [
+      "James Williams (#60)",
+      "Bill Kennedy (#55)",
+      "Brent Haskill (#92)",
+      ""
+    ],
+    "observed_at": "2026-12-16T18:28:06.747682+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-16:L.A. Lakers @ Minnesota",
+    "game_date": "2026-12-16",
+    "matchup": "L.A. Lakers @ Minnesota",
+    "crew": [
+      "Ben Taylor (#46)",
+      "Mousa Dagher (#28)",
+      "Rodney Mott (#71)",
+      ""
+    ],
+    "observed_at": "2026-12-16T18:28:06.747682+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
   }
 ]

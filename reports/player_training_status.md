@@ -1,6 +1,6 @@
 # Player-impact training status
 
-Checked 2026-12-08T22:05:43.357178+00:00.
+Checked 2026-12-16T04:52:51.328364+00:00.
 This job never changes public picks. Counts are unique eligible games, not repeated forecast snapshots.
 
 | League | Input records | Eligible games | Seasons | Status |

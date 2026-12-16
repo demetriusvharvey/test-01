@@ -6,8 +6,8 @@ Real archived scores; all features use earlier game dates. Logistic trains on ea
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | 2024-25 | 1073 | 1230 | 1225 | 0.5780 | 0.2392 | 0.2139 | 0.6713 | 0.6154 |
 | 2025-26 | 2303 | 1225 | 1225 | 0.6237 | 0.2324 | 0.2092 | 0.6575 | 0.6069 |
-| 2026-27 | 3528 | 1225 | 339 | 0.6165 | 0.2346 | 0.2242 | 0.6617 | 0.6389 |
+| 2026-27 | 3528 | 1225 | 379 | 0.6069 | 0.2358 | 0.2280 | 0.6643 | 0.6482 |
 
-Input SHA-256: 3e8f5a95ec9d67d5b7a7b9951e8a6a37adcdd3fdd5e534aea6cb732dd45b475f. Detailed metrics, reliability bins and artifacts are on the data branch under observations/nba_statistical/3e8f5a95ec9d67d5b7a7b9951e8a6a37adcdd3fdd5e534aea6cb732dd45b475f/evaluation.json.
+Input SHA-256: 8e106a8d2e346fe858d9ee6ee50c2ada9efbda5656446447942e06b28117c0ec. Detailed metrics, reliability bins and artifacts are on the data branch under observations/nba_statistical/8e106a8d2e346fe858d9ee6ee50c2ada9efbda5656446447942e06b28117c0ec/evaluation.json.
 
 This evaluates the score-based NBA logistic baseline, not full player-aware Phase 2. Player/lineup inputs, gradient boosting, source-use qualification and independent future confirmation remain open. No production promotion occurs.

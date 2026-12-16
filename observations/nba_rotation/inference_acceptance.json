@@ -1,66 +1,10 @@
 {
-  "status": "passed",
-  "games_checked": 2,
+  "status": "incomplete",
+  "games_checked": 0,
   "checks": [
     {
       "check": "today_has_forecasts",
-      "passed": true
-    },
-    {
-      "check": "nba:2026-12-08:BOS:ATL:probabilities",
-      "passed": true
-    },
-    {
-      "check": "nba:2026-12-08:BOS:ATL:pregame",
-      "passed": true
-    },
-    {
-      "check": "nba:2026-12-08:BOS:ATL:provenance",
-      "passed": true
-    },
-    {
-      "check": "nba:2026-12-08:BOS:ATL:missingness_and_uncertainty",
-      "passed": true
-    },
-    {
-      "check": "nba:2026-12-08:BOS:ATL:live_roster_injury_join",
-      "passed": true
-    },
-    {
-      "check": "nba:2026-12-08:BOS:ATL:scenario_reproducibility",
-      "passed": true
-    },
-    {
-      "check": "nba:2026-12-08:BOS:ATL:scenario_probabilities",
-      "passed": true
-    },
-    {
-      "check": "nba:2026-12-08:SAS:MEM:probabilities",
-      "passed": true
-    },
-    {
-      "check": "nba:2026-12-08:SAS:MEM:pregame",
-      "passed": true
-    },
-    {
-      "check": "nba:2026-12-08:SAS:MEM:provenance",
-      "passed": true
-    },
-    {
-      "check": "nba:2026-12-08:SAS:MEM:missingness_and_uncertainty",
-      "passed": true
-    },
-    {
-      "check": "nba:2026-12-08:SAS:MEM:live_roster_injury_join",
-      "passed": true
-    },
-    {
-      "check": "nba:2026-12-08:SAS:MEM:scenario_reproducibility",
-      "passed": true
-    },
-    {
-      "check": "nba:2026-12-08:SAS:MEM:scenario_probabilities",
-      "passed": true
+      "passed": false
     }
   ],
   "scope": "model inference and conditional roster/injury integration; not model promotion or causal injury validation"

@@ -1,7 +1,7 @@
 {
   "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_rosters/rosters_2027.csv",
-  "sha256": "0dc9d4702832916860fdd31688c1808654299fb0e127b61df81c4830d8e04b0b",
-  "observed_at": "2026-12-08T13:47:10.575292+00:00",
+  "sha256": "ad9d63b242af397e3d35f65d52e0252a920f3aa3d0fefa66050975e7a36beedf",
+  "observed_at": "2026-12-15T13:53:28.535882+00:00",
   "columns": [
     "season",
     "team_id",

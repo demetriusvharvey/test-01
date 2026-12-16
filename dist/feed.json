@@ -1,22 +1,99 @@
 {
-  "generated_at": "2026-12-16T07:01:37.672264+00:00",
+  "generated_at": "2026-12-16T22:14:22.665261+00:00",
   "nba_referees": {
     "source": "https://official.nba.com/referee-assignments/",
     "status": "ok",
     "date_expected": "2026-12-16",
     "games": [
       {
-        "matchup": "San Antonio @ Cleveland",
-        "crew_chief": "Sean Wright (#4)",
-        "referee": "Jacyn Goble (#68)",
-        "umpire": "Tyler Ricks (#95)",
+        "matchup": "Washington @ Boston",
+        "crew_chief": "Nick Buchert (#3)",
+        "referee": "Kevin Cutler (#34)",
+        "umpire": "Simone Jelks (#81)",
         "alternate": ""
       },
       {
-        "matchup": "Denver @ Portland",
-        "crew_chief": "Zach Zarba (#15)",
-        "referee": "Karl Lane (#77)",
-        "umpire": "JT Orr (#72)",
+        "matchup": "LA Clippers @ Charlotte",
+        "crew_chief": "Courtney Kirkland (#61)",
+        "referee": "Ashley Moyer-Gleich (#13)",
+        "umpire": "Matt Kallio (#53)",
+        "alternate": ""
+      },
+      {
+        "matchup": "Phoenix @ Detroit",
+        "crew_chief": "Ed Malloy (#7)",
+        "referee": "Jacyn Goble (#68)",
+        "umpire": "Intae Hwang (#73)",
+        "alternate": ""
+      },
+      {
+        "matchup": "Golden State @ Indiana",
+        "crew_chief": "James Capers (#19)",
+        "referee": "Justin Van Duyne (#64)",
+        "umpire": "Jonathan Sterling (#17)",
+        "alternate": ""
+      },
+      {
+        "matchup": "Cleveland @ Orlando",
+        "crew_chief": "Scott Foster (#48)",
+        "referee": "Natalie Sago (#9)",
+        "umpire": "Nate Cearley (#84)",
+        "alternate": ""
+      },
+      {
+        "matchup": "Dallas @ Brooklyn",
+        "crew_chief": "Tony Brothers (#25)",
+        "referee": "Dedric Taylor (#21)",
+        "umpire": "John Conley (#56)",
+        "alternate": ""
+      },
+      {
+        "matchup": "San Antonio @ Toronto",
+        "crew_chief": "Kevin Scott (#24)",
+        "referee": "Marat Kogut (#32)",
+        "umpire": "Suyash Mehta (#47)",
+        "alternate": ""
+      },
+      {
+        "matchup": "Utah @ Chicago",
+        "crew_chief": "Josh Tiven (#58)",
+        "referee": "Gediminas Petraitis (#50)",
+        "umpire": "Klajdi Mulla (#97)",
+        "alternate": ""
+      },
+      {
+        "matchup": "Miami @ Memphis",
+        "crew_chief": "Mark Lindsay (#29)",
+        "referee": "Eric Dalen (#37)",
+        "umpire": "Pat O'Connell (#90)",
+        "alternate": ""
+      },
+      {
+        "matchup": "New York @ New Orleans",
+        "crew_chief": "John Goble (#10)",
+        "referee": "Che Flores (#91)",
+        "umpire": "Matt Myers (#43)",
+        "alternate": ""
+      },
+      {
+        "matchup": "Sacramento @ Oklahoma City",
+        "crew_chief": "Tre Maddox (#23)",
+        "referee": "Sean Corbin (#33)",
+        "umpire": "Scott Twardoski (#52)",
+        "alternate": ""
+      },
+      {
+        "matchup": "Milwaukee @ Houston",
+        "crew_chief": "James Williams (#60)",
+        "referee": "Bill Kennedy (#55)",
+        "umpire": "Brent Haskill (#92)",
+        "alternate": ""
+      },
+      {
+        "matchup": "L.A. Lakers @ Minnesota",
+        "crew_chief": "Ben Taylor (#46)",
+        "referee": "Mousa Dagher (#28)",
+        "umpire": "Rodney Mott (#71)",
         "alternate": ""
       }
     ]

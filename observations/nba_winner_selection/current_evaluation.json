@@ -1,7 +1,7 @@
 {
   "hypothesis": "H029",
-  "evaluated_at": "2026-12-10T01:41:25.948651+00:00",
-  "source_input_hash": "c4640d67e7170dcb8cf78f2191829fb2d4a70763eebe463efceea3a96fe21f75",
+  "evaluated_at": "2026-12-16T20:25:28.980006+00:00",
+  "source_input_hash": "537bab1f115fdd8f9ab45015aec89886a5a3a117f9a8052cbf7b24da46e7461a",
   "policy": "up to three highest model winner probabilities, threshold 0.50; 50/50 abstains",
   "results": [
     {
@@ -215,7 +215,7 @@
             "seed": 20261029
           },
           "raw_p": 0.28687131286871315,
-          "adjusted_p_related_tests": 0.6729438167294381
+          "adjusted_p_related_tests": 0.6200602162006023
         },
         "player27": {
           "primary": {
@@ -322,7 +322,7 @@
             "seed": 20261029
           },
           "raw_p": 0.08139186081391861,
-          "adjusted_p_related_tests": 0.6729438167294381
+          "adjusted_p_related_tests": 0.46122054461220546
         },
         "lineup30": {
           "primary": {
@@ -429,7 +429,7 @@
             "seed": 20261029
           },
           "raw_p": 0.32826717328267174,
-          "adjusted_p_related_tests": 0.6729438167294381
+          "adjusted_p_related_tests": 0.6200602162006023
         }
       }
     },
@@ -864,25 +864,25 @@
     },
     {
       "season": "2026-27",
-      "archived_days": 47,
-      "complete_days": 44,
+      "archived_days": 53,
+      "complete_days": 50,
       "excluded_incomplete_days": 3,
-      "complete_games": 323,
+      "complete_games": 365,
       "models": {
         "elo": {
           "primary": {
-            "games": 129,
-            "accuracy": 0.7209302325581395,
-            "brier": 0.19709772539038375,
-            "log_loss": 0.5796958561036384
+            "games": 145,
+            "accuracy": 0.696551724137931,
+            "brier": 0.20778821104613882,
+            "log_loss": 0.6059973754448202
           },
           "accuracy_interval": {
-            "lower": 0.6461538461538462,
-            "upper": 0.792,
+            "lower": 0.6180555555555556,
+            "upper": 0.7659574468085106,
             "draws": 2000,
             "seed": 20261029,
             "unit": "calendar day",
-            "days": 44
+            "days": 50
           },
           "calibration": [
             {
@@ -890,36 +890,36 @@
                 0.5,
                 0.6
               ],
-              "picks": 9,
-              "mean_estimate": 0.5599357907575145,
-              "win_fraction": 0.7777777777777778
+              "picks": 11,
+              "mean_estimate": 0.5540570628200157,
+              "win_fraction": 0.6363636363636364
             },
             {
               "range": [
                 0.6,
                 0.7
               ],
-              "picks": 22,
-              "mean_estimate": 0.659344427209599,
-              "win_fraction": 0.45454545454545453
+              "picks": 25,
+              "mean_estimate": 0.6613231171213414,
+              "win_fraction": 0.48
             },
             {
               "range": [
                 0.7,
                 0.8
               ],
-              "picks": 47,
-              "mean_estimate": 0.7565323575294179,
-              "win_fraction": 0.723404255319149
+              "picks": 52,
+              "mean_estimate": 0.7543747416439545,
+              "win_fraction": 0.7115384615384616
             },
             {
               "range": [
                 0.8,
                 0.9
               ],
-              "picks": 48,
-              "mean_estimate": 0.8417329226957458,
-              "win_fraction": 0.8333333333333334
+              "picks": 54,
+              "mean_estimate": 0.8431743364377914,
+              "win_fraction": 0.7962962962962963
             },
             {
               "range": [
@@ -934,35 +934,35 @@
           "coverage_curve": [
             {
               "threshold": 0.5,
-              "selected_days": 44,
-              "games": 129,
-              "accuracy": 0.7209302325581395,
-              "brier": 0.19709772539038375,
-              "log_loss": 0.5796958561036384
+              "selected_days": 50,
+              "games": 145,
+              "accuracy": 0.696551724137931,
+              "brier": 0.20778821104613882,
+              "log_loss": 0.6059973754448202
             },
             {
               "threshold": 0.6,
-              "selected_days": 43,
-              "games": 120,
-              "accuracy": 0.7166666666666667,
-              "brier": 0.19416920364433654,
-              "log_loss": 0.5732526752548801
+              "selected_days": 49,
+              "games": 134,
+              "accuracy": 0.7014925373134329,
+              "brier": 0.2048277159637693,
+              "log_loss": 0.5998397856626713
             },
             {
               "threshold": 0.7,
-              "selected_days": 40,
-              "games": 98,
-              "accuracy": 0.7755102040816326,
-              "brier": 0.17275120946166697,
-              "log_loss": 0.5277078967508374
+              "selected_days": 44,
+              "games": 109,
+              "accuracy": 0.7522935779816514,
+              "brier": 0.18759887625244626,
+              "log_loss": 0.564052720003308
             },
             {
               "threshold": 0.8,
-              "selected_days": 29,
-              "games": 51,
-              "accuracy": 0.8235294117647058,
-              "brier": 0.14332640249774425,
-              "log_loss": 0.4596168794078402
+              "selected_days": 32,
+              "games": 57,
+              "accuracy": 0.7894736842105263,
+              "brier": 0.1670613448020947,
+              "log_loss": 0.5191582892535888
             }
           ],
           "paired_accuracy_test_vs_elo": null,
@@ -970,18 +970,18 @@
         },
         "team14": {
           "primary": {
-            "games": 129,
-            "accuracy": 0.7364341085271318,
-            "brier": 0.19064933726231945,
-            "log_loss": 0.567350608648756
+            "games": 145,
+            "accuracy": 0.7241379310344828,
+            "brier": 0.1976415170966418,
+            "log_loss": 0.5841084550499923
           },
           "accuracy_interval": {
-            "lower": 0.6692913385826772,
-            "upper": 0.8062015503875969,
+            "lower": 0.6527777777777778,
+            "upper": 0.7862068965517242,
             "draws": 2000,
             "seed": 20261029,
             "unit": "calendar day",
-            "days": 44
+            "days": 50
           },
           "calibration": [
             {
@@ -989,36 +989,36 @@
                 0.5,
                 0.6
               ],
-              "picks": 9,
-              "mean_estimate": 0.5672565263214744,
-              "win_fraction": 0.6666666666666666
+              "picks": 11,
+              "mean_estimate": 0.5626536658530109,
+              "win_fraction": 0.6363636363636364
             },
             {
               "range": [
                 0.6,
                 0.7
               ],
-              "picks": 17,
-              "mean_estimate": 0.6524510835569093,
-              "win_fraction": 0.6470588235294118
+              "picks": 21,
+              "mean_estimate": 0.6546119597459298,
+              "win_fraction": 0.6666666666666666
             },
             {
               "range": [
                 0.7,
                 0.8
               ],
-              "picks": 38,
-              "mean_estimate": 0.7521600833195285,
-              "win_fraction": 0.6842105263157895
+              "picks": 40,
+              "mean_estimate": 0.7526967158327006,
+              "win_fraction": 0.675
             },
             {
               "range": [
                 0.8,
                 0.9
               ],
-              "picks": 60,
-              "mean_estimate": 0.849172558590989,
-              "win_fraction": 0.7833333333333333
+              "picks": 68,
+              "mean_estimate": 0.8501153256451288,
+              "win_fraction": 0.7647058823529411
             },
             {
               "range": [
@@ -1033,62 +1033,62 @@
           "coverage_curve": [
             {
               "threshold": 0.5,
-              "selected_days": 44,
-              "games": 129,
-              "accuracy": 0.7364341085271318,
-              "brier": 0.19064933726231945,
-              "log_loss": 0.567350608648756
+              "selected_days": 50,
+              "games": 145,
+              "accuracy": 0.7241379310344828,
+              "brier": 0.1976415170966418,
+              "log_loss": 0.5841084550499923
             },
             {
               "threshold": 0.6,
-              "selected_days": 43,
-              "games": 120,
-              "accuracy": 0.7416666666666667,
-              "brier": 0.18777342098044061,
-              "log_loss": 0.5610999429028057
+              "selected_days": 49,
+              "games": 134,
+              "accuracy": 0.7313432835820896,
+              "brier": 0.19475314895261397,
+              "log_loss": 0.5780069477877081
             },
             {
               "threshold": 0.7,
-              "selected_days": 42,
-              "games": 103,
-              "accuracy": 0.7572815533980582,
-              "brier": 0.1807215136439174,
-              "log_loss": 0.5458088179996584
+              "selected_days": 46,
+              "games": 113,
+              "accuracy": 0.7433628318584071,
+              "brier": 0.1902157637143661,
+              "log_loss": 0.5684250245607111
             },
             {
               "threshold": 0.8,
-              "selected_days": 34,
-              "games": 65,
-              "accuracy": 0.8,
-              "brier": 0.1604904506772416,
-              "log_loss": 0.501998930918704
+              "selected_days": 38,
+              "games": 73,
+              "accuracy": 0.7808219178082192,
+              "brier": 0.17311420238859979,
+              "log_loss": 0.5319410572968233
             }
           ],
           "paired_accuracy_test_vs_elo": {
-            "games": 129,
-            "game_days": 44,
-            "mean_difference": 0.015503875968992248,
-            "p_value": 0.7519248075192481,
+            "games": 145,
+            "game_days": 50,
+            "mean_difference": 0.027586206896551724,
+            "p_value": 0.3912608739126087,
             "iterations": 10000,
             "seed": 20261029
           },
-          "raw_p": 0.7519248075192481,
-          "adjusted_p_related_tests": 1.0
+          "raw_p": 0.3912608739126087,
+          "adjusted_p_related_tests": 0.6272372762723728
         },
         "player27": {
           "primary": {
-            "games": 129,
-            "accuracy": 0.7596899224806202,
-            "brier": 0.1777870701619075,
-            "log_loss": 0.5373867222216839
+            "games": 145,
+            "accuracy": 0.7517241379310344,
+            "brier": 0.18427279138355565,
+            "log_loss": 0.5538192778488841
           },
           "accuracy_interval": {
-            "lower": 0.6946564885496184,
-            "upper": 0.8244274809160306,
+            "lower": 0.6853146853146853,
+            "upper": 0.8137931034482758,
             "draws": 2000,
             "seed": 20261029,
             "unit": "calendar day",
-            "days": 44
+            "days": 50
           },
           "calibration": [
             {
@@ -1096,106 +1096,106 @@
                 0.5,
                 0.6
               ],
-              "picks": 9,
-              "mean_estimate": 0.5593848127348139,
-              "win_fraction": 0.6666666666666666
+              "picks": 11,
+              "mean_estimate": 0.5531221852807288,
+              "win_fraction": 0.6363636363636364
             },
             {
               "range": [
                 0.6,
                 0.7
               ],
-              "picks": 17,
-              "mean_estimate": 0.6678040448871609,
-              "win_fraction": 0.5882352941176471
+              "picks": 19,
+              "mean_estimate": 0.6655742829505322,
+              "win_fraction": 0.631578947368421
             },
             {
               "range": [
                 0.7,
                 0.8
               ],
-              "picks": 42,
-              "mean_estimate": 0.756234275036677,
-              "win_fraction": 0.7619047619047619
+              "picks": 47,
+              "mean_estimate": 0.7556035481357416,
+              "win_fraction": 0.7659574468085106
             },
             {
               "range": [
                 0.8,
                 0.9
               ],
-              "picks": 55,
-              "mean_estimate": 0.8492758374615971,
-              "win_fraction": 0.8
+              "picks": 61,
+              "mean_estimate": 0.8495625220011717,
+              "win_fraction": 0.7704918032786885
             },
             {
               "range": [
                 0.9,
                 1
               ],
-              "picks": 6,
-              "mean_estimate": 0.9216134671574604,
+              "picks": 7,
+              "mean_estimate": 0.9189878708403284,
               "win_fraction": 1.0
             }
           ],
           "coverage_curve": [
             {
               "threshold": 0.5,
-              "selected_days": 44,
-              "games": 129,
-              "accuracy": 0.7596899224806202,
-              "brier": 0.1777870701619075,
-              "log_loss": 0.5373867222216839
+              "selected_days": 50,
+              "games": 145,
+              "accuracy": 0.7517241379310344,
+              "brier": 0.18427279138355565,
+              "log_loss": 0.5538192778488841
             },
             {
               "threshold": 0.6,
-              "selected_days": 43,
-              "games": 120,
-              "accuracy": 0.7666666666666667,
-              "brier": 0.1749428769231788,
-              "log_loss": 0.5308983171347176
+              "selected_days": 49,
+              "games": 134,
+              "accuracy": 0.7611940298507462,
+              "brier": 0.18129211504866852,
+              "log_loss": 0.5472570909468137
             },
             {
               "threshold": 0.7,
-              "selected_days": 39,
-              "games": 103,
-              "accuracy": 0.7961165048543689,
-              "brier": 0.16178808467665232,
-              "log_loss": 0.5021510788110333
+              "selected_days": 45,
+              "games": 115,
+              "accuracy": 0.782608695652174,
+              "brier": 0.17143907374549874,
+              "log_loss": 0.5258904073883472
             },
             {
               "threshold": 0.8,
-              "selected_days": 33,
-              "games": 61,
-              "accuracy": 0.819672131147541,
-              "brier": 0.14654380228754435,
-              "log_loss": 0.46512148937617065
+              "selected_days": 36,
+              "games": 68,
+              "accuracy": 0.7941176470588235,
+              "brier": 0.16371957023078237,
+              "log_loss": 0.5069793463759635
             }
           ],
           "paired_accuracy_test_vs_elo": {
-            "games": 129,
-            "game_days": 44,
-            "mean_difference": 0.03875968992248062,
-            "p_value": 0.33556644335566443,
+            "games": 145,
+            "game_days": 50,
+            "mean_difference": 0.05517241379310345,
+            "p_value": 0.11308869113088692,
             "iterations": 10000,
             "seed": 20261029
           },
-          "raw_p": 0.33556644335566443,
-          "adjusted_p_related_tests": 0.6729438167294381
+          "raw_p": 0.11308869113088692,
+          "adjusted_p_related_tests": 0.4806269373062694
         },
         "lineup30": {
           "primary": {
-            "games": 129,
-            "accuracy": 0.7674418604651163,
-            "brier": 0.17564763880386908,
-            "log_loss": 0.5305767633228811
+            "games": 145,
+            "accuracy": 0.7586206896551724,
+            "brier": 0.18157970461234985,
+            "log_loss": 0.5449913056854064
           },
           "accuracy_interval": {
-            "lower": 0.7076923076923077,
-            "upper": 0.8267716535433071,
+            "lower": 0.6986301369863014,
+            "upper": 0.815068493150685,
             "draws": 2000,
             "seed": 20261029,
             "unit": "calendar day",
-            "days": 44
+            "days": 50
           },
           "calibration": [
             {
@@ -1203,36 +1203,36 @@
                 0.5,
                 0.6
               ],
-              "picks": 9,
-              "mean_estimate": 0.5560744809905034,
-              "win_fraction": 0.7777777777777778
+              "picks": 11,
+              "mean_estimate": 0.5567611813209645,
+              "win_fraction": 0.7272727272727273
             },
             {
               "range": [
                 0.6,
                 0.7
               ],
-              "picks": 11,
-              "mean_estimate": 0.6716352344410477,
-              "win_fraction": 0.6363636363636364
+              "picks": 14,
+              "mean_estimate": 0.668082670609772,
+              "win_fraction": 0.7142857142857143
             },
             {
               "range": [
                 0.7,
                 0.8
               ],
-              "picks": 50,
-              "mean_estimate": 0.7520689368723538,
-              "win_fraction": 0.66
+              "picks": 54,
+              "mean_estimate": 0.7528607335641909,
+              "win_fraction": 0.6666666666666666
             },
             {
               "range": [
                 0.8,
                 0.9
               ],
-              "picks": 53,
-              "mean_estimate": 0.8498046688927507,
-              "win_fraction": 0.8679245283018868
+              "picks": 60,
+              "mean_estimate": 0.8504946413021675,
+              "win_fraction": 0.8333333333333334
             },
             {
               "range": [
@@ -1247,47 +1247,47 @@
           "coverage_curve": [
             {
               "threshold": 0.5,
-              "selected_days": 44,
-              "games": 129,
-              "accuracy": 0.7674418604651163,
-              "brier": 0.17564763880386908,
-              "log_loss": 0.5305767633228811
+              "selected_days": 50,
+              "games": 145,
+              "accuracy": 0.7586206896551724,
+              "brier": 0.18157970461234985,
+              "log_loss": 0.5449913056854064
             },
             {
               "threshold": 0.6,
-              "selected_days": 43,
-              "games": 120,
-              "accuracy": 0.7666666666666667,
-              "brier": 0.17148305505743638,
-              "log_loss": 0.5212031031414092
+              "selected_days": 49,
+              "games": 134,
+              "accuracy": 0.7611940298507462,
+              "brier": 0.17738223438233564,
+              "log_loss": 0.5356684875548187
             },
             {
               "threshold": 0.7,
-              "selected_days": 41,
-              "games": 109,
-              "accuracy": 0.7798165137614679,
-              "brier": 0.16570334964515265,
-              "log_loss": 0.5082719913251558
+              "selected_days": 46,
+              "games": 120,
+              "accuracy": 0.7666666666666667,
+              "brier": 0.17414340724772656,
+              "log_loss": 0.5281032247358369
             },
             {
               "threshold": 0.8,
-              "selected_days": 32,
-              "games": 59,
-              "accuracy": 0.8813559322033898,
-              "brier": 0.10751122874252628,
-              "log_loss": 0.37333659206225744
+              "selected_days": 35,
+              "games": 66,
+              "accuracy": 0.8484848484848485,
+              "brier": 0.12808408263083979,
+              "log_loss": 0.42155322297231573
             }
           ],
           "paired_accuracy_test_vs_elo": {
-            "games": 129,
-            "game_days": 44,
-            "mean_difference": 0.046511627906976744,
-            "p_value": 0.23597640235976403,
+            "games": 145,
+            "game_days": 50,
+            "mean_difference": 0.06206896551724138,
+            "p_value": 0.07699230076992301,
             "iterations": 10000,
             "seed": 20261029
           },
-          "raw_p": 0.23597640235976403,
-          "adjusted_p_related_tests": 0.6729438167294381
+          "raw_p": 0.07699230076992301,
+          "adjusted_p_related_tests": 0.46122054461220546
         }
       }
     }

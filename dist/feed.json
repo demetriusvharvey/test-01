@@ -1,10 +1,25 @@
 {
-  "generated_at": "2026-12-15T11:31:10.672166+00:00",
+  "generated_at": "2026-12-16T07:01:37.672264+00:00",
   "nba_referees": {
     "source": "https://official.nba.com/referee-assignments/",
-    "status": "no_assignments",
-    "date_expected": "2026-12-15",
-    "games": []
+    "status": "ok",
+    "date_expected": "2026-12-16",
+    "games": [
+      {
+        "matchup": "San Antonio @ Cleveland",
+        "crew_chief": "Sean Wright (#4)",
+        "referee": "Jacyn Goble (#68)",
+        "umpire": "Tyler Ricks (#95)",
+        "alternate": ""
+      },
+      {
+        "matchup": "Denver @ Portland",
+        "crew_chief": "Zach Zarba (#15)",
+        "referee": "Karl Lane (#77)",
+        "umpire": "JT Orr (#72)",
+        "alternate": ""
+      }
+    ]
   },
   "fanduel_moneylines": {
     "source": "The Odds API",

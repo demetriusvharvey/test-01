@@ -5822,5 +5822,44 @@
     ],
     "observed_at": "2026-12-17T18:42:35.204160+00:00",
     "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-18:Portland @ Indiana",
+    "game_date": "2026-12-18",
+    "matchup": "Portland @ Indiana",
+    "crew": [
+      "Brian Forte (#45)",
+      "Andy Nagy (#18)",
+      "Brett Nansel (#44)",
+      ""
+    ],
+    "observed_at": "2026-12-18T07:22:44.474296+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-18:Dallas @ Philadelphia",
+    "game_date": "2026-12-18",
+    "matchup": "Dallas @ Philadelphia",
+    "crew": [
+      "Sean Wright (#4)",
+      "Eric Lewis (#42)",
+      "Tyler Ricks (#95)",
+      ""
+    ],
+    "observed_at": "2026-12-18T07:22:44.474296+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-18:Atlanta @ Denver",
+    "game_date": "2026-12-18",
+    "matchup": "Atlanta @ Denver",
+    "crew": [
+      "Marc Davis (#8)",
+      "Brent Barnaky (#36)",
+      "Brent Haskill (#92)",
+      ""
+    ],
+    "observed_at": "2026-12-18T07:22:44.474296+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
   }
 ]

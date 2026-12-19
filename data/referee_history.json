@@ -6173,5 +6173,57 @@
     ],
     "observed_at": "2026-12-19T06:57:26.039460+00:00",
     "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-19:Portland @ Charlotte",
+    "game_date": "2026-12-19",
+    "matchup": "Portland @ Charlotte",
+    "crew": [
+      "James Capers (#19)",
+      "Brandon Schwab (#49)",
+      "Tyler Ricks (#95)",
+      ""
+    ],
+    "observed_at": "2026-12-19T17:35:33.883597+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-19:Orlando @ Atlanta",
+    "game_date": "2026-12-19",
+    "matchup": "Orlando @ Atlanta",
+    "crew": [
+      "Zach Zarba (#15)",
+      "Mark Lindsay (#29)",
+      "Scott Twardoski (#52)",
+      ""
+    ],
+    "observed_at": "2026-12-19T17:35:33.883597+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-19:Chicago @ Dallas",
+    "game_date": "2026-12-19",
+    "matchup": "Chicago @ Dallas",
+    "crew": [
+      "Marc Davis (#8)",
+      "Brent Barnaky (#36)",
+      "Agon Abazi (#88)",
+      ""
+    ],
+    "observed_at": "2026-12-19T17:35:33.883597+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-19:L.A. Lakers @ Denver",
+    "game_date": "2026-12-19",
+    "matchup": "L.A. Lakers @ Denver",
+    "crew": [
+      "Josh Tiven (#58)",
+      "Eric Dalen (#37)",
+      "Chelisa Painter (#79)",
+      ""
+    ],
+    "observed_at": "2026-12-19T17:35:33.883597+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
   }
 ]

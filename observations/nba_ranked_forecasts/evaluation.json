@@ -1,51 +1,51 @@
 {
-  "evaluated_at": "2026-12-20T18:56:02.823460+00:00",
+  "evaluated_at": "2026-12-20T22:17:39.325550+00:00",
   "data_coverage": {
     "nba-efficiency-logistic-v1": {
-      "audited_attempts": 206,
+      "audited_attempts": 207,
       "audited_days": 50,
       "decision_days": 50,
       "audited_days_without_decision": 0,
       "unavailable_attempts": 0
     },
     "nba-rotation-logistic-v1": {
-      "audited_attempts": 206,
+      "audited_attempts": 207,
       "audited_days": 50,
-      "decision_days": 42,
-      "audited_days_without_decision": 8,
+      "decision_days": 43,
+      "audited_days_without_decision": 7,
       "unavailable_attempts": 46
     },
     "nba-player-box-logistic-v1": {
-      "audited_attempts": 206,
+      "audited_attempts": 207,
       "audited_days": 50,
-      "decision_days": 42,
-      "audited_days_without_decision": 8,
+      "decision_days": 43,
+      "audited_days_without_decision": 7,
       "unavailable_attempts": 46
     },
     "nba-convex-ensemble-v1": {
-      "audited_attempts": 206,
+      "audited_attempts": 207,
       "audited_days": 50,
-      "decision_days": 42,
-      "audited_days_without_decision": 8,
+      "decision_days": 43,
+      "audited_days_without_decision": 7,
       "unavailable_attempts": 46
     },
     "nba-partial-stint-logistic-v1": {
-      "audited_attempts": 206,
+      "audited_attempts": 207,
       "audited_days": 50,
-      "decision_days": 42,
-      "audited_days_without_decision": 8,
+      "decision_days": 43,
+      "audited_days_without_decision": 7,
       "unavailable_attempts": 46
     }
   },
   "policy_version": "nba-top3-scenario-v1",
   "models": {
     "nba-convex-ensemble-v1": {
-      "decisions": 42,
+      "decisions": 43,
       "scenario_abstentions": 6,
       "winner_record": {
         "wins": 79,
         "losses": 27,
-        "pending": 0,
+        "pending": 3,
         "voids": 0,
         "excluded": 11,
         "accuracy": 0.7452830188679245
@@ -53,7 +53,7 @@
       "matched_elo_record": {
         "wins": 75,
         "losses": 30,
-        "pending": 0,
+        "pending": 3,
         "voids": 0,
         "excluded": 13,
         "accuracy": 0.7142857142857143
@@ -100,12 +100,12 @@
       "minimum_settled_review_sample": 300
     },
     "nba-partial-stint-logistic-v1": {
-      "decisions": 42,
+      "decisions": 43,
       "scenario_abstentions": 9,
       "winner_record": {
         "wins": 74,
         "losses": 29,
-        "pending": 0,
+        "pending": 3,
         "voids": 0,
         "excluded": 14,
         "accuracy": 0.7184466019417476
@@ -113,7 +113,7 @@
       "matched_elo_record": {
         "wins": 75,
         "losses": 30,
-        "pending": 0,
+        "pending": 3,
         "voids": 0,
         "excluded": 13,
         "accuracy": 0.7142857142857143
@@ -130,12 +130,12 @@
       "minimum_settled_review_sample": 300
     },
     "nba-player-box-logistic-v1": {
-      "decisions": 42,
+      "decisions": 43,
       "scenario_abstentions": 10,
       "winner_record": {
         "wins": 79,
         "losses": 27,
-        "pending": 0,
+        "pending": 3,
         "voids": 0,
         "excluded": 12,
         "accuracy": 0.7452830188679245
@@ -143,7 +143,7 @@
       "matched_elo_record": {
         "wins": 75,
         "losses": 30,
-        "pending": 0,
+        "pending": 3,
         "voids": 0,
         "excluded": 13,
         "accuracy": 0.7142857142857143
@@ -160,12 +160,12 @@
       "minimum_settled_review_sample": 300
     },
     "nba-rotation-logistic-v1": {
-      "decisions": 42,
-      "scenario_abstentions": 6,
+      "decisions": 43,
+      "scenario_abstentions": 7,
       "winner_record": {
         "wins": 79,
         "losses": 27,
-        "pending": 0,
+        "pending": 3,
         "voids": 0,
         "excluded": 11,
         "accuracy": 0.7452830188679245
@@ -173,7 +173,7 @@
       "matched_elo_record": {
         "wins": 75,
         "losses": 30,
-        "pending": 0,
+        "pending": 3,
         "voids": 0,
         "excluded": 13,
         "accuracy": 0.7142857142857143

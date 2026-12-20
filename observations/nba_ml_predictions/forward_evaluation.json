@@ -1,5 +1,5 @@
 {
-  "evaluated_at": "2026-12-20T18:56:02.823460+00:00",
+  "evaluated_at": "2026-12-20T22:17:39.325550+00:00",
   "invalid_forecasts": 0,
   "models": {
     "nba-efficiency-logistic-v1": {
@@ -36,7 +36,7 @@
     "nba-convex-ensemble-v1": {
       "wins": 193,
       "losses": 109,
-      "pending": 76,
+      "pending": 77,
       "abstained": 9,
       "void": 0,
       "excluded": 36,
@@ -46,7 +46,7 @@
     "nba-partial-stint-logistic-v1": {
       "wins": 197,
       "losses": 104,
-      "pending": 76,
+      "pending": 77,
       "abstained": 10,
       "void": 0,
       "excluded": 36,
@@ -56,7 +56,7 @@
     "nba-player-box-logistic-v1": {
       "wins": 197,
       "losses": 104,
-      "pending": 76,
+      "pending": 77,
       "abstained": 10,
       "void": 0,
       "excluded": 36,
@@ -66,7 +66,7 @@
     "nba-rotation-logistic-v1": {
       "wins": 191,
       "losses": 113,
-      "pending": 76,
+      "pending": 77,
       "abstained": 7,
       "void": 0,
       "excluded": 36,

@@ -6355,5 +6355,135 @@
     ],
     "observed_at": "2026-12-20T14:47:53.468471+00:00",
     "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-21:Washington @ Brooklyn",
+    "game_date": "2026-12-21",
+    "matchup": "Washington @ Brooklyn",
+    "crew": [
+      "Karl Lane (#77)",
+      "Brian Forte (#45)",
+      "Dannica Baroody (#89)",
+      ""
+    ],
+    "observed_at": "2026-12-21T07:27:25.115463+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-21:Houston @ Toronto",
+    "game_date": "2026-12-21",
+    "matchup": "Houston @ Toronto",
+    "crew": [
+      "Tony Brothers (#25)",
+      "Jonathan Sterling (#17)",
+      "Brandon Adair (#67)",
+      ""
+    ],
+    "observed_at": "2026-12-21T07:27:25.115463+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-21:Phoenix @ Memphis",
+    "game_date": "2026-12-21",
+    "matchup": "Phoenix @ Memphis",
+    "crew": [
+      "James Williams (#60)",
+      "Robert Hussey (#85)",
+      "Simone Jelks (#81)",
+      ""
+    ],
+    "observed_at": "2026-12-21T07:27:25.115463+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-21:Utah @ Cleveland",
+    "game_date": "2026-12-21",
+    "matchup": "Utah @ Cleveland",
+    "crew": [
+      "Ben Taylor (#46)",
+      "Dedric Taylor (#21)",
+      "Jenna Reneau (#93)",
+      ""
+    ],
+    "observed_at": "2026-12-21T07:27:25.115463+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-21:Sacramento @ Miami",
+    "game_date": "2026-12-21",
+    "matchup": "Sacramento @ Miami",
+    "crew": [
+      "Bill Kennedy (#55)",
+      "Ray Acosta (#54)",
+      "Suyash Mehta (#47)",
+      ""
+    ],
+    "observed_at": "2026-12-21T07:27:25.115463+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-21:Oklahoma City @ Atlanta",
+    "game_date": "2026-12-21",
+    "matchup": "Oklahoma City @ Atlanta",
+    "crew": [
+      "Scott Foster (#48)",
+      "CJ Washington (#12)",
+      "Nate Cearley (#84)",
+      ""
+    ],
+    "observed_at": "2026-12-21T07:27:25.115463+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-21:San Antonio @ New Orleans",
+    "game_date": "2026-12-21",
+    "matchup": "San Antonio @ New Orleans",
+    "crew": [
+      "Nick Buchert (#3)",
+      "Natalie Sago (#9)",
+      "Phenizee Ransom (#70)",
+      ""
+    ],
+    "observed_at": "2026-12-21T07:27:25.115463+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-21:Detroit @ Boston",
+    "game_date": "2026-12-21",
+    "matchup": "Detroit @ Boston",
+    "crew": [
+      "Sean Wright (#4)",
+      "Mousa Dagher (#28)",
+      "Brett Nansel (#44)",
+      ""
+    ],
+    "observed_at": "2026-12-21T07:27:25.115463+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-21:Golden State @ Milwaukee",
+    "game_date": "2026-12-21",
+    "matchup": "Golden State @ Milwaukee",
+    "crew": [
+      "Courtney Kirkland (#61)",
+      "Ashley Moyer-Gleich (#13)",
+      "Matt Myers (#43)",
+      ""
+    ],
+    "observed_at": "2026-12-21T07:27:25.115463+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-21:Indiana @ LA Clippers",
+    "game_date": "2026-12-21",
+    "matchup": "Indiana @ LA Clippers",
+    "crew": [
+      "Tre Maddox (#23)",
+      "John Butler (#30)",
+      "JT Orr (#72)",
+      ""
+    ],
+    "observed_at": "2026-12-21T07:27:25.115463+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
   }
 ]

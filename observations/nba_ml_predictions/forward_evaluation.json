@@ -1,77 +1,77 @@
 {
-  "evaluated_at": "2026-12-21T01:22:48.650421+00:00",
+  "evaluated_at": "2026-12-21T07:27:28.904589+00:00",
   "invalid_forecasts": 0,
   "models": {
     "nba-efficiency-logistic-v1": {
       "benchmark_missing": 45,
-      "pending": 76,
+      "pending": 71,
       "void": 0,
       "excluded": 36,
-      "scenario_agreement": 252,
+      "scenario_agreement": 259,
       "scenario_disagreement": 4,
       "model": {
-        "games": 314,
-        "accuracy": 0.6401273885350318,
-        "brier": 0.22897414657892048,
-        "log_loss": 0.6531862634438874
+        "games": 321,
+        "accuracy": 0.6448598130841121,
+        "brier": 0.2269588230629113,
+        "log_loss": 0.648549439869219
       },
       "elo": {
-        "games": 269,
-        "accuracy": 0.6282527881040892,
-        "brier": 0.23128890481969253,
-        "log_loss": 0.6585917803466942
+        "games": 276,
+        "accuracy": 0.6304347826086957,
+        "brier": 0.22956083905394653,
+        "log_loss": 0.6544636624098022
       },
       "matched_model": {
-        "games": 269,
-        "accuracy": 0.6356877323420075,
-        "brier": 0.2303913642318835,
-        "log_loss": 0.6563469222545443
+        "games": 276,
+        "accuracy": 0.6413043478260869,
+        "brier": 0.2280115114340223,
+        "log_loss": 0.6508739331996777
       },
-      "brier_difference": -0.0008975405878090259,
-      "log_loss_difference": -0.002244858092149915,
+      "brier_difference": -0.00154932761992424,
+      "log_loss_difference": -0.0035897292101245704,
       "status": "forward_results_available"
     }
   },
   "conditional_winner_records": {
     "nba-convex-ensemble-v1": {
-      "wins": 194,
-      "losses": 111,
-      "pending": 76,
+      "wins": 199,
+      "losses": 113,
+      "pending": 71,
       "abstained": 9,
       "void": 0,
       "excluded": 36,
-      "settled_predictions": 305,
-      "accuracy": 0.6360655737704918
+      "settled_predictions": 312,
+      "accuracy": 0.6378205128205128
     },
     "nba-partial-stint-logistic-v1": {
-      "wins": 198,
-      "losses": 106,
-      "pending": 76,
+      "wins": 203,
+      "losses": 108,
+      "pending": 71,
       "abstained": 10,
       "void": 0,
       "excluded": 36,
-      "settled_predictions": 304,
-      "accuracy": 0.6513157894736842
+      "settled_predictions": 311,
+      "accuracy": 0.6527331189710611
     },
     "nba-player-box-logistic-v1": {
-      "wins": 198,
-      "losses": 106,
-      "pending": 76,
+      "wins": 203,
+      "losses": 108,
+      "pending": 71,
       "abstained": 10,
       "void": 0,
       "excluded": 36,
-      "settled_predictions": 304,
-      "accuracy": 0.6513157894736842
+      "settled_predictions": 311,
+      "accuracy": 0.6527331189710611
     },
     "nba-rotation-logistic-v1": {
-      "wins": 192,
-      "losses": 115,
-      "pending": 76,
+      "wins": 197,
+      "losses": 117,
+      "pending": 71,
       "abstained": 7,
       "void": 0,
       "excluded": 36,
-      "settled_predictions": 307,
-      "accuracy": 0.6254071661237784
+      "settled_predictions": 314,
+      "accuracy": 0.6273885350318471
     }
   },
   "promoted": false,

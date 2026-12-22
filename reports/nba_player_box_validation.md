@@ -1,14 +1,14 @@
 # NBA multi-stat player rotation comparison
 
-Run: 2026-12-16T04:51:58.117782+00:00. Hypothesis H023.
-Parsed played-player rows: 148804. Identical matched modeling games: 5069.
+Run: 2026-12-22T17:40:34.790451+00:00. Hypothesis H023.
+Parsed played-player rows: 149958. Identical matched modeling games: 5113.
 Separate older training, prior-season calibration and later-season testing. Archive previously inspected; exploratory only. All metrics use identical games. No public pick is changed.
 
 | Season | Games | Team Brier | Rotation Brier | Multi-stat Brier | Elo Brier | Multi-stat accuracy | Log loss delta vs rotation | Raw p | BH p |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | 2024-25 | 1209 | 0.21020 | 0.20951 | 0.21045 | 0.21389 | 0.66501 | 0.00231 | 0.40586 | 0.60879 |
 | 2025-26 | 1209 | 0.20638 | 0.20475 | 0.20485 | 0.20848 | 0.68817 | -0.00010 | 0.94511 | 0.94511 |
-| 2026-27 | 363 | 0.22683 | 0.22688 | 0.22851 | 0.22896 | 0.59780 | 0.00294 | 0.30097 | 0.60879 |
+| 2026-27 | 407 | 0.22489 | 0.22473 | 0.22661 | 0.22721 | 0.60442 | 0.00363 | 0.15818 | 0.47455 |
 
 A negative log-loss delta favors the candidate. BH adjustment covers every season reported for H023; prior archived hypotheses are not independent confirmation. Boosting metrics and all failures are retained in the machine-readable evaluation.
 
@@ -16,4 +16,4 @@ The learner estimates coefficients for projected box statistics; it does not est
 
 Steals, blocks and rebounds do not capture all defense. Historical rosters and availability are inferred/unknown. Current source timestamps do not establish historical pregame publication. No ROI or source-use approval is established.
 
-Detailed artifact: observations/nba_player_box/257df2d3c51cbae3dfcfeb3ec9e25b3f74795d3c4b7e5bb76ed1c592fe59caeb/evaluation.json. Trained artifacts remain separate and disabled for public picks.
+Detailed artifact: observations/nba_player_box/08b92df0022f5876f00964b3b7be4d44b9bec83097c6fc0ff729352da1b21695/evaluation.json. Trained artifacts remain separate and disabled for public picks.

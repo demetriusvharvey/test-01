@@ -6,8 +6,8 @@ Fixed-config sklearn logistic and histogram gradient boosting, trained before a 
 |---|---:|---:|---:|---:|---:|---:|
 | 2024-25 | 1225 | 0.2104 | 0.2237 | 0.2139 | 0.6727 | 0.6424 |
 | 2025-26 | 1225 | 0.2077 | 0.2126 | 0.2092 | 0.6824 | 0.6645 |
-| 2026-27 | 379 | 0.2264 | 0.2230 | 0.2280 | 0.6227 | 0.6332 |
+| 2026-27 | 423 | 0.2246 | 0.2219 | 0.2264 | 0.6265 | 0.6336 |
 
-Input hash: 2a92dbc3a1ea9ba989c8745da1ca3f96df6e9eddbde4a976a72cdf3e7608c13e. Detailed results: data branch observations/nba_statistical/2a92dbc3a1ea9ba989c8745da1ca3f96df6e9eddbde4a976a72cdf3e7608c13e/boosting_evaluation.json.
+Input hash: a6a726d5e0bf90db2329cfec7b0f5b5c6e6ba83e9dc36dae0ec6927f87c22496. Detailed results: data branch observations/nba_statistical/a6a726d5e0bf90db2329cfec7b0f5b5c6e6ba83e9dc36dae0ec6927f87c22496/boosting_evaluation.json.
 
 Features include earlier Elo, scoring, rest and home court plus earlier offensive/defensive efficiency, effective FG%, estimated possessions, turnover/rebounding proxies, FT rate and 3P%. Rebounding is a per-possession proxy, not rebound-chance percentage. No player-adjusted rating is implied.

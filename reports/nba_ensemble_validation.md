@@ -1,12 +1,12 @@
 # NBA chronological statistical ensemble
 
-Run: 2026-12-16T04:52:00.854352+00:00. H024 was registered after inspecting H023.
+Run: 2026-12-22T17:40:37.081327+00:00. H024 was registered after inspecting H023.
 Weights are learned from earlier held-out component predictions only. All test comparisons use identical games. The previously inspected archive is exploratory, not independent confirmation.
 
 | Season | Games | Ensemble Brier | Elo Brier | Ensemble log loss | Elo log loss | Earlier-selected component | Raw p | Joint BH p |
 |---|---:|---:|---:|---:|---:|---|---:|---:|
 | 2025-26 | 1209 | 0.20490 | 0.20848 | 0.59642 | 0.60505 | rotation | 0.00590 | 0.02950 |
-| 2026-27 | 363 | 0.22720 | 0.22896 | 0.64561 | 0.65053 | rotation | 0.57794 | 0.72243 |
+| 2026-27 | 407 | 0.22513 | 0.22721 | 0.64096 | 0.64641 | rotation | 0.49425 | 0.61781 |
 
 ## Learned weights
 
@@ -17,4 +17,4 @@ Weights are nonnegative and sum to one. A ten-percentage-point grid is fixed bef
 
 This is a statistical ensemble, not the full market/simulation ensemble from the master prompt. Market and simulator inputs have not earned inclusion. Current injury scenarios are combined only when required components have matching scenarios and timestamps. A team-only result is explicitly labeled and is not claimed injury-adjusted. No public pick changes.
 
-Artifact: observations/nba_ensemble/257df2d3c51cbae3dfcfeb3ec9e25b3f74795d3c4b7e5bb76ed1c592fe59caeb/evaluation.json.
+Artifact: observations/nba_ensemble/08b92df0022f5876f00964b3b7be4d44b9bec83097c6fc0ff729352da1b21695/evaluation.json.

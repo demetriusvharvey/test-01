@@ -6615,5 +6615,44 @@
     ],
     "observed_at": "2026-12-21T17:10:44.935115+00:00",
     "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-22:Toronto @ Washington",
+    "game_date": "2026-12-22",
+    "matchup": "Toronto @ Washington",
+    "crew": [
+      "Bill Kennedy (#55)",
+      "CJ Washington (#12)",
+      "Matt Myers (#43)",
+      ""
+    ],
+    "observed_at": "2026-12-22T19:12:48.602728+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-22:Detroit @ Oklahoma City",
+    "game_date": "2026-12-22",
+    "matchup": "Detroit @ Oklahoma City",
+    "crew": [
+      "James Williams (#60)",
+      "Natalie Sago (#9)",
+      "Klajdi Mulla (#97)",
+      ""
+    ],
+    "observed_at": "2026-12-22T19:12:48.602728+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-22:Dallas @ Golden State",
+    "game_date": "2026-12-22",
+    "matchup": "Dallas @ Golden State",
+    "crew": [
+      "JB DeRosa (#14)",
+      "John Butler (#30)",
+      "JT Orr (#72)",
+      ""
+    ],
+    "observed_at": "2026-12-22T19:12:48.602728+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
   }
 ]

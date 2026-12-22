@@ -1,10 +1,94 @@
 {
-  "status": "incomplete",
-  "games_checked": 0,
+  "status": "passed",
+  "games_checked": 3,
   "checks": [
     {
       "check": "today_has_forecasts",
-      "passed": false
+      "passed": true
+    },
+    {
+      "check": "nba:2026-12-22:DAL:GSW:probabilities",
+      "passed": true
+    },
+    {
+      "check": "nba:2026-12-22:DAL:GSW:pregame",
+      "passed": true
+    },
+    {
+      "check": "nba:2026-12-22:DAL:GSW:provenance",
+      "passed": true
+    },
+    {
+      "check": "nba:2026-12-22:DAL:GSW:missingness_and_uncertainty",
+      "passed": true
+    },
+    {
+      "check": "nba:2026-12-22:DAL:GSW:live_roster_injury_join",
+      "passed": true
+    },
+    {
+      "check": "nba:2026-12-22:DAL:GSW:scenario_reproducibility",
+      "passed": true
+    },
+    {
+      "check": "nba:2026-12-22:DAL:GSW:scenario_probabilities",
+      "passed": true
+    },
+    {
+      "check": "nba:2026-12-22:DET:OKC:probabilities",
+      "passed": true
+    },
+    {
+      "check": "nba:2026-12-22:DET:OKC:pregame",
+      "passed": true
+    },
+    {
+      "check": "nba:2026-12-22:DET:OKC:provenance",
+      "passed": true
+    },
+    {
+      "check": "nba:2026-12-22:DET:OKC:missingness_and_uncertainty",
+      "passed": true
+    },
+    {
+      "check": "nba:2026-12-22:DET:OKC:live_roster_injury_join",
+      "passed": true
+    },
+    {
+      "check": "nba:2026-12-22:DET:OKC:scenario_reproducibility",
+      "passed": true
+    },
+    {
+      "check": "nba:2026-12-22:DET:OKC:scenario_probabilities",
+      "passed": true
+    },
+    {
+      "check": "nba:2026-12-22:TOR:WAS:probabilities",
+      "passed": true
+    },
+    {
+      "check": "nba:2026-12-22:TOR:WAS:pregame",
+      "passed": true
+    },
+    {
+      "check": "nba:2026-12-22:TOR:WAS:provenance",
+      "passed": true
+    },
+    {
+      "check": "nba:2026-12-22:TOR:WAS:missingness_and_uncertainty",
+      "passed": true
+    },
+    {
+      "check": "nba:2026-12-22:TOR:WAS:live_roster_injury_join",
+      "passed": true
+    },
+    {
+      "check": "nba:2026-12-22:TOR:WAS:scenario_reproducibility",
+      "passed": true
+    },
+    {
+      "check": "nba:2026-12-22:TOR:WAS:scenario_probabilities",
+      "passed": true
     }
   ],
   "scope": "model inference and conditional roster/injury integration; not model promotion or causal injury validation"

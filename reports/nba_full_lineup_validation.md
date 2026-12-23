@@ -1,6 +1,6 @@
 # NBA uniquely reconstructed regulation-game lineup associations
 
-Run 2026-12-16T20:23:51.602844+00:00. H026. Source failures: 0.
+Run 2026-12-23T18:03:12.156606+00:00. H026. Source failures: 0.
 Source IDs, unique period constraints and explicit substitutions reconstruct stints. Ambiguous games are rejected. Scope: uniquely reconstructed regulation-game. Full-game mode also validates each player against box minutes and excludes overtime. This is postgame training data, not historical pregame availability. No public pick changes.
 
 | Source season | Games seen | Accepted | Rejected | Stints |
@@ -9,7 +9,7 @@ Source IDs, unique period constraints and explicit substitutions reconstruct sti
 | 2024 | 1320 | 107 | 1213 | 3017 |
 | 2025 | 1324 | 91 | 1233 | 2654 |
 | 2026 | 1325 | 85 | 1240 | 2670 |
-| 2027 | 383 | 1 | 382 | 41 |
+| 2027 | 438 | 2 | 436 | 72 |
 
 | Test season | Status | Matched games | Stints | Player MSE | Team MSE | League MSE | BH p |
 |---|---|---:|---:|---:|---:|---:|---:|
@@ -21,4 +21,4 @@ MSE is minute-weighted squared error in net points per 48 minutes; lower is bett
 
 Ratings control observed teammates/opponents but remain observational associations. H026 tests are jointly corrected with H025. They are not possession RAPM, complete defensive ratings or causal injury effects. Full-game replacement and probability conversion require separate evaluation. All rejected-game reasons, source hashes, thresholds and fold artifacts are retained. No wagering-source approval or profit is established.
 
-Artifact: observations/nba_full_lineups/18e618458d1957f9db18eba85d138cfc8092fd4e4011c2458710cc6116817ac6/evaluation.json.
+Artifact: observations/nba_full_lineups/90eea16017521366cf44bf555a01d574b9b16b3388fda9f43fb2114acc6667a5/evaluation.json.

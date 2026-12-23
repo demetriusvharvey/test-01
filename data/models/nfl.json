@@ -72,14 +72,14 @@
     "player news not a trained input",
     "no verified contemporaneous historical odds"
   ],
-  "exported_at": "2026-12-16T20:27:30.452915+00:00",
-  "input_data_hash": "33e1dc2d969794f718ade773b47590b464cbfde22f874eeba1c779fe5d3f2aa6",
-  "source_observed_at": "2026-12-16T18:28:12.879955+00:00",
+  "exported_at": "2026-12-23T18:16:26.702084+00:00",
+  "input_data_hash": "3fb21aeb73f6fefc9eacd39548b864b911b010a0dd45af066bb642cb57c283a9",
+  "source_observed_at": "2026-12-23T18:11:25.563281+00:00",
   "evaluation_season": "2026",
   "random_seed": 17,
   "sklearn_version": "1.8.0",
   "trainer_source_hash": "90fe6e3bb830d9202bbd5a5564bef8e343d35179e7f247ed0c92699d987f652e",
   "feature_source_hash": "189f6847692db035bfc9f47e7181910cddca85a2f496297d2a813718e1b93141",
   "model_identity_hash": "8829ff3499581ac7f123ff53e775cfcb970b4b229de96551378a4cf823ee5dc4",
-  "artifact_hash": "ecdaeb4f5301c513dd9d09edae0757259f965f4989cebf253ec98c76bab20df0"
+  "artifact_hash": "38fcb69810949ff486708da11436bc0e87f2d95c995bdb2a96ec40f6dd550bdd"
 }

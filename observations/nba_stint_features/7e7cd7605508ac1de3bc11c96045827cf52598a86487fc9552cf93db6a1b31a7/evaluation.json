@@ -1,7 +1,7 @@
 {
   "hypothesis": "H027",
   "partial_coverage": false,
-  "evaluated_at": "2026-12-16T20:24:36.360392+00:00",
+  "evaluated_at": "2026-12-23T18:03:58.635781+00:00",
   "matched_games": 6,
   "season_counts": {
     "2023-24": 5,
@@ -72,13 +72,13 @@
     },
     {
       "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_pbp/play_by_play_2027.parquet",
-      "sha256": "3be594dafa6a92d133f69ff1c8563a310efab740080b40745f31f8effa3cd1f4",
-      "observed_at": "2026-12-16T20:23:20.473122+00:00",
+      "sha256": "c025e0f8f896be32e4eae1b96709769f69cac25d277fec8839e4be28a29d05c9",
+      "observed_at": "2026-12-23T18:02:40.103493+00:00",
       "cached": true,
       "starter_source": {
         "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_player_boxscores/player_box_2027.csv",
-        "sha256": "5999a6c482a5b3bbba60864599a96e2cbbfd414acb76d3f83e7dfe963cb4119a",
-        "observed_at": "2026-12-16T18:28:13.443270+00:00"
+        "sha256": "700036fcd117255ab712c2541bfec46adb9f8a89d97b1e9e8e742e17a1e74ab3",
+        "observed_at": "2026-12-22T17:40:22.669244+00:00"
       }
     }
   ],
@@ -166,16 +166,17 @@
     },
     {
       "season_file": 2027,
-      "games_seen": 383,
-      "accepted_games": 1,
-      "rejected_games": 382,
+      "games_seen": 438,
+      "accepted_games": 2,
+      "rejected_games": 436,
       "rejections": {
-        "period_replay_failure": 260,
-        "action_off_court": 84,
-        "ambiguous_substitution": 22,
-        "overtime_or_incomplete": 16
+        "missing_box_context": 3,
+        "action_off_court": 110,
+        "period_replay_failure": 278,
+        "ambiguous_substitution": 28,
+        "overtime_or_incomplete": 17
       },
-      "stints": 41,
+      "stints": 72,
       "scope": "unique regulation lineups; per-player box-minute validation; overtime excluded"
     }
   ],

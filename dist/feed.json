@@ -1,10 +1,46 @@
 {
-  "generated_at": "2026-12-25T02:38:20.584131+00:00",
+  "generated_at": "2026-12-25T19:56:22.371006+00:00",
   "nba_referees": {
     "source": "https://official.nba.com/referee-assignments/",
-    "status": "no_assignments",
-    "date_expected": "2026-12-24",
-    "games": []
+    "status": "ok",
+    "date_expected": "2026-12-25",
+    "games": [
+      {
+        "matchup": "San Antonio @ New York",
+        "crew_chief": "James Capers (#19)",
+        "referee": "Karl Lane (#77)",
+        "umpire": "Sha'Rae Mitchell (#98)",
+        "alternate": ""
+      },
+      {
+        "matchup": "Miami @ Boston",
+        "crew_chief": "Josh Tiven (#58)",
+        "referee": "Marat Kogut (#32)",
+        "umpire": "Nate Green (#41)",
+        "alternate": ""
+      },
+      {
+        "matchup": "Philadelphia @ L.A. Lakers",
+        "crew_chief": "Tony Brothers (#25)",
+        "referee": "Natalie Sago (#9)",
+        "umpire": "Robert Hussey (#85)",
+        "alternate": ""
+      },
+      {
+        "matchup": "Oklahoma City @ Minnesota",
+        "crew_chief": "Marc Davis (#8)",
+        "referee": "Ray Acosta (#54)",
+        "umpire": "John Butler (#30)",
+        "alternate": ""
+      },
+      {
+        "matchup": "Denver @ Golden State",
+        "crew_chief": "Sean Wright (#4)",
+        "referee": "Ed Malloy (#7)",
+        "umpire": "Jason Goldenberg (#35)",
+        "alternate": ""
+      }
+    ]
   },
   "fanduel_moneylines": {
     "source": "The Odds API",

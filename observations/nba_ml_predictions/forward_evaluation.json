@@ -1,19 +1,19 @@
 {
-  "evaluated_at": "2026-12-25T16:49:49.076528+00:00",
+  "evaluated_at": "2026-12-25T21:41:35.250823+00:00",
   "invalid_forecasts": 0,
   "models": {
     "nba-efficiency-logistic-v1": {
-      "benchmark_missing": 45,
+      "benchmark_missing": 46,
       "pending": 73,
       "void": 0,
       "excluded": 36,
       "scenario_agreement": 287,
       "scenario_disagreement": 4,
       "model": {
-        "games": 349,
-        "accuracy": 0.6361031518624641,
-        "brier": 0.22835952998810066,
-        "log_loss": 0.6508283703983817
+        "games": 350,
+        "accuracy": 0.6371428571428571,
+        "brier": 0.22821101375925626,
+        "log_loss": 0.6505251000930494
       },
       "elo": {
         "games": 304,
@@ -34,44 +34,44 @@
   },
   "conditional_winner_records": {
     "nba-convex-ensemble-v1": {
-      "wins": 214,
+      "wins": 215,
       "losses": 126,
       "pending": 73,
       "abstained": 9,
       "void": 0,
       "excluded": 36,
-      "settled_predictions": 340,
-      "accuracy": 0.6294117647058823
+      "settled_predictions": 341,
+      "accuracy": 0.6304985337243402
     },
     "nba-partial-stint-logistic-v1": {
-      "wins": 220,
+      "wins": 221,
       "losses": 118,
       "pending": 73,
       "abstained": 11,
       "void": 0,
       "excluded": 36,
-      "settled_predictions": 338,
-      "accuracy": 0.650887573964497
+      "settled_predictions": 339,
+      "accuracy": 0.6519174041297935
     },
     "nba-player-box-logistic-v1": {
-      "wins": 218,
+      "wins": 219,
       "losses": 119,
       "pending": 73,
       "abstained": 12,
       "void": 0,
       "excluded": 36,
-      "settled_predictions": 337,
-      "accuracy": 0.6468842729970327
+      "settled_predictions": 338,
+      "accuracy": 0.6479289940828402
     },
     "nba-rotation-logistic-v1": {
-      "wins": 212,
+      "wins": 213,
       "losses": 130,
       "pending": 73,
       "abstained": 7,
       "void": 0,
       "excluded": 36,
-      "settled_predictions": 342,
-      "accuracy": 0.6198830409356725
+      "settled_predictions": 343,
+      "accuracy": 0.6209912536443148
     }
   },
   "promoted": false,

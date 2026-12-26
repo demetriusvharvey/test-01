@@ -1,19 +1,19 @@
 {
-  "evaluated_at": "2026-12-26T01:52:14.972534+00:00",
+  "evaluated_at": "2026-12-26T07:52:55.997970+00:00",
   "invalid_forecasts": 0,
   "models": {
     "nba-efficiency-logistic-v1": {
-      "benchmark_missing": 46,
+      "benchmark_missing": 48,
       "pending": 78,
       "void": 0,
       "excluded": 38,
       "scenario_agreement": 287,
       "scenario_disagreement": 4,
       "model": {
-        "games": 350,
-        "accuracy": 0.6371428571428571,
-        "brier": 0.22821101375925626,
-        "log_loss": 0.6505251000930494
+        "games": 352,
+        "accuracy": 0.6392045454545454,
+        "brier": 0.22767108289848367,
+        "log_loss": 0.6494031161021933
       },
       "elo": {
         "games": 304,
@@ -34,44 +34,44 @@
   },
   "conditional_winner_records": {
     "nba-convex-ensemble-v1": {
-      "wins": 215,
-      "losses": 126,
+      "wins": 216,
+      "losses": 127,
       "pending": 78,
       "abstained": 9,
       "void": 0,
       "excluded": 38,
-      "settled_predictions": 341,
-      "accuracy": 0.6304985337243402
+      "settled_predictions": 343,
+      "accuracy": 0.6297376093294461
     },
     "nba-partial-stint-logistic-v1": {
-      "wins": 221,
-      "losses": 118,
+      "wins": 222,
+      "losses": 119,
       "pending": 78,
       "abstained": 11,
       "void": 0,
       "excluded": 38,
-      "settled_predictions": 339,
-      "accuracy": 0.6519174041297935
+      "settled_predictions": 341,
+      "accuracy": 0.6510263929618768
     },
     "nba-player-box-logistic-v1": {
-      "wins": 219,
-      "losses": 119,
+      "wins": 220,
+      "losses": 120,
       "pending": 78,
       "abstained": 12,
       "void": 0,
       "excluded": 38,
-      "settled_predictions": 338,
-      "accuracy": 0.6479289940828402
+      "settled_predictions": 340,
+      "accuracy": 0.6470588235294118
     },
     "nba-rotation-logistic-v1": {
-      "wins": 213,
-      "losses": 130,
+      "wins": 214,
+      "losses": 131,
       "pending": 78,
       "abstained": 7,
       "void": 0,
       "excluded": 38,
-      "settled_predictions": 343,
-      "accuracy": 0.6209912536443148
+      "settled_predictions": 345,
+      "accuracy": 0.6202898550724638
     }
   },
   "promoted": false,

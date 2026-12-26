@@ -1,36 +1,36 @@
 {
-  "evaluated_at": "2026-12-25T21:41:35.250823+00:00",
+  "evaluated_at": "2026-12-26T01:52:14.972534+00:00",
   "data_coverage": {
     "nba-efficiency-logistic-v1": {
-      "audited_attempts": 224,
+      "audited_attempts": 225,
       "audited_days": 54,
       "decision_days": 54,
       "audited_days_without_decision": 0,
       "unavailable_attempts": 0
     },
     "nba-rotation-logistic-v1": {
-      "audited_attempts": 224,
+      "audited_attempts": 225,
       "audited_days": 54,
       "decision_days": 47,
       "audited_days_without_decision": 7,
       "unavailable_attempts": 46
     },
     "nba-player-box-logistic-v1": {
-      "audited_attempts": 224,
+      "audited_attempts": 225,
       "audited_days": 54,
       "decision_days": 47,
       "audited_days_without_decision": 7,
       "unavailable_attempts": 46
     },
     "nba-convex-ensemble-v1": {
-      "audited_attempts": 224,
+      "audited_attempts": 225,
       "audited_days": 54,
       "decision_days": 47,
       "audited_days_without_decision": 7,
       "unavailable_attempts": 46
     },
     "nba-partial-stint-logistic-v1": {
-      "audited_attempts": 224,
+      "audited_attempts": 225,
       "audited_days": 54,
       "decision_days": 47,
       "audited_days_without_decision": 7,
@@ -45,17 +45,17 @@
       "winner_record": {
         "wins": 87,
         "losses": 30,
-        "pending": 2,
+        "pending": 0,
         "voids": 0,
-        "excluded": 12,
+        "excluded": 14,
         "accuracy": 0.7435897435897436
       },
       "matched_elo_record": {
         "wins": 82,
         "losses": 35,
-        "pending": 2,
+        "pending": 0,
         "voids": 0,
-        "excluded": 14,
+        "excluded": 16,
         "accuracy": 0.7008547008547008
       },
       "fully_settled_day_comparison": {
@@ -75,17 +75,17 @@
       "winner_record": {
         "wins": 104,
         "losses": 35,
-        "pending": 2,
+        "pending": 0,
         "voids": 0,
-        "excluded": 14,
+        "excluded": 16,
         "accuracy": 0.7482014388489209
       },
       "matched_elo_record": {
         "wins": 99,
         "losses": 40,
-        "pending": 2,
+        "pending": 0,
         "voids": 0,
-        "excluded": 14,
+        "excluded": 16,
         "accuracy": 0.7122302158273381
       },
       "fully_settled_day_comparison": {
@@ -105,17 +105,17 @@
       "winner_record": {
         "wins": 81,
         "losses": 33,
-        "pending": 3,
+        "pending": 1,
         "voids": 0,
-        "excluded": 14,
+        "excluded": 16,
         "accuracy": 0.7105263157894737
       },
       "matched_elo_record": {
         "wins": 82,
         "losses": 35,
-        "pending": 2,
+        "pending": 0,
         "voids": 0,
-        "excluded": 14,
+        "excluded": 16,
         "accuracy": 0.7008547008547008
       },
       "fully_settled_day_comparison": {
@@ -135,17 +135,17 @@
       "winner_record": {
         "wins": 87,
         "losses": 30,
-        "pending": 2,
+        "pending": 0,
         "voids": 0,
-        "excluded": 13,
+        "excluded": 15,
         "accuracy": 0.7435897435897436
       },
       "matched_elo_record": {
         "wins": 82,
         "losses": 35,
-        "pending": 2,
+        "pending": 0,
         "voids": 0,
-        "excluded": 14,
+        "excluded": 16,
         "accuracy": 0.7008547008547008
       },
       "fully_settled_day_comparison": {
@@ -165,17 +165,17 @@
       "winner_record": {
         "wins": 87,
         "losses": 30,
-        "pending": 2,
+        "pending": 0,
         "voids": 0,
-        "excluded": 12,
+        "excluded": 14,
         "accuracy": 0.7435897435897436
       },
       "matched_elo_record": {
         "wins": 82,
         "losses": 35,
-        "pending": 2,
+        "pending": 0,
         "voids": 0,
-        "excluded": 14,
+        "excluded": 16,
         "accuracy": 0.7008547008547008
       },
       "fully_settled_day_comparison": {

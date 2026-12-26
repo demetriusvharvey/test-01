@@ -6914,5 +6914,70 @@
     ],
     "observed_at": "2026-12-25T16:49:40.017871+00:00",
     "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-26:San Antonio @ New York",
+    "game_date": "2026-12-26",
+    "matchup": "San Antonio @ New York",
+    "crew": [
+      "James Capers (#19)",
+      "Karl Lane (#77)",
+      "Sha'Rae Mitchell (#98)",
+      ""
+    ],
+    "observed_at": "2026-12-26T07:52:49.992017+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-26:Miami @ Boston",
+    "game_date": "2026-12-26",
+    "matchup": "Miami @ Boston",
+    "crew": [
+      "Josh Tiven (#58)",
+      "Marat Kogut (#32)",
+      "Nate Green (#41)",
+      ""
+    ],
+    "observed_at": "2026-12-26T07:52:49.992017+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-26:Philadelphia @ L.A. Lakers",
+    "game_date": "2026-12-26",
+    "matchup": "Philadelphia @ L.A. Lakers",
+    "crew": [
+      "Tony Brothers (#25)",
+      "Natalie Sago (#9)",
+      "Robert Hussey (#85)",
+      ""
+    ],
+    "observed_at": "2026-12-26T07:52:49.992017+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-26:Oklahoma City @ Minnesota",
+    "game_date": "2026-12-26",
+    "matchup": "Oklahoma City @ Minnesota",
+    "crew": [
+      "Marc Davis (#8)",
+      "Ray Acosta (#54)",
+      "John Butler (#30)",
+      ""
+    ],
+    "observed_at": "2026-12-26T07:52:49.992017+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-26:Denver @ Golden State",
+    "game_date": "2026-12-26",
+    "matchup": "Denver @ Golden State",
+    "crew": [
+      "Sean Wright (#4)",
+      "Ed Malloy (#7)",
+      "Jason Goldenberg (#35)",
+      ""
+    ],
+    "observed_at": "2026-12-26T07:52:49.992017+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
   }
 ]

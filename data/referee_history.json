@@ -7239,5 +7239,161 @@
     ],
     "observed_at": "2026-12-27T15:45:04.296740+00:00",
     "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-28:Oklahoma City @ Houston",
+    "game_date": "2026-12-28",
+    "matchup": "Oklahoma City @ Houston",
+    "crew": [
+      "Courtney Kirkland (#61)",
+      "Dedric Taylor (#21)",
+      "Derrick Collins (#11)",
+      ""
+    ],
+    "observed_at": "2026-12-28T06:04:08.277906+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-28:Washington @ Cleveland",
+    "game_date": "2026-12-28",
+    "matchup": "Washington @ Cleveland",
+    "crew": [
+      "Brent Barnaky (#36)",
+      "Sean Corbin (#33)",
+      "Simone Jelks (#81)",
+      ""
+    ],
+    "observed_at": "2026-12-28T06:04:08.277906+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-28:Charlotte @ Miami",
+    "game_date": "2026-12-28",
+    "matchup": "Charlotte @ Miami",
+    "crew": [
+      "Justin Van Duyne (#64)",
+      "Andy Nagy (#18)",
+      "JT Orr (#72)",
+      ""
+    ],
+    "observed_at": "2026-12-28T06:04:08.277906+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-28:Brooklyn @ New York",
+    "game_date": "2026-12-28",
+    "matchup": "Brooklyn @ New York",
+    "crew": [
+      "Curtis Blair (#74)",
+      "John Butler (#30)",
+      "Tyler Ricks (#95)",
+      ""
+    ],
+    "observed_at": "2026-12-28T06:04:08.277906+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-28:Milwaukee @ Orlando",
+    "game_date": "2026-12-28",
+    "matchup": "Milwaukee @ Orlando",
+    "crew": [
+      "Jacyn Goble (#68)",
+      "Sha'Rae Mitchell (#98)",
+      "Dannica Baroody (#89)",
+      ""
+    ],
+    "observed_at": "2026-12-28T06:04:08.277906+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-28:Utah @ Sacramento",
+    "game_date": "2026-12-28",
+    "matchup": "Utah @ Sacramento",
+    "crew": [
+      "Ed Malloy (#7)",
+      "Tre Maddox (#23)",
+      "Nate Cearley (#84)",
+      ""
+    ],
+    "observed_at": "2026-12-28T06:04:08.277906+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-28:Portland @ Detroit",
+    "game_date": "2026-12-28",
+    "matchup": "Portland @ Detroit",
+    "crew": [
+      "JB DeRosa (#14)",
+      "Ray Acosta (#54)",
+      "Suyash Mehta (#47)",
+      ""
+    ],
+    "observed_at": "2026-12-28T06:04:08.277906+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-28:Atlanta @ San Antonio",
+    "game_date": "2026-12-28",
+    "matchup": "Atlanta @ San Antonio",
+    "crew": [
+      "Scott Foster (#48)",
+      "Jonathan Sterling (#17)",
+      "Brandon Adair (#67)",
+      ""
+    ],
+    "observed_at": "2026-12-28T06:04:08.277906+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-28:Indiana @ Denver",
+    "game_date": "2026-12-28",
+    "matchup": "Indiana @ Denver",
+    "crew": [
+      "Kevin Cutler (#34)",
+      "Robert Hussey (#85)",
+      "CJ Washington (#12)",
+      ""
+    ],
+    "observed_at": "2026-12-28T06:04:08.277906+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-28:Minnesota @ Golden State",
+    "game_date": "2026-12-28",
+    "matchup": "Minnesota @ Golden State",
+    "crew": [
+      "James Williams (#60)",
+      "Natalie Sago (#9)",
+      "Brett Nansel (#44)",
+      ""
+    ],
+    "observed_at": "2026-12-28T06:04:08.277906+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-28:Philadelphia @ LA Clippers",
+    "game_date": "2026-12-28",
+    "matchup": "Philadelphia @ LA Clippers",
+    "crew": [
+      "Brian Forte (#45)",
+      "Jason Goldenberg (#35)",
+      "Jenna Schroeder (#20)",
+      ""
+    ],
+    "observed_at": "2026-12-28T06:04:08.277906+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-28:Memphis @ L.A. Lakers",
+    "game_date": "2026-12-28",
+    "matchup": "Memphis @ L.A. Lakers",
+    "crew": [
+      "Sean Wright (#4)",
+      "Mousa Dagher (#28)",
+      "John Conley (#56)",
+      ""
+    ],
+    "observed_at": "2026-12-28T06:04:08.277906+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
   }
 ]

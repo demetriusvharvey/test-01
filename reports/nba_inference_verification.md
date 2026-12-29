@@ -1,66 +1,66 @@
 # NBA trained-model inference verification
 
-Run: 2026-12-22T17:40:37.601326+00:00. Status: research_forecasts_recorded.
+Run: 2026-12-29T18:17:57.474350+00:00. Status: research_forecasts_recorded.
 Actual scheduled games and trained efficiency logistic artifact. The baseline columns are team-only probabilities; availability ranges come from the separately trained rotation model. Conditional ranges are sensitivity checks, not confidence intervals or weighted predictions. These outputs do not replace public picks.
 
 | Game | Baseline home probability | Baseline away probability | Availability status | Scenarios | Conditional home range | Consistent winner |
 |---|---:|---:|---|---:|---|---|
-| DAL at GSW | 0.4970 | 0.5030 | conditional_research_only | 64 | 0.4503–0.5219 | unresolved |
-| DET at OKC | 0.6179 | 0.3821 | conditional_research_only | 2 | 0.6401–0.6464 | OKC |
-| TOR at WAS | 0.3262 | 0.6738 | conditional_research_only | 8 | 0.3200–0.3498 | TOR |
-| CHA at ORL | 0.6872 | 0.3128 | conditional_research_only | 1 | 0.7031–0.7031 | ORL |
-| CHI at MIA | 0.6827 | 0.3173 | conditional_research_only | 2 | 0.6905–0.6917 | MIA |
-| CLE at WAS | 0.3489 | 0.6511 | conditional_research_only | 8 | 0.3533–0.3784 | CLE |
-| DAL at SAC | 0.2877 | 0.7123 | conditional_research_only | 4 | 0.2714–0.2899 | DAL |
-| DEN at LAL | 0.6561 | 0.3439 | conditional_research_only | 4 | 0.7382–0.7393 | LAL |
-| DET at ATL | 0.5215 | 0.4785 | conditional_research_only | 1 | 0.5586–0.5586 | ATL |
-| GSW at LAC | 0.4907 | 0.5093 | conditional_research_only | 64 | 0.4219–0.4834 | GSW |
-| HOU at PHI | 0.4753 | 0.5247 | conditional_research_only | 2 | 0.4780–0.4780 | HOU |
-| IND at PHX | 0.6183 | 0.3817 | conditional_research_only | 8 | 0.6347–0.6623 | PHX |
-| MIN at MIL | 0.1791 | 0.8209 | conditional_research_only | 2 | 0.1589–0.1707 | MIN |
-| OKC at NOP | 0.2025 | 0.7975 | conditional_research_only | 2 | 0.1896–0.1938 | OKC |
-| POR at BOS | 0.7184 | 0.2816 | conditional_research_only | 8 | 0.6620–0.6938 | BOS |
-| SAS at BKN | 0.1654 | 0.8346 | conditional_research_only | 64 | 0.1246–0.1734 | SAS |
-| TOR at MEM | 0.5666 | 0.4334 | conditional_research_only | 8 | 0.5264–0.5484 | MEM |
-| UTA at NYK | 0.8229 | 0.1771 | conditional_research_only | 4 | 0.8440–0.8553 | NYK |
-| DEN at GSW | 0.4160 | 0.5840 | conditional_research_only | 32 | 0.4990–0.5486 | unresolved |
-| MIA at BOS | 0.6990 | 0.3010 | conditional_research_only | 2 | 0.6846–0.6912 | BOS |
-| OKC at MIN | 0.5927 | 0.4073 | conditional_research_only | 4 | 0.5752–0.6025 | MIN |
-| PHI at LAL | 0.6574 | 0.3426 | conditional_research_only | 4 | 0.6407–0.6412 | LAL |
-| SAS at NYK | 0.4365 | 0.5635 | conditional_research_only | 32 | 0.4388–0.5031 | unresolved |
-| CHA at ATL | 0.6881 | 0.3119 | conditional_research_only | 1 | 0.7053–0.7053 | ATL |
-| DET at CHI | 0.4287 | 0.5713 | conditional_research_only | 2 | 0.4186–0.4199 | DET |
-| IND at UTA | 0.4266 | 0.5734 | conditional_research_only | 4 | 0.4219–0.4280 | IND |
-| MEM at LAC | 0.4481 | 0.5519 | conditional_research_only | 16 | 0.4218–0.4396 | MEM |
-| NOP at BKN | 0.6063 | 0.3937 | conditional_research_only | 8 | 0.5329–0.5865 | BKN |
-| PHX at DAL | 0.5655 | 0.4345 | conditional_research_only | 8 | 0.5473–0.5933 | DAL |
-| POR at WAS | 0.2575 | 0.7425 | conditional_research_only | 16 | 0.2371–0.2711 | POR |
-| TOR at ORL | 0.6295 | 0.3705 | conditional_research_only | 2 | 0.6343–0.6501 | ORL |
-| ATL at SAS | 0.7454 | 0.2546 | conditional_research_only | 8 | 0.6956–0.7304 | SAS |
-| BKN at NYK | 0.8139 | 0.1861 | conditional_research_only | 32 | 0.8298–0.8687 | NYK |
-| CHA at MIA | 0.7180 | 0.2820 | conditional_research_only | 1 | 0.7048–0.7048 | MIA |
-| IND at DEN | 0.6949 | 0.3051 | conditional_research_only | 8 | 0.6187–0.6255 | DEN |
-| MEM at LAL | 0.7435 | 0.2565 | conditional_research_only | 8 | 0.7486–0.7526 | LAL |
-| MIL at ORL | 0.8173 | 0.1827 | conditional_research_only | 1 | 0.8374–0.8374 | ORL |
-| MIN at GSW | 0.3614 | 0.6386 | conditional_research_only | 32 | 0.3215–0.3855 | MIN |
-| OKC at HOU | 0.5867 | 0.4133 | conditional_research_only | 2 | 0.5720–0.5786 | HOU |
-| PHI at LAC | 0.4145 | 0.5855 | conditional_research_only | 8 | 0.3702–0.3827 | PHI |
-| POR at DET | 0.5902 | 0.4098 | conditional_research_only | 4 | 0.5392–0.5677 | DET |
-| UTA at SAC | 0.4713 | 0.5287 | conditional_research_only | 1 | 0.5027–0.5027 | SAC |
-| WAS at CLE | 0.7547 | 0.2453 | conditional_research_only | 8 | 0.7289–0.7498 | CLE |
-| CLE at BOS | 0.7976 | 0.2024 | conditional_research_only | 4 | 0.7749–0.7877 | BOS |
-| GSW at PHX | 0.6220 | 0.3780 | conditional_research_only | 32 | 0.5905–0.6587 | PHX |
-| MIN at DEN | 0.5050 | 0.4950 | conditional_research_only | 4 | 0.3775–0.3987 | MIN |
-| NOP at TOR | 0.7670 | 0.2330 | conditional_research_only | 2 | 0.7675–0.7796 | TOR |
-| BKN at POR | 0.7695 | 0.2305 | conditional_research_only | 32 | 0.7878–0.8382 | POR |
-| CHI at ATL | 0.6815 | 0.3185 | conditional_research_only | 2 | 0.7218–0.7229 | ATL |
-| HOU at LAL | 0.5412 | 0.4588 | conditional_research_only | 2 | 0.5239–0.5244 | LAL |
-| LAC at IND | 0.6349 | 0.3651 | conditional_research_only | 16 | 0.6325–0.6506 | IND |
-| MIA at DAL | 0.4485 | 0.5515 | conditional_research_only | 4 | 0.4558–0.4787 | MIA |
-| MIL at OKC | 0.8696 | 0.1304 | conditional_research_only | 2 | 0.8797–0.8826 | OKC |
-| ORL at CHA | 0.4287 | 0.5713 | conditional_research_only | 1 | 0.4087–0.4087 | ORL |
-| PHI at SAC | 0.3069 | 0.6931 | conditional_research_only | 2 | 0.3090–0.3090 | PHI |
-| SAS at MEM | 0.3014 | 0.6986 | conditional_research_only | 32 | 0.2771–0.3166 | SAS |
+| BKN at POR | 0.7289 | 0.2711 | conditional_research_only | 2 | 0.7343–0.7447 | POR |
+| CHI at ATL | 0.6363 | 0.3637 | conditional_research_only | 8 | 0.6484–0.6696 | ATL |
+| HOU at LAL | 0.4956 | 0.5044 | conditional_research_only | 2 | 0.4818–0.5081 | unresolved |
+| LAC at IND | 0.6811 | 0.3189 | conditional_research_only | 16 | 0.7148–0.7283 | IND |
+| MIA at DAL | 0.5538 | 0.4462 | conditional_research_only | 1 | 0.5561–0.5561 | DAL |
+| MIL at OKC | 0.8670 | 0.1330 | conditional_research_only | 1 | 0.8668–0.8668 | OKC |
+| ORL at CHA | 0.5197 | 0.4803 | conditional_research_only | 2 | 0.4981–0.5038 | unresolved |
+| PHI at SAC | 0.2626 | 0.7374 | conditional_research_only | 8 | 0.2503–0.2850 | PHI |
+| SAS at MEM | 0.3293 | 0.6707 | conditional_research_only | 32 | 0.2677–0.3028 | SAS |
+| BOS at CHI | 0.2458 | 0.7542 | conditional_research_only | 4 | 0.2343–0.2387 | BOS |
+| HOU at GSW | 0.2734 | 0.7266 | conditional_research_only | 16 | 0.2644–0.2982 | HOU |
+| NOP at DET | 0.8042 | 0.1958 | conditional_research_only | 4 | 0.7896–0.8020 | DET |
+| NYK at UTA | 0.3856 | 0.6144 | conditional_research_only | 8 | 0.3479–0.3546 | NYK |
+| PHI at PHX | 0.5679 | 0.4321 | conditional_research_only | 8 | 0.5411–0.5847 | PHX |
+| WAS at TOR | 0.7379 | 0.2621 | conditional_research_only | 2 | 0.7103–0.7176 | TOR |
+| BKN at SAC | 0.4454 | 0.5546 | conditional_research_only | 1 | 0.4639–0.4639 | BKN |
+| DEN at MIN | 0.5099 | 0.4901 | conditional_research_only | 4 | 0.5320–0.5544 | MIN |
+| LAC at CLE | 0.7141 | 0.2859 | conditional_research_only | 4 | 0.7502–0.7557 | CLE |
+| LAL at NOP | 0.2930 | 0.7070 | conditional_research_only | 2 | 0.2879–0.3100 | LAL |
+| MIA at OKC | 0.6761 | 0.3239 | conditional_research_only | 1 | 0.6763–0.6763 | OKC |
+| MIL at ATL | 0.8188 | 0.1812 | conditional_research_only | 2 | 0.8145–0.8248 | ATL |
+| NYK at PHX | 0.5622 | 0.4378 | conditional_research_only | 2 | 0.5539–0.5539 | PHX |
+| ORL at IND | 0.4775 | 0.5225 | conditional_research_only | 4 | 0.4528–0.4623 | ORL |
+| SAS at CHA | 0.3091 | 0.6909 | conditional_research_only | 16 | 0.2713–0.3097 | SAS |
+| BOS at UTA | 0.1587 | 0.8413 | conditional_research_only | 4 | 0.1512–0.1550 | BOS |
+| DAL at HOU | 0.7121 | 0.2879 | conditional_research_only | 1 | 0.7099–0.7099 | HOU |
+| LAC at TOR | 0.6895 | 0.3105 | conditional_research_only | 4 | 0.7061–0.7121 | TOR |
+| ORL at DET | 0.6379 | 0.3621 | conditional_research_only | 4 | 0.6032–0.6212 | DET |
+| PHI at MIL | 0.3006 | 0.6994 | conditional_research_only | 8 | 0.2726–0.3091 | PHI |
+| SAS at WAS | 0.1519 | 0.8481 | conditional_research_only | 16 | 0.1303–0.1546 | SAS |
+| BKN at GSW | 0.6230 | 0.3770 | conditional_research_only | 16 | 0.6140–0.6527 | GSW |
+| BOS at POR | 0.2592 | 0.7408 | conditional_research_only | 2 | 0.2726–0.2835 | BOS |
+| CLE at CHA | 0.5653 | 0.4347 | conditional_research_only | 2 | 0.5615–0.5671 | CHA |
+| DAL at ATL | 0.5994 | 0.4006 | conditional_research_only | 2 | 0.5902–0.6070 | ATL |
+| LAL at CHI | 0.4269 | 0.5731 | conditional_research_only | 8 | 0.3871–0.4183 | LAL |
+| MIA at NOP | 0.3713 | 0.6287 | conditional_research_only | 1 | 0.3794–0.3794 | MIA |
+| MIN at IND | 0.4476 | 0.5524 | conditional_research_only | 8 | 0.3987–0.4180 | MIN |
+| NYK at DEN | 0.6620 | 0.3380 | conditional_research_only | 4 | 0.6502–0.6612 | DEN |
+| SAC at PHX | 0.8258 | 0.1742 | conditional_research_only | 1 | 0.8188–0.8188 | PHX |
+| UTA at OKC | 0.8135 | 0.1865 | conditional_research_only | 4 | 0.8237–0.8279 | OKC |
+| CHA at MIL | 0.3125 | 0.6875 | conditional_research_only | 2 | 0.3051–0.3099 | CHA |
+| CLE at HOU | 0.7281 | 0.2719 | conditional_research_only | 1 | 0.7238–0.7238 | HOU |
+| DET at DEN | 0.5656 | 0.4344 | conditional_research_only | 8 | 0.5615–0.5920 | DEN |
+| LAC at WAS | 0.5032 | 0.4968 | conditional_research_only | 8 | 0.5475–0.5634 | WAS |
+| LAL at TOR | 0.4171 | 0.5829 | conditional_research_only | 2 | 0.3823–0.4075 | LAL |
+| MEM at ORL | 0.5812 | 0.4188 | conditional_research_only | 4 | 0.6249–0.6268 | ORL |
+| SAC at OKC | 0.8873 | 0.1127 | conditional_research_only | 1 | 0.8795–0.8795 | OKC |
+| SAS at MIN | 0.3744 | 0.6256 | conditional_research_only | 16 | 0.3648–0.4137 | SAS |
+| ATL at PHI | 0.5214 | 0.4786 | conditional_research_only | 16 | 0.4986–0.5601 | unresolved |
+| BKN at UTA | 0.5917 | 0.4083 | conditional_research_only | 4 | 0.5677–0.5749 | UTA |
+| BOS at PHX | 0.3070 | 0.6930 | conditional_research_only | 1 | 0.3247–0.3247 | BOS |
+| CHI at IND | 0.5765 | 0.4235 | conditional_research_only | 16 | 0.5969–0.6118 | IND |
+| DAL at NOP | 0.3793 | 0.6207 | conditional_research_only | 1 | 0.3843–0.3843 | DAL |
+| NYK at POR | 0.5379 | 0.4621 | conditional_research_only | 4 | 0.5289–0.5424 | POR |
+| MIN at HOU | 0.6639 | 0.3361 | conditional_research_only | 2 | 0.6194–0.6292 | HOU |
+| PHX at DEN | 0.6921 | 0.3079 | conditional_research_only | 2 | 0.6896–0.7000 | DEN |
 
 Each saved forecast carries model/input hashes, model and input observation times, missing inputs and uncertainty. Source freshness is limited to the archived assets. No unseen player/lineup data is manufactured.
 
@@ -68,89 +68,131 @@ Each saved forecast carries model/input hashes, model and input observation time
 
 | Game | Status | Scenarios | Home sensitivity range | Consistent winner |
 |---|---|---:|---|---|
-| DAL at GSW | conditional_research_only | 64 | 0.4345–0.5292 | unresolved |
-| DET at OKC | conditional_research_only | 2 | 0.6249–0.6267 | OKC |
-| TOR at WAS | conditional_research_only | 8 | 0.3422–0.3725 | TOR |
-| CHA at ORL | conditional_research_only | 1 | 0.6781–0.6781 | ORL |
-| CHI at MIA | conditional_research_only | 2 | 0.6800–0.6853 | MIA |
-| CLE at WAS | conditional_research_only | 8 | 0.3614–0.3931 | CLE |
-| DAL at SAC | conditional_research_only | 4 | 0.2584–0.2858 | DAL |
-| DEN at LAL | conditional_research_only | 4 | 0.6873–0.7004 | LAL |
-| DET at ATL | conditional_research_only | 1 | 0.5823–0.5823 | ATL |
-| GSW at LAC | conditional_research_only | 64 | 0.3429–0.4295 | GSW |
-| HOU at PHI | conditional_research_only | 2 | 0.4916–0.4916 | HOU |
-| IND at PHX | conditional_research_only | 8 | 0.5688–0.6089 | PHX |
-| MIN at MIL | conditional_research_only | 2 | 0.1950–0.2055 | MIN |
-| OKC at NOP | conditional_research_only | 2 | 0.2284–0.2297 | OKC |
-| POR at BOS | conditional_research_only | 8 | 0.6799–0.7285 | BOS |
-| SAS at BKN | conditional_research_only | 64 | 0.1330–0.1729 | SAS |
-| TOR at MEM | conditional_research_only | 8 | 0.5169–0.5486 | MEM |
-| UTA at NYK | conditional_research_only | 4 | 0.8394–0.8690 | NYK |
-| DEN at GSW | conditional_research_only | 32 | 0.4319–0.5013 | unresolved |
-| MIA at BOS | conditional_research_only | 2 | 0.7023–0.7128 | BOS |
-| OKC at MIN | conditional_research_only | 4 | 0.5822–0.5999 | MIN |
-| PHI at LAL | conditional_research_only | 4 | 0.6375–0.6431 | LAL |
-| SAS at NYK | conditional_research_only | 32 | 0.4610–0.5448 | unresolved |
-| CHA at ATL | conditional_research_only | 1 | 0.6859–0.6859 | ATL |
-| DET at CHI | conditional_research_only | 2 | 0.4190–0.4250 | DET |
-| IND at UTA | conditional_research_only | 4 | 0.4055–0.4163 | IND |
-| MEM at LAC | conditional_research_only | 16 | 0.3622–0.4012 | MEM |
-| NOP at BKN | conditional_research_only | 8 | 0.5094–0.5621 | BKN |
-| PHX at DAL | conditional_research_only | 8 | 0.5785–0.6401 | DAL |
-| POR at WAS | conditional_research_only | 16 | 0.2619–0.3085 | POR |
-| TOR at ORL | conditional_research_only | 2 | 0.6501–0.6696 | ORL |
-| ATL at SAS | conditional_research_only | 8 | 0.6864–0.7069 | SAS |
-| BKN at NYK | conditional_research_only | 32 | 0.8332–0.8868 | NYK |
-| CHA at MIA | conditional_research_only | 1 | 0.6574–0.6574 | MIA |
-| IND at DEN | conditional_research_only | 8 | 0.6404–0.6591 | DEN |
-| MEM at LAL | conditional_research_only | 8 | 0.7601–0.7718 | LAL |
-| MIL at ORL | conditional_research_only | 1 | 0.8243–0.8243 | ORL |
-| MIN at GSW | conditional_research_only | 32 | 0.3446–0.4170 | MIN |
-| OKC at HOU | conditional_research_only | 2 | 0.5956–0.5975 | HOU |
-| PHI at LAC | conditional_research_only | 8 | 0.2973–0.3240 | PHI |
-| POR at DET | conditional_research_only | 4 | 0.5474–0.5924 | DET |
-| UTA at SAC | conditional_research_only | 1 | 0.4831–0.4831 | UTA |
-| WAS at CLE | conditional_research_only | 8 | 0.7176–0.7441 | CLE |
-| CLE at BOS | conditional_research_only | 4 | 0.7721–0.7957 | BOS |
-| GSW at PHX | conditional_research_only | 32 | 0.5480–0.6355 | PHX |
-| MIN at DEN | conditional_research_only | 4 | 0.4609–0.4866 | MIN |
-| NOP at TOR | conditional_research_only | 2 | 0.7382–0.7545 | TOR |
-| BKN at POR | conditional_research_only | 32 | 0.7639–0.8278 | POR |
-| CHI at ATL | conditional_research_only | 2 | 0.7370–0.7417 | ATL |
-| HOU at LAL | conditional_research_only | 2 | 0.5336–0.5397 | LAL |
-| LAC at IND | conditional_research_only | 16 | 0.7100–0.7435 | IND |
-| MIA at DAL | conditional_research_only | 4 | 0.4753–0.5098 | unresolved |
-| MIL at OKC | conditional_research_only | 2 | 0.8532–0.8541 | OKC |
-| ORL at CHA | conditional_research_only | 1 | 0.4386–0.4386 | ORL |
-| PHI at SAC | conditional_research_only | 2 | 0.3002–0.3002 | PHI |
-| SAS at MEM | conditional_research_only | 32 | 0.2748–0.3031 | SAS |
+| BKN at POR | conditional_research_only | 2 | 0.6969–0.6980 | POR |
+| CHI at ATL | conditional_research_only | 8 | 0.6654–0.6785 | ATL |
+| HOU at LAL | conditional_research_only | 2 | 0.4811–0.5303 | unresolved |
+| LAC at IND | conditional_research_only | 16 | 0.7448–0.7787 | IND |
+| MIA at DAL | conditional_research_only | 1 | 0.5542–0.5542 | DAL |
+| MIL at OKC | conditional_research_only | 1 | 0.8665–0.8665 | OKC |
+| ORL at CHA | conditional_research_only | 2 | 0.5741–0.5747 | CHA |
+| PHI at SAC | conditional_research_only | 8 | 0.2376–0.2994 | PHI |
+| SAS at MEM | conditional_research_only | 32 | 0.2583–0.3100 | SAS |
+| BOS at CHI | conditional_research_only | 4 | 0.2154–0.2199 | BOS |
+| HOU at GSW | conditional_research_only | 16 | 0.2779–0.3238 | HOU |
+| NOP at DET | conditional_research_only | 4 | 0.7823–0.7931 | DET |
+| NYK at UTA | conditional_research_only | 8 | 0.3510–0.3552 | NYK |
+| PHI at PHX | conditional_research_only | 8 | 0.5395–0.6163 | PHX |
+| WAS at TOR | conditional_research_only | 2 | 0.6684–0.6708 | TOR |
+| BKN at SAC | conditional_research_only | 1 | 0.4481–0.4481 | BKN |
+| DEN at MIN | conditional_research_only | 4 | 0.5365–0.5603 | MIN |
+| LAC at CLE | conditional_research_only | 4 | 0.7797–0.7970 | CLE |
+| LAL at NOP | conditional_research_only | 2 | 0.2799–0.3213 | LAL |
+| MIA at OKC | conditional_research_only | 1 | 0.6589–0.6589 | OKC |
+| MIL at ATL | conditional_research_only | 2 | 0.8367–0.8411 | ATL |
+| NYK at PHX | conditional_research_only | 2 | 0.5432–0.5432 | PHX |
+| ORL at IND | conditional_research_only | 4 | 0.4783–0.4989 | ORL |
+| SAS at CHA | conditional_research_only | 16 | 0.3204–0.3653 | SAS |
+| BOS at UTA | conditional_research_only | 4 | 0.1524–0.1548 | BOS |
+| DAL at HOU | conditional_research_only | 1 | 0.7151–0.7151 | HOU |
+| LAC at TOR | conditional_research_only | 4 | 0.6855–0.7075 | TOR |
+| ORL at DET | conditional_research_only | 4 | 0.6025–0.6179 | DET |
+| PHI at MIL | conditional_research_only | 8 | 0.2448–0.3077 | PHI |
+| SAS at WAS | conditional_research_only | 16 | 0.1310–0.1565 | SAS |
+| BKN at GSW | conditional_research_only | 16 | 0.6174–0.6676 | GSW |
+| BOS at POR | conditional_research_only | 2 | 0.2295–0.2304 | BOS |
+| CLE at CHA | conditional_research_only | 2 | 0.6088–0.6094 | CHA |
+| DAL at ATL | conditional_research_only | 2 | 0.6114–0.6192 | ATL |
+| LAL at CHI | conditional_research_only | 8 | 0.3647–0.4179 | LAL |
+| MIA at NOP | conditional_research_only | 1 | 0.3935–0.3935 | MIA |
+| MIN at IND | conditional_research_only | 8 | 0.4094–0.4450 | MIN |
+| NYK at DEN | conditional_research_only | 4 | 0.6383–0.6460 | DEN |
+| SAC at PHX | conditional_research_only | 1 | 0.8282–0.8282 | PHX |
+| UTA at OKC | conditional_research_only | 4 | 0.7950–0.7979 | OKC |
+| CHA at MIL | conditional_research_only | 2 | 0.2321–0.2326 | CHA |
+| CLE at HOU | conditional_research_only | 1 | 0.7008–0.7008 | HOU |
+| DET at DEN | conditional_research_only | 8 | 0.5753–0.5991 | DEN |
+| LAC at WAS | conditional_research_only | 8 | 0.5784–0.6061 | WAS |
+| LAL at TOR | conditional_research_only | 2 | 0.3297–0.3746 | LAL |
+| MEM at ORL | conditional_research_only | 4 | 0.6094–0.6231 | ORL |
+| SAC at OKC | conditional_research_only | 1 | 0.8710–0.8710 | OKC |
+| SAS at MIN | conditional_research_only | 16 | 0.3579–0.4194 | SAS |
+| ATL at PHI | conditional_research_only | 16 | 0.4728–0.5597 | unresolved |
+| BKN at UTA | conditional_research_only | 4 | 0.5813–0.5857 | UTA |
+| BOS at PHX | conditional_research_only | 1 | 0.3141–0.3141 | BOS |
+| CHI at IND | conditional_research_only | 16 | 0.6242–0.6494 | IND |
+| DAL at NOP | conditional_research_only | 1 | 0.4011–0.4011 | DAL |
+| NYK at POR | conditional_research_only | 4 | 0.4725–0.4739 | NYK |
+| MIN at HOU | conditional_research_only | 2 | 0.6054–0.6202 | HOU |
+| PHX at DEN | conditional_research_only | 2 | 0.6881–0.6952 | DEN |
 ## Ensemble scenario status
 
 {"conditional_research_only": 56}
 ## Implementation acceptance
 
-Status: passed; today’s games checked: 3.
+Status: passed; today’s games checked: 9.
 This verifies model inference and conditional injury integration. It does not establish causal injury impacts, confirmed lineups, predictive interval coverage, wagering permissions, profitability or production promotion.
 
 - PASS: today_has_forecasts
-- PASS: nba:2026-12-22:DAL:GSW:probabilities
-- PASS: nba:2026-12-22:DAL:GSW:pregame
-- PASS: nba:2026-12-22:DAL:GSW:provenance
-- PASS: nba:2026-12-22:DAL:GSW:missingness_and_uncertainty
-- PASS: nba:2026-12-22:DAL:GSW:live_roster_injury_join
-- PASS: nba:2026-12-22:DAL:GSW:scenario_reproducibility
-- PASS: nba:2026-12-22:DAL:GSW:scenario_probabilities
-- PASS: nba:2026-12-22:DET:OKC:probabilities
-- PASS: nba:2026-12-22:DET:OKC:pregame
-- PASS: nba:2026-12-22:DET:OKC:provenance
-- PASS: nba:2026-12-22:DET:OKC:missingness_and_uncertainty
-- PASS: nba:2026-12-22:DET:OKC:live_roster_injury_join
-- PASS: nba:2026-12-22:DET:OKC:scenario_reproducibility
-- PASS: nba:2026-12-22:DET:OKC:scenario_probabilities
-- PASS: nba:2026-12-22:TOR:WAS:probabilities
-- PASS: nba:2026-12-22:TOR:WAS:pregame
-- PASS: nba:2026-12-22:TOR:WAS:provenance
-- PASS: nba:2026-12-22:TOR:WAS:missingness_and_uncertainty
-- PASS: nba:2026-12-22:TOR:WAS:live_roster_injury_join
-- PASS: nba:2026-12-22:TOR:WAS:scenario_reproducibility
-- PASS: nba:2026-12-22:TOR:WAS:scenario_probabilities
+- PASS: nba:2026-12-29:BKN:POR:probabilities
+- PASS: nba:2026-12-29:BKN:POR:pregame
+- PASS: nba:2026-12-29:BKN:POR:provenance
+- PASS: nba:2026-12-29:BKN:POR:missingness_and_uncertainty
+- PASS: nba:2026-12-29:BKN:POR:live_roster_injury_join
+- PASS: nba:2026-12-29:BKN:POR:scenario_reproducibility
+- PASS: nba:2026-12-29:BKN:POR:scenario_probabilities
+- PASS: nba:2026-12-29:CHI:ATL:probabilities
+- PASS: nba:2026-12-29:CHI:ATL:pregame
+- PASS: nba:2026-12-29:CHI:ATL:provenance
+- PASS: nba:2026-12-29:CHI:ATL:missingness_and_uncertainty
+- PASS: nba:2026-12-29:CHI:ATL:live_roster_injury_join
+- PASS: nba:2026-12-29:CHI:ATL:scenario_reproducibility
+- PASS: nba:2026-12-29:CHI:ATL:scenario_probabilities
+- PASS: nba:2026-12-29:HOU:LAL:probabilities
+- PASS: nba:2026-12-29:HOU:LAL:pregame
+- PASS: nba:2026-12-29:HOU:LAL:provenance
+- PASS: nba:2026-12-29:HOU:LAL:missingness_and_uncertainty
+- PASS: nba:2026-12-29:HOU:LAL:live_roster_injury_join
+- PASS: nba:2026-12-29:HOU:LAL:scenario_reproducibility
+- PASS: nba:2026-12-29:HOU:LAL:scenario_probabilities
+- PASS: nba:2026-12-29:LAC:IND:probabilities
+- PASS: nba:2026-12-29:LAC:IND:pregame
+- PASS: nba:2026-12-29:LAC:IND:provenance
+- PASS: nba:2026-12-29:LAC:IND:missingness_and_uncertainty
+- PASS: nba:2026-12-29:LAC:IND:live_roster_injury_join
+- PASS: nba:2026-12-29:LAC:IND:scenario_reproducibility
+- PASS: nba:2026-12-29:LAC:IND:scenario_probabilities
+- PASS: nba:2026-12-29:MIA:DAL:probabilities
+- PASS: nba:2026-12-29:MIA:DAL:pregame
+- PASS: nba:2026-12-29:MIA:DAL:provenance
+- PASS: nba:2026-12-29:MIA:DAL:missingness_and_uncertainty
+- PASS: nba:2026-12-29:MIA:DAL:live_roster_injury_join
+- PASS: nba:2026-12-29:MIA:DAL:scenario_reproducibility
+- PASS: nba:2026-12-29:MIA:DAL:scenario_probabilities
+- PASS: nba:2026-12-29:MIL:OKC:probabilities
+- PASS: nba:2026-12-29:MIL:OKC:pregame
+- PASS: nba:2026-12-29:MIL:OKC:provenance
+- PASS: nba:2026-12-29:MIL:OKC:missingness_and_uncertainty
+- PASS: nba:2026-12-29:MIL:OKC:live_roster_injury_join
+- PASS: nba:2026-12-29:MIL:OKC:scenario_reproducibility
+- PASS: nba:2026-12-29:MIL:OKC:scenario_probabilities
+- PASS: nba:2026-12-29:ORL:CHA:probabilities
+- PASS: nba:2026-12-29:ORL:CHA:pregame
+- PASS: nba:2026-12-29:ORL:CHA:provenance
+- PASS: nba:2026-12-29:ORL:CHA:missingness_and_uncertainty
+- PASS: nba:2026-12-29:ORL:CHA:live_roster_injury_join
+- PASS: nba:2026-12-29:ORL:CHA:scenario_reproducibility
+- PASS: nba:2026-12-29:ORL:CHA:scenario_probabilities
+- PASS: nba:2026-12-29:PHI:SAC:probabilities
+- PASS: nba:2026-12-29:PHI:SAC:pregame
+- PASS: nba:2026-12-29:PHI:SAC:provenance
+- PASS: nba:2026-12-29:PHI:SAC:missingness_and_uncertainty
+- PASS: nba:2026-12-29:PHI:SAC:live_roster_injury_join
+- PASS: nba:2026-12-29:PHI:SAC:scenario_reproducibility
+- PASS: nba:2026-12-29:PHI:SAC:scenario_probabilities
+- PASS: nba:2026-12-29:SAS:MEM:probabilities
+- PASS: nba:2026-12-29:SAS:MEM:pregame
+- PASS: nba:2026-12-29:SAS:MEM:provenance
+- PASS: nba:2026-12-29:SAS:MEM:missingness_and_uncertainty
+- PASS: nba:2026-12-29:SAS:MEM:live_roster_injury_join
+- PASS: nba:2026-12-29:SAS:MEM:scenario_reproducibility
+- PASS: nba:2026-12-29:SAS:MEM:scenario_probabilities

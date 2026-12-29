@@ -4,7 +4,7 @@ The score bootstrap draws paired historical score variation around earlier team 
 
 | League | Test seasons | Games | Simulator accuracy | Simulator Brier | Simulator log loss | Elo games | Elo Brier | Home baseline Brier |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| NBA | 2025-26, 2026-27 | 1648 | 0.5801 | 0.2389 | 0.6708 | 1648 | 0.2136 | 0.2500 |
+| NBA | 2025-26, 2026-27 | 1701 | 0.5797 | 0.2394 | 0.6718 | 1701 | 0.2142 | 0.2500 |
 | NFL | 2024, 2025, 2026 | 675 | 0.5941 | 0.2380 | 0.6697 | 675 | 0.2231 | 0.2500 |
 
 These baselines may cover a slightly different set when ratings are unavailable; compare only matched games before promoting. Historical odds, lineup and injury timing are insufficient for a betting ROI or validated edge. The tested seasons have been inspected in prior research, so they are not untouched.
@@ -15,7 +15,7 @@ Archived source files (each read as the most recently archived retrospective ver
 - https://boxscorelab.com/downloads/2023-24-team-game-results.csv — 1230 games; archived 2026-10-28T04:04:05.850963+00:00; SHA-256 `3f181cbcc8bda22aa878e59e34f638fc10961a9af9b6aaf2d622cccb8028afce`
 - https://boxscorelab.com/downloads/2024-25-team-game-results.csv — 1225 games; archived 2026-10-28T04:04:06.000392+00:00; SHA-256 `61d696baa530a865f06169be4cfc0992de731c400317e484f9fa146cd6c2321b`
 - https://boxscorelab.com/downloads/2025-26-team-game-results.csv — 1225 games; archived 2026-10-28T04:04:06.133243+00:00; SHA-256 `f2872cc98025595469847db9da3210521d7ea52ab5d43ce39ffd4f1e6ffbacf1`
-- https://boxscorelab.com/downloads/2026-27-team-game-results.csv — 423 games; archived 2026-12-21T23:41:28.319785+00:00; SHA-256 `bbf446c14d29c0861700f63074030ba8119ecf1e1cb16444d6fdee6b6d15333c`
+- https://boxscorelab.com/downloads/2026-27-team-game-results.csv — 476 games; archived 2026-12-29T00:42:18.374201+00:00; SHA-256 `4093d944f7e3618e2256106806af48c9dc7764de219827b9beb3425a4fd9fe61`
 - https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv — 4470 games; archived 2026-10-28T04:03:50.008929+00:00; SHA-256 `5357a754c00d97c448ba366226b024afb96afbae980a88f0c1a188c456b8033d`
 
 ## Machine-readable results
@@ -23,30 +23,30 @@ Archived source files (each read as the most recently archived retrospective ver
 ```json
 {
   "NBA": {
-    "comparison_games": 1648,
+    "comparison_games": 1701,
     "draws_per_game": 5000,
     "elo": {
-      "accuracy": 0.6656553398058253,
-      "brier": 0.21364254695262574,
-      "games": 1648,
-      "log_loss": 0.616554845474164
+      "accuracy": 0.6643151087595532,
+      "brier": 0.21420998657027687,
+      "games": 1701,
+      "log_loss": 0.6177071807925393
     },
     "first_test_season": "2025-26",
     "notes": "Retrospective final-score inputs; time-ordered within the dataset, no documented pregame publication timestamps. No historical NBA odds or matched-time market comparison. This is not an untouched holdout or evidence of ROI.",
     "score_bootstrap": {
-      "accuracy": 0.5800970873786407,
-      "brier": 0.23885858099514562,
-      "games": 1648,
-      "log_loss": 0.6707546806294756
+      "accuracy": 0.5796590241034686,
+      "brier": 0.23940302520870077,
+      "games": 1701,
+      "log_loss": 0.6718441528772611
     },
     "seasons": [
       "2025-26",
       "2026-27"
     ],
     "uninformative_home_baseline": {
-      "accuracy": 0.5424757281553398,
+      "accuracy": 0.540270429159318,
       "brier": 0.25,
-      "games": 1648,
+      "games": 1701,
       "log_loss": 0.6931471805599453
     }
   },

@@ -1,7 +1,7 @@
 {
   "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_rosters/rosters_2027.csv",
-  "sha256": "f4e11d70c8a4760d9ec14ba80acb6971ba0e1af2612f68842bf75719fd697cc9",
-  "observed_at": "2026-12-22T17:40:22.315762+00:00",
+  "sha256": "8551706e5ebb93fdd735e1fa6b209fa33005f90c77f724b140736e9d31194ea2",
+  "observed_at": "2026-12-29T13:40:22.136377+00:00",
   "columns": [
     "season",
     "team_id",
@@ -40,9 +40,9 @@
     "status_name",
     "status_type"
   ],
-  "rows": 530,
+  "rows": 529,
   "teams_parsed": 30,
-  "current_ids_with_box_history": 516,
-  "current_ids_without_box_history": 14,
+  "current_ids_with_box_history": 518,
+  "current_ids_without_box_history": 11,
   "injury_identity_crosswalk_verified": false
 }

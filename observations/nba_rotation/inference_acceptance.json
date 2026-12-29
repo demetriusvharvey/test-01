@@ -1,93 +1,261 @@
 {
   "status": "passed",
-  "games_checked": 3,
+  "games_checked": 9,
   "checks": [
     {
       "check": "today_has_forecasts",
       "passed": true
     },
     {
-      "check": "nba:2026-12-22:DAL:GSW:probabilities",
+      "check": "nba:2026-12-29:BKN:POR:probabilities",
       "passed": true
     },
     {
-      "check": "nba:2026-12-22:DAL:GSW:pregame",
+      "check": "nba:2026-12-29:BKN:POR:pregame",
       "passed": true
     },
     {
-      "check": "nba:2026-12-22:DAL:GSW:provenance",
+      "check": "nba:2026-12-29:BKN:POR:provenance",
       "passed": true
     },
     {
-      "check": "nba:2026-12-22:DAL:GSW:missingness_and_uncertainty",
+      "check": "nba:2026-12-29:BKN:POR:missingness_and_uncertainty",
       "passed": true
     },
     {
-      "check": "nba:2026-12-22:DAL:GSW:live_roster_injury_join",
+      "check": "nba:2026-12-29:BKN:POR:live_roster_injury_join",
       "passed": true
     },
     {
-      "check": "nba:2026-12-22:DAL:GSW:scenario_reproducibility",
+      "check": "nba:2026-12-29:BKN:POR:scenario_reproducibility",
       "passed": true
     },
     {
-      "check": "nba:2026-12-22:DAL:GSW:scenario_probabilities",
+      "check": "nba:2026-12-29:BKN:POR:scenario_probabilities",
       "passed": true
     },
     {
-      "check": "nba:2026-12-22:DET:OKC:probabilities",
+      "check": "nba:2026-12-29:CHI:ATL:probabilities",
       "passed": true
     },
     {
-      "check": "nba:2026-12-22:DET:OKC:pregame",
+      "check": "nba:2026-12-29:CHI:ATL:pregame",
       "passed": true
     },
     {
-      "check": "nba:2026-12-22:DET:OKC:provenance",
+      "check": "nba:2026-12-29:CHI:ATL:provenance",
       "passed": true
     },
     {
-      "check": "nba:2026-12-22:DET:OKC:missingness_and_uncertainty",
+      "check": "nba:2026-12-29:CHI:ATL:missingness_and_uncertainty",
       "passed": true
     },
     {
-      "check": "nba:2026-12-22:DET:OKC:live_roster_injury_join",
+      "check": "nba:2026-12-29:CHI:ATL:live_roster_injury_join",
       "passed": true
     },
     {
-      "check": "nba:2026-12-22:DET:OKC:scenario_reproducibility",
+      "check": "nba:2026-12-29:CHI:ATL:scenario_reproducibility",
       "passed": true
     },
     {
-      "check": "nba:2026-12-22:DET:OKC:scenario_probabilities",
+      "check": "nba:2026-12-29:CHI:ATL:scenario_probabilities",
       "passed": true
     },
     {
-      "check": "nba:2026-12-22:TOR:WAS:probabilities",
+      "check": "nba:2026-12-29:HOU:LAL:probabilities",
       "passed": true
     },
     {
-      "check": "nba:2026-12-22:TOR:WAS:pregame",
+      "check": "nba:2026-12-29:HOU:LAL:pregame",
       "passed": true
     },
     {
-      "check": "nba:2026-12-22:TOR:WAS:provenance",
+      "check": "nba:2026-12-29:HOU:LAL:provenance",
       "passed": true
     },
     {
-      "check": "nba:2026-12-22:TOR:WAS:missingness_and_uncertainty",
+      "check": "nba:2026-12-29:HOU:LAL:missingness_and_uncertainty",
       "passed": true
     },
     {
-      "check": "nba:2026-12-22:TOR:WAS:live_roster_injury_join",
+      "check": "nba:2026-12-29:HOU:LAL:live_roster_injury_join",
       "passed": true
     },
     {
-      "check": "nba:2026-12-22:TOR:WAS:scenario_reproducibility",
+      "check": "nba:2026-12-29:HOU:LAL:scenario_reproducibility",
       "passed": true
     },
     {
-      "check": "nba:2026-12-22:TOR:WAS:scenario_probabilities",
+      "check": "nba:2026-12-29:HOU:LAL:scenario_probabilities",
+      "passed": true
+    },
+    {
+      "check": "nba:2026-12-29:LAC:IND:probabilities",
+      "passed": true
+    },
+    {
+      "check": "nba:2026-12-29:LAC:IND:pregame",
+      "passed": true
+    },
+    {
+      "check": "nba:2026-12-29:LAC:IND:provenance",
+      "passed": true
+    },
+    {
+      "check": "nba:2026-12-29:LAC:IND:missingness_and_uncertainty",
+      "passed": true
+    },
+    {
+      "check": "nba:2026-12-29:LAC:IND:live_roster_injury_join",
+      "passed": true
+    },
+    {
+      "check": "nba:2026-12-29:LAC:IND:scenario_reproducibility",
+      "passed": true
+    },
+    {
+      "check": "nba:2026-12-29:LAC:IND:scenario_probabilities",
+      "passed": true
+    },
+    {
+      "check": "nba:2026-12-29:MIA:DAL:probabilities",
+      "passed": true
+    },
+    {
+      "check": "nba:2026-12-29:MIA:DAL:pregame",
+      "passed": true
+    },
+    {
+      "check": "nba:2026-12-29:MIA:DAL:provenance",
+      "passed": true
+    },
+    {
+      "check": "nba:2026-12-29:MIA:DAL:missingness_and_uncertainty",
+      "passed": true
+    },
+    {
+      "check": "nba:2026-12-29:MIA:DAL:live_roster_injury_join",
+      "passed": true
+    },
+    {
+      "check": "nba:2026-12-29:MIA:DAL:scenario_reproducibility",
+      "passed": true
+    },
+    {
+      "check": "nba:2026-12-29:MIA:DAL:scenario_probabilities",
+      "passed": true
+    },
+    {
+      "check": "nba:2026-12-29:MIL:OKC:probabilities",
+      "passed": true
+    },
+    {
+      "check": "nba:2026-12-29:MIL:OKC:pregame",
+      "passed": true
+    },
+    {
+      "check": "nba:2026-12-29:MIL:OKC:provenance",
+      "passed": true
+    },
+    {
+      "check": "nba:2026-12-29:MIL:OKC:missingness_and_uncertainty",
+      "passed": true
+    },
+    {
+      "check": "nba:2026-12-29:MIL:OKC:live_roster_injury_join",
+      "passed": true
+    },
+    {
+      "check": "nba:2026-12-29:MIL:OKC:scenario_reproducibility",
+      "passed": true
+    },
+    {
+      "check": "nba:2026-12-29:MIL:OKC:scenario_probabilities",
+      "passed": true
+    },
+    {
+      "check": "nba:2026-12-29:ORL:CHA:probabilities",
+      "passed": true
+    },
+    {
+      "check": "nba:2026-12-29:ORL:CHA:pregame",
+      "passed": true
+    },
+    {
+      "check": "nba:2026-12-29:ORL:CHA:provenance",
+      "passed": true
+    },
+    {
+      "check": "nba:2026-12-29:ORL:CHA:missingness_and_uncertainty",
+      "passed": true
+    },
+    {
+      "check": "nba:2026-12-29:ORL:CHA:live_roster_injury_join",
+      "passed": true
+    },
+    {
+      "check": "nba:2026-12-29:ORL:CHA:scenario_reproducibility",
+      "passed": true
+    },
+    {
+      "check": "nba:2026-12-29:ORL:CHA:scenario_probabilities",
+      "passed": true
+    },
+    {
+      "check": "nba:2026-12-29:PHI:SAC:probabilities",
+      "passed": true
+    },
+    {
+      "check": "nba:2026-12-29:PHI:SAC:pregame",
+      "passed": true
+    },
+    {
+      "check": "nba:2026-12-29:PHI:SAC:provenance",
+      "passed": true
+    },
+    {
+      "check": "nba:2026-12-29:PHI:SAC:missingness_and_uncertainty",
+      "passed": true
+    },
+    {
+      "check": "nba:2026-12-29:PHI:SAC:live_roster_injury_join",
+      "passed": true
+    },
+    {
+      "check": "nba:2026-12-29:PHI:SAC:scenario_reproducibility",
+      "passed": true
+    },
+    {
+      "check": "nba:2026-12-29:PHI:SAC:scenario_probabilities",
+      "passed": true
+    },
+    {
+      "check": "nba:2026-12-29:SAS:MEM:probabilities",
+      "passed": true
+    },
+    {
+      "check": "nba:2026-12-29:SAS:MEM:pregame",
+      "passed": true
+    },
+    {
+      "check": "nba:2026-12-29:SAS:MEM:provenance",
+      "passed": true
+    },
+    {
+      "check": "nba:2026-12-29:SAS:MEM:missingness_and_uncertainty",
+      "passed": true
+    },
+    {
+      "check": "nba:2026-12-29:SAS:MEM:live_roster_injury_join",
+      "passed": true
+    },
+    {
+      "check": "nba:2026-12-29:SAS:MEM:scenario_reproducibility",
+      "passed": true
+    },
+    {
+      "check": "nba:2026-12-29:SAS:MEM:scenario_probabilities",
       "passed": true
     }
   ],

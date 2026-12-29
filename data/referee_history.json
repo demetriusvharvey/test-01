@@ -7499,5 +7499,122 @@
     ],
     "observed_at": "2026-12-29T07:45:40.393991+00:00",
     "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-29:Chicago @ Atlanta",
+    "game_date": "2026-12-29",
+    "matchup": "Chicago @ Atlanta",
+    "crew": [
+      "Courtney Kirkland (#61)",
+      "Dedric Taylor (#21)",
+      "Matt Kallio (#53)",
+      ""
+    ],
+    "observed_at": "2026-12-29T16:00:50.502289+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-29:Orlando @ Charlotte",
+    "game_date": "2026-12-29",
+    "matchup": "Orlando @ Charlotte",
+    "crew": [
+      "Marc Davis (#8)",
+      "Eric Dalen (#37)",
+      "Biniam Maru (#94)",
+      ""
+    ],
+    "observed_at": "2026-12-29T16:00:50.502289+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-29:LA Clippers @ Indiana",
+    "game_date": "2026-12-29",
+    "matchup": "LA Clippers @ Indiana",
+    "crew": [
+      "Curtis Blair (#74)",
+      "Sean Corbin (#33)",
+      "Evan Scott (#22)",
+      ""
+    ],
+    "observed_at": "2026-12-29T16:00:50.502289+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-29:Miami @ Dallas",
+    "game_date": "2026-12-29",
+    "matchup": "Miami @ Dallas",
+    "crew": [
+      "Sean Wright (#4)",
+      "Sha'Rae Mitchell (#98)",
+      "Dannica Baroody (#89)",
+      ""
+    ],
+    "observed_at": "2026-12-29T16:00:50.502289+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-29:San Antonio @ Memphis",
+    "game_date": "2026-12-29",
+    "matchup": "San Antonio @ Memphis",
+    "crew": [
+      "JB DeRosa (#14)",
+      "Andy Nagy (#18)",
+      "Derrick Collins (#11)",
+      ""
+    ],
+    "observed_at": "2026-12-29T16:00:50.502289+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-29:Milwaukee @ Oklahoma City",
+    "game_date": "2026-12-29",
+    "matchup": "Milwaukee @ Oklahoma City",
+    "crew": [
+      "Justin Van Duyne (#64)",
+      "Kevin Cutler (#34)",
+      "Matt Myers (#43)",
+      ""
+    ],
+    "observed_at": "2026-12-29T16:00:50.502289+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-29:Brooklyn @ Portland",
+    "game_date": "2026-12-29",
+    "matchup": "Brooklyn @ Portland",
+    "crew": [
+      "Ed Malloy (#7)",
+      "Bill Kennedy (#55)",
+      "Jenna Reneau (#93)",
+      ""
+    ],
+    "observed_at": "2026-12-29T16:00:50.502289+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-29:Philadelphia @ Sacramento",
+    "game_date": "2026-12-29",
+    "matchup": "Philadelphia @ Sacramento",
+    "crew": [
+      "James Williams (#60)",
+      "Che Flores (#91)",
+      "Brett Nansel (#44)",
+      ""
+    ],
+    "observed_at": "2026-12-29T16:00:50.502289+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2026-12-29:Houston @ L.A. Lakers",
+    "game_date": "2026-12-29",
+    "matchup": "Houston @ L.A. Lakers",
+    "crew": [
+      "Tyler Ford (#39)",
+      "Brian Forte (#45)",
+      "Jenna Schroeder (#20)",
+      ""
+    ],
+    "observed_at": "2026-12-29T16:00:50.502289+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
   }
 ]

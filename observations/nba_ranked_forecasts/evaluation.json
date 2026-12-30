@@ -1,40 +1,40 @@
 {
-  "evaluated_at": "2026-12-30T17:38:50.480876+00:00",
+  "evaluated_at": "2026-12-30T22:57:34.862983+00:00",
   "data_coverage": {
     "nba-efficiency-logistic-v1": {
-      "audited_attempts": 248,
+      "audited_attempts": 249,
       "audited_days": 59,
       "decision_days": 59,
       "audited_days_without_decision": 0,
       "unavailable_attempts": 0
     },
     "nba-rotation-logistic-v1": {
-      "audited_attempts": 248,
+      "audited_attempts": 249,
       "audited_days": 59,
       "decision_days": 51,
       "audited_days_without_decision": 8,
-      "unavailable_attempts": 49
+      "unavailable_attempts": 50
     },
     "nba-player-box-logistic-v1": {
-      "audited_attempts": 248,
+      "audited_attempts": 249,
       "audited_days": 59,
       "decision_days": 51,
       "audited_days_without_decision": 8,
-      "unavailable_attempts": 49
+      "unavailable_attempts": 50
     },
     "nba-convex-ensemble-v1": {
-      "audited_attempts": 248,
+      "audited_attempts": 249,
       "audited_days": 59,
       "decision_days": 51,
       "audited_days_without_decision": 8,
-      "unavailable_attempts": 49
+      "unavailable_attempts": 50
     },
     "nba-partial-stint-logistic-v1": {
-      "audited_attempts": 248,
+      "audited_attempts": 249,
       "audited_days": 59,
       "decision_days": 51,
       "audited_days_without_decision": 8,
-      "unavailable_attempts": 49
+      "unavailable_attempts": 50
     }
   },
   "policy_version": "nba-top3-scenario-v1",

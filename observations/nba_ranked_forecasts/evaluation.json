@@ -1,5 +1,5 @@
 {
-  "evaluated_at": "2026-12-30T22:57:34.862983+00:00",
+  "evaluated_at": "2026-12-31T03:39:03.846948+00:00",
   "data_coverage": {
     "nba-efficiency-logistic-v1": {
       "audited_attempts": 249,
@@ -73,20 +73,20 @@
       "decisions": 59,
       "scenario_abstentions": 0,
       "winner_record": {
-        "wins": 114,
+        "wins": 116,
         "losses": 37,
-        "pending": 3,
+        "pending": 1,
         "voids": 0,
         "excluded": 16,
-        "accuracy": 0.7549668874172185
+        "accuracy": 0.7581699346405228
       },
       "matched_elo_record": {
-        "wins": 109,
+        "wins": 112,
         "losses": 42,
-        "pending": 3,
+        "pending": 0,
         "voids": 0,
         "excluded": 16,
-        "accuracy": 0.7218543046357616
+        "accuracy": 0.7272727272727273
       },
       "fully_settled_day_comparison": {
         "complete_days": 50,

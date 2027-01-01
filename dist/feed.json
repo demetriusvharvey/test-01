@@ -1,71 +1,50 @@
 {
-  "generated_at": "2027-01-01T02:50:38.380091+00:00",
+  "generated_at": "2027-01-01T21:22:19.367143+00:00",
   "nba_referees": {
     "source": "https://official.nba.com/referee-assignments/",
     "status": "ok",
-    "date_expected": "2026-12-31",
+    "date_expected": "2027-01-01",
     "games": [
       {
-        "matchup": "San Antonio @ Charlotte",
-        "crew_chief": "Zach Zarba (#15)",
-        "referee": "Kevin Cutler (#34)",
-        "umpire": "Robert Hussey (#85)",
-        "alternate": ""
-      },
-      {
-        "matchup": "Milwaukee @ Atlanta",
-        "crew_chief": "Kevin Scott (#24)",
-        "referee": "Andy Nagy (#18)",
-        "umpire": "Chelisa Painter (#79)",
-        "alternate": ""
-      },
-      {
-        "matchup": "LA Clippers @ Cleveland",
+        "matchup": "San Antonio @ Washington",
         "crew_chief": "Ray Acosta (#54)",
-        "referee": "Eric Dalen (#37)",
-        "umpire": "Brent Haskill (#92)",
-        "alternate": ""
-      },
-      {
-        "matchup": "Orlando @ Indiana",
-        "crew_chief": "Josh Tiven (#58)",
-        "referee": "Eric Lewis (#42)",
+        "referee": "Jason Goldenberg (#35)",
         "umpire": "Tyler Ricks (#95)",
         "alternate": ""
       },
       {
-        "matchup": "Denver @ Minnesota",
-        "crew_chief": "James Capers (#19)",
-        "referee": "Sha'Rae Mitchell (#98)",
-        "umpire": "Matt Myers (#43)",
+        "matchup": "Orlando @ Detroit",
+        "crew_chief": "Gediminas Petraitis (#50)",
+        "referee": "Natalie Sago (#9)",
+        "umpire": "Phenizee Ransom (#70)",
         "alternate": ""
       },
       {
-        "matchup": "Brooklyn @ Sacramento",
-        "crew_chief": "Tyler Ford (#39)",
-        "referee": "Brian Forte (#45)",
-        "umpire": "Jenna Schroeder (#20)",
+        "matchup": "LA Clippers @ Toronto",
+        "crew_chief": "Karl Lane (#77)",
+        "referee": "Tre Maddox (#23)",
+        "umpire": "Simone Jelks (#81)",
         "alternate": ""
       },
       {
-        "matchup": "L.A. Lakers @ New Orleans",
-        "crew_chief": "JB DeRosa (#14)",
-        "referee": "Jacyn Goble (#68)",
-        "umpire": "Derrick Collins (#11)",
+        "matchup": "Philadelphia @ Milwaukee",
+        "crew_chief": "Marc Davis (#8)",
+        "referee": "Jonathan Sterling (#17)",
+        "umpire": "Biniam Maru (#94)",
         "alternate": ""
       },
       {
-        "matchup": "Miami @ Oklahoma City",
-        "crew_chief": "Mitchell Ervin (#27)",
-        "referee": "Bill Kennedy (#55)",
-        "umpire": "Intae Hwang (#73)",
+        "matchup": "Dallas @ Houston",
+        "crew_chief": "James Williams (#60)",
+        "referee": "Nate Green (#41)",
+        "umpire": "Ashley Moyer-Gleich (#13)",
         "alternate": ""
       },
       {
-        "matchup": "New York @ Phoenix",
-        "crew_chief": "Justin Van Duyne (#64)",
-        "referee": "Brandon Schwab (#49)",
-        "umpire": "Dannica Baroody (#89)",
+        "matchup": "Boston @ Utah",
+        "crew_chief": "John Goble (#10)",
+        "referee": "John Butler (#30)",
+        "umpire": "JD Ralls (#80)",
         "alternate": ""
       }
     ]

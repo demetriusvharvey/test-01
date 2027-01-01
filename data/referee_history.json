@@ -7928,5 +7928,83 @@
     ],
     "observed_at": "2027-01-01T07:17:18.263735+00:00",
     "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2027-01-01:San Antonio @ Washington",
+    "game_date": "2027-01-01",
+    "matchup": "San Antonio @ Washington",
+    "crew": [
+      "Ray Acosta (#54)",
+      "Jason Goldenberg (#35)",
+      "Tyler Ricks (#95)",
+      ""
+    ],
+    "observed_at": "2027-01-01T15:55:35.765712+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2027-01-01:Orlando @ Detroit",
+    "game_date": "2027-01-01",
+    "matchup": "Orlando @ Detroit",
+    "crew": [
+      "Gediminas Petraitis (#50)",
+      "Natalie Sago (#9)",
+      "Phenizee Ransom (#70)",
+      ""
+    ],
+    "observed_at": "2027-01-01T15:55:35.765712+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2027-01-01:LA Clippers @ Toronto",
+    "game_date": "2027-01-01",
+    "matchup": "LA Clippers @ Toronto",
+    "crew": [
+      "Karl Lane (#77)",
+      "Tre Maddox (#23)",
+      "Simone Jelks (#81)",
+      ""
+    ],
+    "observed_at": "2027-01-01T15:55:35.765712+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2027-01-01:Philadelphia @ Milwaukee",
+    "game_date": "2027-01-01",
+    "matchup": "Philadelphia @ Milwaukee",
+    "crew": [
+      "Marc Davis (#8)",
+      "Jonathan Sterling (#17)",
+      "Biniam Maru (#94)",
+      ""
+    ],
+    "observed_at": "2027-01-01T15:55:35.765712+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2027-01-01:Dallas @ Houston",
+    "game_date": "2027-01-01",
+    "matchup": "Dallas @ Houston",
+    "crew": [
+      "James Williams (#60)",
+      "Nate Green (#41)",
+      "Ashley Moyer-Gleich (#13)",
+      ""
+    ],
+    "observed_at": "2027-01-01T15:55:35.765712+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
+  },
+  {
+    "key": "2027-01-01:Boston @ Utah",
+    "game_date": "2027-01-01",
+    "matchup": "Boston @ Utah",
+    "crew": [
+      "John Goble (#10)",
+      "John Butler (#30)",
+      "JD Ralls (#80)",
+      ""
+    ],
+    "observed_at": "2027-01-01T15:55:35.765712+00:00",
+    "source": "https://official.nba.com/referee-assignments/"
   }
 ]
